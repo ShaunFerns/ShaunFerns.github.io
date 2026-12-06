@@ -13,6 +13,7 @@ This repository hosts a personal academic portfolio focused on learner-centred e
 | [Academic advising](academic-advising.html) | BA Arts academic advising, flexible pathways, Project SPADE and the Arts Story prototype |
 | [Educational technology](educational-technology.html) | Curriculum intelligence, digital learning, game design, conference scholarship, digital heritage and community knowledge exchange |
 | [Teaching and scholarship](teaching-scholarship.html) | Practical Handbook Series, educational practice, professional learning and selected scholarly outputs |
+| [Publications and scholarly contributions](publications.html) | Bibliographic reference record, including UEM publications, scholarly outputs and educational resources |
 | [Teaching practice](teaching-practice.html) | Selected teaching examples, student reflections and videos |
 | [Teaching resources](teaching-resources.html) | Learning activities, tutorials and educational tools |
 
@@ -50,6 +51,7 @@ See [legacy/README.md](legacy/README.md) for the preservation and compatibility 
 - Use the existing green, ivory and brass design, shared stylesheet and navigation. Use feature panels selectively.
 - Present work in development as such; distinguish research outputs from educational prototypes and cultural heritage practice.
 - Distinguish personal educational and digital design contributions from specialist research, collective organisational recognition and independently established educational outcomes. Link to primary project and award sources when making factual claims.
+- Maintain the bibliography separately from selected thematic-page publications. Retain provisional labels for unresolved metadata, distinguish publication types and preserve editorial scope. Do not publish private reconciliation notes or profile-management records.
 - Keep publication metadata consistent with the relevant scholarly record. Curate the public portfolio rather than reproducing every bibliographic entry.
 - Do not add private research protocols, student records, raw WordPress exports or confidential institutional materials to this public repository.
 - Preserve established public URLs when reorganising resources. Check internal links, section anchors and desktop/mobile rendering after changes.
