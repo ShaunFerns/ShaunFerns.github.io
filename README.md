@@ -2,7 +2,7 @@
 
 **Live website:** [shaunferns.github.io](https://shaunferns.github.io/)
 
-This repository hosts a personal academic portfolio focused on learner-centred education, strategic educational leadership, curriculum development, academic advising and digital innovation in higher education. It is a curated account of academic practice and scholarship, rather than a comprehensive CV or publication database.
+This repository hosts a personal academic portfolio focused on learner-centred education, strategic educational leadership, curriculum development, academic advising, digital innovation and knowledge exchange within and beyond higher education. It is a curated account of academic practice and scholarship, rather than a comprehensive CV or publication database.
 
 ## Website structure
 
@@ -11,7 +11,7 @@ This repository hosts a personal academic portfolio focused on learner-centred e
 | [Home](index.html) | Academic introduction, four areas of practice, doctoral research and featured scholarship |
 | [Institutional transformation](institutional-transformation.html) | University Education Model, curriculum development, educational leadership and learner partnership |
 | [Academic advising](academic-advising.html) | BA Arts academic advising, flexible pathways, Project SPADE and the Arts Story prototype |
-| [Educational technology](educational-technology.html) | Curriculum intelligence, digital learning, game design, conference scholarship and cultural heritage |
+| [Educational technology](educational-technology.html) | Curriculum intelligence, digital learning, game design, conference scholarship, digital heritage and community knowledge exchange |
 | [Teaching and scholarship](teaching-scholarship.html) | Practical Handbook Series, educational practice, professional learning and selected scholarly outputs |
 | [Teaching practice](teaching-practice.html) | Selected teaching examples, student reflections and videos |
 | [Teaching resources](teaching-resources.html) | Learning activities, tutorials and educational tools |
@@ -23,6 +23,9 @@ The shared design is maintained in [profile.css](profile.css). The site uses sta
 - [PhD research website](https://shaunferns.github.io/phd-research-site/) — separate research website, linked from the academic homepage.
 - [First Semester: An Arts Story](https://shaunferns.github.io/an_arts_story/geo/) — playable educational game prototype, work in progress.
 - [ORCID](https://orcid.org/0000-0002-2040-1675), [TU Dublin research profile](https://researchprofiles.tudublin.ie/en/persons/shaun-ferns-2/) and [ResearchGate](https://www.researchgate.net/profile/Shaun-Ferns) — scholarly records and dissemination.
+
+- [Donegal Fiddle Music and A Musical Landscape](https://donegalfiddlemusic.ie/) — digital heritage and community learning, developed with cultural specialists and community contributors. The [TG4 2024 award announcement](https://www.tg4.ie/en/information/press/press-releases/2024-2/limerick-accordion-player-derek-hickey-to-be-awarded-highest-accolade-in-traditional-irish-music/) recognises Cairdeas na bhFidiléirí and explicitly refers to its digital resources.
+- [SafeTRAD](https://safetrad.com/) — research-informed digital education and knowledge exchange, with educational and digital design distinguished from the [underlying research](https://safetrad.com/about/).
 
 These connected projects are maintained separately. Project SPADE and doctoral research are distinct research activities.
 
@@ -46,6 +49,7 @@ See [legacy/README.md](legacy/README.md) for the preservation and compatibility 
 - Keep the homepage concise and organise content under the four academic areas.
 - Use the existing green, ivory and brass design, shared stylesheet and navigation. Use feature panels selectively.
 - Present work in development as such; distinguish research outputs from educational prototypes and cultural heritage practice.
+- Distinguish personal educational and digital design contributions from specialist research, collective organisational recognition and independently established educational outcomes. Link to primary project and award sources when making factual claims.
 - Keep publication metadata consistent with the relevant scholarly record. Curate the public portfolio rather than reproducing every bibliographic entry.
 - Do not add private research protocols, student records, raw WordPress exports or confidential institutional materials to this public repository.
 - Preserve established public URLs when reorganising resources. Check internal links, section anchors and desktop/mobile rendering after changes.
