@@ -38,7 +38,7 @@ This repository previously supported CDM Online. The academic portfolio is now i
 | --- | --- |
 | [legacy/resources/](legacy/resources/) | Earlier HTML resource pages for active learning, digital media, development tools and academic writing |
 | [Twine/](Twine/) | Interactive narrative examples and supporting images |
-| [present/](present/) | Earlier presentation framework, examples and dependencies |
+| [present/](present/) | Historical static presentation and browser assets; obsolete development dependencies removed |
 | [randoms/](randoms/) | Historical randomiser scripts |
 | Root-level historical JavaScript files | Original script endpoints, retained because older teaching websites may embed them |
 | Root-level historical HTML filenames | Lightweight redirects to the relocated resource pages, preserving existing bookmarks and links |
@@ -67,3 +67,7 @@ python3 -m http.server 8000
 Open `http://localhost:8000/`. Separate project sites and external resources are accessed through their published URLs; they are not part of this repository.
 
 Deployment is through GitHub Pages from the existing repository configuration. No deployment configuration has been changed in this reorganisation.
+
+### Historical presentation security
+
+The `present/` directory is retained for static viewing only. Its obsolete npm/Bower manifests, lockfile and build configuration were removed in December 2026. No Node.js build is required. See [presentation maintenance notes](present/README.md). Historical browser assets are not represented as fully security-audited.
