@@ -38,8 +38,8 @@ This repository previously supported CDM Online. The academic portfolio is now i
 | --- | --- |
 | [legacy/resources/](legacy/resources/) | Earlier HTML resource pages for active learning, digital media, development tools and academic writing |
 | [Twine/](Twine/) | Interactive narrative examples and supporting images |
-| [present/](present/) | Historical static presentation and browser assets; obsolete development dependencies removed |
-| [randoms/](randoms/) | Historical randomiser scripts |
+| [present/](present/) | Dependency-free historical slide presentation |
+| [randoms/](randoms/) | Modernised historical randomiser examples |
 | Root-level historical JavaScript files | Original script endpoints, retained because older teaching websites may embed them |
 | Root-level historical HTML filenames | Lightweight redirects to the relocated resource pages, preserving existing bookmarks and links |
 
@@ -70,4 +70,4 @@ Deployment is through GitHub Pages from the existing repository configuration. N
 
 ### Historical presentation security
 
-The `present/` directory is retained for static viewing only. Its obsolete npm/Bower manifests, lockfile and build configuration were removed in December 2026. No Node.js build is required. See [presentation maintenance notes](present/README.md). Historical browser assets are not represented as fully security-audited.
+The `present/` directory now uses a small dependency-free slide viewer. The original Twine story passages and branches are preserved through a minimal local reader. Nine historical randomiser endpoints remain available; the two 2018 blog examples now use fictional sample entries. See [security and maintenance notes](SECURITY.md).

@@ -1,15 +1,7 @@
-# Historical teaching presentation
+# Historical Intro to Digital Media presentation
 
-This directory preserves the original Intro to Digital Media presentation and browser assets from Reveal.js 3.9.2. View [the presentation](index.html) through GitHub Pages or a static web server.
+[Open the presentation](index.html).
 
-## Maintenance and security
+The original slide content is retained in a small static HTML presentation with local CSS and a dependency-free navigation script. Arrow keys, previous/next buttons, slide fragments and print access are supported. The former external iframe is now an ordinary link; the original historical claim that the linked site was live is not repeated as a current claim.
 
-This is a historical static resource, not a maintained Reveal.js development checkout. The obsolete Node.js package manifests, lockfile, Grunt build configuration, Bower manifest and nested development workflow have been removed from the current branch to eliminate unused development dependencies, including the vulnerable node-tar dependency identified in Dependabot alert 161.
-
-No npm installation or build is required to view the historical slides. The original HTML, stylesheets, browser scripts, fonts and license notices are retained. The original upstream documentation and development files remain available in Git history at commit `8c867ebb1984649fcf25ca4552b5c57827d81e1a`. Do not install or run the historical development tooling from that revision.
-
-The retained browser assets are historical and have not undergone a comprehensive security review. Server-side plugins are not supported or deployed by this static site. For new presentations use a separately maintained, current presentation framework.
-
-## Attribution
-
-Reveal.js by Hakim El Hattab and contributors, distributed under the [MIT license](LICENSE). See the [upstream project](https://github.com/hakimel/reveal.js).
+The obsolete Reveal.js runtime, Highlight.js, Markdown parser, plugins, demonstrations, tests and development tooling have been retired from the published branch. Original files and upstream license notices remain in Git history at commit `d472ad5501d42506c21459b7ad6144e146a85e58`. The [MIT license](LICENSE) is retained for attribution. New slide code is not a full Reveal.js replacement.
