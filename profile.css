@@ -16,3 +16,7 @@ header .wrap{gap:10px 24px}header nav{gap:8px 18px}header nav a{font-size:.87rem
 
 /* Standalone navigation and project actions; bibliographic and inline links stay textual. */
 .action-links{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin:20px 0 0;max-width:none}.action-link{display:inline-flex;align-items:center;gap:.65em;border:1px solid var(--blue);border-radius:5px;padding:9px 15px;color:var(--blue);background:transparent;text-decoration:none;font-size:.92rem;font-weight:600;line-height:1.45;max-width:100%;transition:background-color .15s,color .15s}.action-link:after{content:"→";font-weight:400;flex:none}.action-link:hover{background:var(--blue);color:white}.action-link:focus-visible{outline:3px solid #874713;outline-offset:4px}.featured-publication .action-links{margin:18px 0 0}@media(max-width:480px){.action-links{gap:9px}.action-link{padding:10px 12px}}
+
+/* Alternating editorial section bands, preserving the existing ivory palette. */
+main.wrap > section:nth-of-type(even):not(.hero):not(.feature){background:#eaf1e9;box-shadow:0 0 0 100vmax #eaf1e9;clip-path:inset(0 -100vmax);}
+main.wrap > section:nth-of-type(even):not(.hero):not(.feature) .featured-publication{background:#f8f6f0;}
