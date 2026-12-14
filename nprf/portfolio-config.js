@@ -1,5 +1,5 @@
 window.PORTFOLIO_CONFIG = {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "frameworks": [
     {
       "id": "nprf-prototype",
@@ -168,9 +168,12 @@ window.PORTFOLIO_CONFIG = {
       [
         "K1",
         "K2",
-        "D1"
+        "D1",
+        "B3",
+        "B4",
+        "D4"
       ],
-      "Document authorship, dissemination and evidence of use."
+      "Verify dated download statistics, additional documented adoption, individual leadership contribution, sustained influence and outcomes. Seek permission for restricted corroboration separately."
     ],
     [
       "E07",
@@ -412,25 +415,43 @@ window.PORTFOLIO_CONFIG = {
     },
     "E06": {
       "family": "handbook",
-      "source": "Teaching and scholarship #handbook: 2019 active learning handbook, content editor.",
+      "source": "Public publication records, Durham College launch announcement, Glasgow staff guide, eCampusOntario repository and National Forum resource (linked below).",
       "date": "2026-12-14",
       "items": {
         "K1": {
           "score": 3,
-          "rationale": "Cross-disciplinary practical active-learning resource with documented editorial role.",
-          "limitation": "Original chapters, individual authorship and use or impact not assessed.",
+          "rationale": "Two practical educational handbooks translate active learning and digital pedagogy into resources for educators; public editorial records identify Ferns.",
+          "limitation": "Review chapters against pedagogical criteria and document individual contribution.",
           "corroborated": false
         },
         "K2": {
           "score": 3,
-          "rationale": "Published open-access handbook and collaborative practical resource.",
-          "limitation": "Original chapters, individual authorship and use or impact not assessed.",
+          "rationale": "Public records document the two published volumes and international dissemination; Glasgow's staff guide cites the first volume.",
+          "limitation": "A public citation demonstrates uptake in guidance, not sustained wider impact by itself. Verify dated usage and additional adoption.",
+          "corroborated": false
+        },
+        "B3": {
+          "score": 3,
+          "rationale": "Durham College independently documents collaboration among practitioners from three institutions in Ireland and Canada; the second volume continues that collaboration.",
+          "limitation": "Corroborate individual responsibilities and sustained partnership outcomes.",
+          "corroborated": false
+        },
+        "B4": {
+          "score": 3,
+          "rationale": "Editorial roles and independent evidence of uptake in a Glasgow staff-development guide support educational influence beyond TU Dublin.",
+          "limitation": "Establish the extent and duration of individual leadership and changes in educators' practice; seek authorised corroboration.",
           "corroborated": false
         },
         "D1": {
-          "score": 2,
-          "rationale": "Practical enquiry-based learning resource supports educational design.",
-          "limitation": "Original chapters, individual authorship and use or impact not assessed.",
+          "score": 3,
+          "rationale": "The active learning handbook provides practical strategies; a public external staff guide incorporates it as a resource.",
+          "limitation": "Direct implementation and learner outcomes attributable to the series are not established.",
+          "corroborated": false
+        },
+        "D4": {
+          "score": 3,
+          "rationale": "The second volume is openly disseminated via Canadian and Irish educational resource platforms and provides practical technology tools for teaching.",
+          "limitation": "Document how educators used the tools and resulting changes in practice.",
           "corroborated": false
         }
       }
@@ -638,5 +659,73 @@ window.PORTFOLIO_CONFIG = {
       "Sustained wider influence and independently corroborated demonstrable impact"
     ],
     "aggregation": "Support points sum the maximum score per related evidence family. Level 3 needs one family at 3+ and a second at 2+. Level 4 needs a corroborated score of 4 and another family at 3+. Otherwise level 2 needs a score of 2+, and level 1 a score of 1+. Local rubric, not official NPRF criteria."
-  }
+  },
+  "publicSources": {
+    "E06": [
+      [
+        "TU Dublin ARROW · Active Learning Handbook (2019)",
+        "https://arrow.tudublin.ie/cherrpbook/1/"
+      ],
+      [
+        "TU Dublin research profile · Technology Tools (2020)",
+        "https://researchprofiles.tudublin.ie/en/publications/technology-tools-for-teaching-in-higher-education-the-practical-h/"
+      ],
+      [
+        "Durham College · collaborative launch",
+        "https://durhamcollege.ca/new-notable/college-news/dc-celebrates-launch-of-collaborative-e-book-publication"
+      ],
+      [
+        "University of Glasgow · Jigsaw classroom guide",
+        "https://www.gla.ac.uk/myglasgow/learningandteaching/activelearning/guides/jigsaw-classroom/"
+      ],
+      [
+        "eCampusOntario · Technology Tools open repository",
+        "https://openlibrary-repo.ecampusontario.ca/xmlui/handle/123456789/666"
+      ],
+      [
+        "National Forum · Technology Tools resource",
+        "https://hub.teachingandlearning.ie/resource/technology-tools-for-teaching-in-higher-education-the-practical-handbook-series/"
+      ]
+    ]
+  },
+  "reviewerGaps": {
+    "K1": "Select full-text scholarship and show how theory shaped decisions and evaluation.",
+    "K2": "Verify dated download metrics, external uptake, authorship and sustained influence; consider restricted corroboration.",
+    "K3": "Provide evaluation methods, findings, data and evidence of resulting change.",
+    "K4": "Provide concrete implementation examples, outcomes and attribution beyond policy/design.",
+    "B1": "Show accessibility, ethical enactment and diverse learner experiences.",
+    "B2": "Provide dated critical reflections, CPD and evidence of changed practice.",
+    "B3": "Document individual contribution, sustained partnerships and partner outcomes; seek authorised corroboration.",
+    "B4": "Trace leadership to externally corroborated changes in educators’ practice; seek authorised corroboration.",
+    "D1": "Provide artefacts, evidence of enactment and learner outcomes.",
+    "D2": "Add ungrading scholarship, assessment artefacts, feedback and distinct corroborating evidence.",
+    "D3": "Provide aggregate pathway and advising outcomes, equity and implementation evidence.",
+    "D4": "Document digital uptake, evaluation and changes in educators’ or learners’ practice."
+  },
+  "restrictedPrompts": [
+    {
+      "evidence": "E06",
+      "indicator": "K2",
+      "status": "pending",
+      "ref": "",
+      "date": "",
+      "score": null
+    },
+    {
+      "evidence": "E06",
+      "indicator": "B3",
+      "status": "pending",
+      "ref": "",
+      "date": "",
+      "score": null
+    },
+    {
+      "evidence": "E06",
+      "indicator": "B4",
+      "status": "pending",
+      "ref": "",
+      "date": "",
+      "score": null
+    }
+  ]
 };
