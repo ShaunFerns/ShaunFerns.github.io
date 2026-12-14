@@ -28,3 +28,6 @@ The shared professional trajectory remains framework-neutral; its interpretive c
 
 ## v0.5.3 — framework-neutral introduction
 Rebranded the landing page, academic profile and professional journey as a Professional portfolio; the opening introduction presents practice and impact independently of the recognition frameworks. The framework selector remains a separate assessment control, and framework-specific interpretation starts in the trajectory lens and dashboard. Existing URL, data, assessments and scores remain unchanged.
+
+## v0.5.4 — framework selector placement
+Moved the framework picker from the top of the portfolio into the attainment dashboard, immediately before the assessment heading and chart. Existing navigation, deep links, evidence and scores are unchanged.
