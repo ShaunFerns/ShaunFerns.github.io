@@ -7,3 +7,6 @@ Evidence-derived assessment: 14 seeded records, criterion-specific scores, ratio
 
 ## v0.3.0
 Public-source reviewer audit trail, criterion-specific gap prompts, expanded handbook mappings and separate local restricted-corroboration register. Pending or declined references are excluded from all calculations. A locally recorded authorised review can contribute only to the explicitly labelled authorised scenario, not the public calculation. No original supporting statements or private documents are stored or published. Export excludes restricted reference metadata by default. Local browser storage is not a secure repository or a permission system. Public sources establish publication, international partnership and example uptake, not causal learner outcomes. The working rubric remains provisional.
+
+## Professional journey map
+DFM-inspired conceptual routes through public portfolio milestones using stable evidence IDs. Five guided journeys, selectable stops, previous/next navigation, shareable route links, evidence and indicator deep links. Routes are thematic and overlap; they do not imply geographic travel or strict chronology. Scores are not changed. The copied academic profile remains at profile.html.
