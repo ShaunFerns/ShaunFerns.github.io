@@ -19,3 +19,6 @@ Added a second framework with 15 paraphrased dimensions (unique PSF- IDs prevent
 
 ## v0.5.0 — UKAT third edition (2026)
 Third framework in the shared selector: 23 paraphrased UKAT competencies with unique UKAT- IDs and independent evidence evaluations. Preserve NPRF and PSF records and scores. Existing snapshots add UKAT mappings only once for matching original records. RAA minimum specified competency screening; RPA, RSA and RLA developmental review including the five RLA requirements and explicit UKAT championing gap. Local evidence strength is not an official UKAT proficiency scale or award. Related general educational evidence is flagged as transferable, not proof of advising effectiveness. No confidential statements or student data published.
+
+## v0.5.1 — framework selector visibility
+Moved the single selector above the hero and trajectory, with static option labels, a current-framework status and a dashboard jump link. Direct hash links select a valid framework (e.g. #framework=psf-2023). No evidence or scoring changes.
