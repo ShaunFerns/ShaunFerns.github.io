@@ -22,3 +22,6 @@ Third framework in the shared selector: 23 paraphrased UKAT competencies with un
 
 ## v0.5.1 — framework selector visibility
 Moved the single selector above the hero and trajectory, with static option labels, a current-framework status and a dashboard jump link. Direct hash links select a valid framework (e.g. #framework=psf-2023). No evidence or scoring changes.
+
+## v0.5.2 — framework-aware trajectory
+The shared professional trajectory remains framework-neutral; its interpretive cards and reviewer guidance now follow the selected framework's components (NPRF, PSF 2023 or UKAT). Journey destinations and evidence are shared. No change to evaluation scores or recognition decisions.

@@ -1,5 +1,5 @@
 window.PORTFOLIO_CONFIG = {
-  "version": "0.5.0",
+  "version": "0.5.2",
   "frameworks": [
     {
       "id": "nprf-prototype",
@@ -2950,5 +2950,82 @@ window.PORTFOLIO_CONFIG = {
         "Document research design, findings when available and evidence of enhancement; distinguish future work from completed impact."
       ]
     ]
+  },
+  "trajectoryLenses": {
+    "nprf-prototype": {
+      "review": "Consider continuity, duration, widening scope, personal contribution, corroborated influence and limitations across the journey. The radar provides provisional criterion-level evidence; it does not determine holistic recognition or confer Leading status.",
+      "cards": [
+        [
+          "Knowing",
+          "Practice-informed scholarship develops into educational design knowledge and critical inquiry into institutional enactment.",
+          "scholarship",
+          "Trace scholarship and research"
+        ],
+        [
+          "Being",
+          "Professional values, learner partnership and collaboration recur across teaching, professional networks and educational leadership.",
+          "leadership",
+          "Trace leadership and influence"
+        ],
+        [
+          "Doing",
+          "Direct teaching connects with curriculum design, decision support, institutional arrangements and programme-level advising.",
+          "learner",
+          "Trace learner-centred practice"
+        ]
+      ]
+    },
+    "psf-2023": {
+      "review": "Consider the integration of the PSF dimensions in professional practice, and distinguish sustained influence on other educators from strategic leadership with extensive, lasting educational impact. The radar is an evidence-strength profile, not a Fellowship category or a Principal Fellowship decision.",
+      "cards": [
+        [
+          "Professional Values",
+          "Learner agency, inclusion, scholarship, collaboration and attention to the wider higher education context recur across teaching, international partnerships and institutional development.",
+          "leadership",
+          "Trace values and influence"
+        ],
+        [
+          "Core Knowledge",
+          "Teaching experience, educational scholarship, digital design, curriculum analysis and institutional review provide a basis for examining how knowledge informs practice and strategic decisions.",
+          "scholarship",
+          "Trace knowledge and evaluation"
+        ],
+        [
+          "Areas of Activity",
+          "Learning design, teaching, assessment, learner guidance and continuing development connect direct practice with programme teams and wider educational leadership.",
+          "learner",
+          "Trace educational practice"
+        ]
+      ]
+    },
+    "ukat-2026": {
+      "review": "Examine the trajectory from academic and holistic advising proposals to programme-level advising and developmental evaluation. Distinguish transferable teaching experience from demonstrated advising competence, local coordination from strategic advising leadership, and intended outcomes from verified improvement. The radar does not confer UKAT recognition.",
+      "cards": [
+        [
+          "Conceptual",
+          "Learner-centred educational principles, flexible learning pathways and advising scholarship inform the development of an advising approach. Test its theoretical basis and intended outcomes.",
+          "learner",
+          "Trace advising principles"
+        ],
+        [
+          "Informational",
+          "Curriculum development, institutional systems and BA Arts pathway design provide a basis for examining knowledge of educational options, regulations and support resources.",
+          "leadership",
+          "Trace curriculum and systems"
+        ],
+        [
+          "Relational",
+          "Direct teaching and academic advising connect learner agency with dialogue, support and decision-making. Verify the quality and effectiveness of advising interactions separately.",
+          "learner",
+          "Trace learner support"
+        ],
+        [
+          "Professional",
+          "Advising development, scholarship and the proposed SPADE evaluation connect reflective professional practice with quality enhancement. Examine completed improvements and sustained advising influence.",
+          "scholarship",
+          "Trace inquiry and enhancement"
+        ]
+      ]
+    }
   }
 };
