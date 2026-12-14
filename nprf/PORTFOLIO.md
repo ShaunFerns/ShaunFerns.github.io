@@ -25,3 +25,6 @@ Moved the single selector above the hero and trajectory, with static option labe
 
 ## v0.5.2 — framework-aware trajectory
 The shared professional trajectory remains framework-neutral; its interpretive cards and reviewer guidance now follow the selected framework's components (NPRF, PSF 2023 or UKAT). Journey destinations and evidence are shared. No change to evaluation scores or recognition decisions.
+
+## v0.5.3 — framework-neutral introduction
+Rebranded the landing page, academic profile and professional journey as a Professional portfolio; the opening introduction presents practice and impact independently of the recognition frameworks. The framework selector remains a separate assessment control, and framework-specific interpretation starts in the trajectory lens and dashboard. Existing URL, data, assessments and scores remain unchanged.
