@@ -1,5 +1,5 @@
 window.PORTFOLIO_CONFIG = {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "frameworks": [
     {
       "id": "nprf-prototype",
@@ -209,6 +209,163 @@ window.PORTFOLIO_CONFIG = {
           ]
         }
       ]
+    },
+    {
+      "id": "ukat-2026",
+      "name": "UKAT · Advising and Tutoring (2026)",
+      "status": "Third edition, paraphrased competency labels; local evidence-strength measure, not official recognition",
+      "source": "https://www.ukat.ac.uk/standards/professional-framework-for-advising-and-tutoring",
+      "levels": [
+        "Initial evidence",
+        "Applied evidence",
+        "Substantial evidence",
+        "Corroborated impact"
+      ],
+      "pillars": [
+        {
+          "id": "UC",
+          "name": "Conceptual",
+          "color": "#435a94",
+          "indicators": [
+            [
+              "UKAT-C1",
+              "Advising values",
+              "Understand principles underpinning advising."
+            ],
+            [
+              "UKAT-C2",
+              "Advising theory",
+              "Understand relevant theoretical perspectives."
+            ],
+            [
+              "UKAT-C3",
+              "Advising approaches",
+              "Understand appropriate advising methods."
+            ],
+            [
+              "UKAT-C4",
+              "Advising outcomes",
+              "Understand intended student outcomes."
+            ],
+            [
+              "UKAT-C5",
+              "Equitable environments",
+              "Understand how to establish inclusive support."
+            ]
+          ]
+        },
+        {
+          "id": "UI",
+          "name": "Informational",
+          "color": "#087e86",
+          "indicators": [
+            [
+              "UKAT-I1",
+              "Institutional context",
+              "Understand institutional purpose and culture."
+            ],
+            [
+              "UKAT-I2",
+              "Curriculum and pathways",
+              "Know programme structures and available choices."
+            ],
+            [
+              "UKAT-I3",
+              "Rules and procedures",
+              "Know applicable institutional requirements."
+            ],
+            [
+              "UKAT-I4",
+              "Legal and privacy requirements",
+              "Understand relevant law and confidentiality."
+            ],
+            [
+              "UKAT-I5",
+              "Student populations",
+              "Understand diverse student circumstances and needs."
+            ],
+            [
+              "UKAT-I6",
+              "Support resources",
+              "Know available institutional and community services."
+            ],
+            [
+              "UKAT-I7",
+              "Advising data and technology",
+              "Understand information systems relevant to advising."
+            ]
+          ]
+        },
+        {
+          "id": "UR",
+          "name": "Relational",
+          "color": "#a13b77",
+          "indicators": [
+            [
+              "UKAT-R1",
+              "Empathetic relationships",
+              "Establish accessible, compassionate and supportive advising relationships."
+            ],
+            [
+              "UKAT-R2",
+              "Inclusive communication",
+              "Communicate respectfully across differences."
+            ],
+            [
+              "UKAT-R3",
+              "Encouragement",
+              "Help students recognise potential and address challenges."
+            ],
+            [
+              "UKAT-R4",
+              "Advising interactions",
+              "Prepare and carry out effective advising conversations."
+            ],
+            [
+              "UKAT-R5",
+              "Curriculum purpose",
+              "Help students understand why their curriculum is structured as it is."
+            ],
+            [
+              "UKAT-R6",
+              "Decision-making and planning",
+              "Help students solve problems, make choices and set goals."
+            ],
+            [
+              "UKAT-R7",
+              "Service collaboration",
+              "Work with support services for student benefit."
+            ]
+          ]
+        },
+        {
+          "id": "UP",
+          "name": "Professional",
+          "color": "#64852e",
+          "indicators": [
+            [
+              "UKAT-P1",
+              "Student perspectives",
+              "Design support around individual needs and perspectives."
+            ],
+            [
+              "UKAT-P2",
+              "Fairness and sensitivity",
+              "Respect student viewpoints and cultures in practice."
+            ],
+            [
+              "UKAT-P3",
+              "Professional learning and inquiry",
+              "Develop practice through CPD, scholarship and evaluation."
+            ],
+            [
+              "UKAT-P4",
+              "Quality and enhancement",
+              "Evaluate and improve advising within quality processes."
+            ]
+          ]
+        }
+      ]
     }
   ],
   "evidence": [
@@ -229,7 +386,18 @@ window.PORTFOLIO_CONFIG = {
         "PSF-K3",
         "PSF-K5",
         "PSF-A1",
-        "PSF-A4"
+        "PSF-A4",
+        "UKAT-C1",
+        "UKAT-C3",
+        "UKAT-C4",
+        "UKAT-C5",
+        "UKAT-I1",
+        "UKAT-I2",
+        "UKAT-I3",
+        "UKAT-I7",
+        "UKAT-P1",
+        "UKAT-P3",
+        "UKAT-P4"
       ],
       "Review reports, implementation evidence and personal contribution; distinguish team achievements from institutional outcomes."
     ],
@@ -244,7 +412,10 @@ window.PORTFOLIO_CONFIG = {
         "PSF-V3",
         "PSF-V4",
         "PSF-K5",
-        "PSF-A1"
+        "PSF-A1",
+        "UKAT-I2",
+        "UKAT-C3",
+        "UKAT-P3"
       ],
       "Identify the specific publication and its subsequent use."
     ],
@@ -261,7 +432,20 @@ window.PORTFOLIO_CONFIG = {
         "PSF-V5",
         "PSF-K2",
         "PSF-A1",
-        "PSF-A4"
+        "PSF-A4",
+        "UKAT-C1",
+        "UKAT-C3",
+        "UKAT-C4",
+        "UKAT-C5",
+        "UKAT-I1",
+        "UKAT-I2",
+        "UKAT-I3",
+        "UKAT-R4",
+        "UKAT-R5",
+        "UKAT-R6",
+        "UKAT-P1",
+        "UKAT-P2",
+        "UKAT-P4"
       ],
       "Document advising design, student feedback and pathway outcomes."
     ],
@@ -277,7 +461,14 @@ window.PORTFOLIO_CONFIG = {
         "PSF-V1",
         "PSF-V3",
         "PSF-V5",
-        "PSF-K3"
+        "PSF-K3",
+        "UKAT-C2",
+        "UKAT-C4",
+        "UKAT-I5",
+        "UKAT-I7",
+        "UKAT-P1",
+        "UKAT-P3",
+        "UKAT-P4"
       ],
       "Distinguish research design from findings; retain participant evidence privately."
     ],
@@ -294,7 +485,9 @@ window.PORTFOLIO_CONFIG = {
         "PSF-K3",
         "PSF-K4",
         "PSF-K5",
-        "PSF-A1"
+        "PSF-A1",
+        "UKAT-I2",
+        "UKAT-I7"
       ],
       "Gather review examples, usability evidence and programme-team feedback."
     ],
@@ -314,7 +507,8 @@ window.PORTFOLIO_CONFIG = {
         "PSF-K2",
         "PSF-K4",
         "PSF-A2",
-        "PSF-A5"
+        "PSF-A5",
+        "UKAT-P3"
       ],
       "Verify dated download statistics, additional documented adoption, individual leadership contribution, sustained influence and outcomes. Seek permission for restricted corroboration separately."
     ],
@@ -336,7 +530,12 @@ window.PORTFOLIO_CONFIG = {
         "PSF-A1",
         "PSF-A2",
         "PSF-A3",
-        "PSF-A4"
+        "PSF-A4",
+        "UKAT-C5",
+        "UKAT-R1",
+        "UKAT-R2",
+        "UKAT-R3",
+        "UKAT-P2"
       ],
       "Select concrete teaching and assessment examples and evidence of learner outcomes."
     ],
@@ -353,7 +552,11 @@ window.PORTFOLIO_CONFIG = {
         "PSF-V5",
         "PSF-K2",
         "PSF-A3",
-        "PSF-A5"
+        "PSF-A5",
+        "UKAT-C5",
+        "UKAT-P1",
+        "UKAT-P2",
+        "UKAT-P3"
       ],
       "Identify examples of learner influence on decisions and resulting changes."
     ],
@@ -381,7 +584,8 @@ window.PORTFOLIO_CONFIG = {
         "PSF-V3",
         "PSF-V4",
         "PSF-K3",
-        "PSF-A5"
+        "PSF-A5",
+        "UKAT-P3"
       ],
       "Distinguish ongoing research from completed findings and impact."
     ],
@@ -408,7 +612,10 @@ window.PORTFOLIO_CONFIG = {
         "PSF-V2",
         "PSF-K4",
         "PSF-A1",
-        "PSF-A4"
+        "PSF-A4",
+        "UKAT-I7",
+        "UKAT-R5",
+        "UKAT-R6"
       ],
       "Distinguish a prototype from evaluated learner use."
     ],
@@ -425,7 +632,11 @@ window.PORTFOLIO_CONFIG = {
         "PSF-K2",
         "PSF-K5",
         "PSF-A1",
-        "PSF-A5"
+        "PSF-A5",
+        "UKAT-I1",
+        "UKAT-I2",
+        "UKAT-I3",
+        "UKAT-P4"
       ],
       "Corroborate scope, responsibility and sustained educational change."
     ],
@@ -437,7 +648,8 @@ window.PORTFOLIO_CONFIG = {
         "K2",
         "K1",
         "PSF-V3",
-        "PSF-A5"
+        "PSF-A5",
+        "UKAT-P3"
       ],
       "Select relevant outputs; publication counts alone do not establish impact."
     ]
@@ -525,6 +737,72 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Support and choice are model priorities; advising guidance developed.",
           "limitation": "Team achievement; attribution and implementation outcomes require verification.",
           "corroborated": false
+        },
+        "UKAT-C1": {
+          "score": 3,
+          "rationale": "Learner support and choice underpin the UEM and academic/holistic advising proposals.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false
+        },
+        "UKAT-C3": {
+          "score": 2,
+          "rationale": "Institutional discussion paper addresses academic and holistic advising.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false
+        },
+        "UKAT-C4": {
+          "score": 2,
+          "rationale": "Support and choice articulate intended outcomes, not achieved outcomes.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false
+        },
+        "UKAT-C5": {
+          "score": 2,
+          "rationale": "Access and learner participation are institutional design concerns.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false
+        },
+        "UKAT-I1": {
+          "score": 3,
+          "rationale": "UEM links educational strategy to institutional arrangements.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false
+        },
+        "UKAT-I2": {
+          "score": 3,
+          "rationale": "Flexible pathways and curriculum design documented.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false
+        },
+        "UKAT-I3": {
+          "score": 3,
+          "rationale": "Governance, curriculum requirements and system planning are part of institutional work.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false
+        },
+        "UKAT-I7": {
+          "score": 2,
+          "rationale": "Student record and timetabling systems considered from educational perspective.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false
+        },
+        "UKAT-P1": {
+          "score": 3,
+          "rationale": "Learner Assembly and model co-development incorporate student perspectives.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false
+        },
+        "UKAT-P3": {
+          "score": 2,
+          "rationale": "Advising discussion paper and professional collaboration contribute to development.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false
+        },
+        "UKAT-P4": {
+          "score": 2,
+          "rationale": "UEM implementation review offers a basis for evaluating institutional support; advising-specific outcomes need evidence.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false
         }
       }
     },
@@ -573,6 +851,24 @@ window.PORTFOLIO_CONFIG = {
           "score": 2,
           "rationale": "Proposes flexible curriculum design.",
           "limitation": "Publication record and summary; not full-text or implementation evaluation.",
+          "corroborated": false
+        },
+        "UKAT-I2": {
+          "score": 3,
+          "rationale": "Published work on flexible learning pathways directly informs knowledge of curricular options.",
+          "limitation": "Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
+          "corroborated": false
+        },
+        "UKAT-C3": {
+          "score": 2,
+          "rationale": "Flexible pathway design informs the context for academic advising.",
+          "limitation": "Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
+          "corroborated": false
+        },
+        "UKAT-P3": {
+          "score": 2,
+          "rationale": "Published educational discussion informs advising-related curriculum design.",
+          "limitation": "Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
           "corroborated": false
         }
       }
@@ -635,6 +931,84 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Academic Advising Lead implements personalised pathway support.",
           "limitation": "Student outcomes and equitable access need evaluation.",
           "corroborated": false
+        },
+        "UKAT-C1": {
+          "score": 3,
+          "rationale": "Personalised academic advising centres student interests and informed choice.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "UKAT-C3": {
+          "score": 3,
+          "rationale": "Structured exploration, informed choice and continuing support are documented approaches.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "UKAT-C4": {
+          "score": 2,
+          "rationale": "Viable pathways and developing interests are stated aims.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "UKAT-C5": {
+          "score": 2,
+          "rationale": "Personalised support addresses individual aspirations; equitable outcomes not yet evidenced.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "UKAT-I1": {
+          "score": 2,
+          "rationale": "Role connects programme and institutional educational commitments.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "UKAT-I2": {
+          "score": 3,
+          "rationale": "General education design and subject/pathway choices are core responsibilities.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "UKAT-I3": {
+          "score": 2,
+          "rationale": "Advising explicitly connects interests with programme requirements.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "UKAT-R4": {
+          "score": 2,
+          "rationale": "Structured personalised advising described; anonymised meeting records needed.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "UKAT-R5": {
+          "score": 3,
+          "rationale": "Advising connects student choices to curriculum requirements and viable pathways.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "UKAT-R6": {
+          "score": 3,
+          "rationale": "Supporting students in navigating subject choices is a substantive role.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "UKAT-P1": {
+          "score": 3,
+          "rationale": "Learner interests and individual pathway needs inform advising.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "UKAT-P2": {
+          "score": 2,
+          "rationale": "Personalised learner-centred approach stated; fairness in practice needs evidence.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "UKAT-P4": {
+          "score": 2,
+          "rationale": "Continuing development of advising through reflection and feedback described.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
         }
       }
     },
@@ -689,6 +1063,48 @@ window.PORTFOLIO_CONFIG = {
           "score": 2,
           "rationale": "Proposed triangulation of operational and qualitative evidence.",
           "limitation": "Research ongoing; no completed findings.",
+          "corroborated": false
+        },
+        "UKAT-C2": {
+          "score": 1,
+          "rationale": "Research-informed advising evaluation provides a starting point for examining relevant theory; named theories not yet reviewed.",
+          "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+          "corroborated": false
+        },
+        "UKAT-C4": {
+          "score": 2,
+          "rationale": "Evaluation targets how students experience choices and pathway formation.",
+          "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+          "corroborated": false
+        },
+        "UKAT-I5": {
+          "score": 1,
+          "rationale": "Design seeks to understand student experiences; findings not yet available.",
+          "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+          "corroborated": false
+        },
+        "UKAT-I7": {
+          "score": 1,
+          "rationale": "Aggregate operational indicators are proposed for evaluation.",
+          "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+          "corroborated": false
+        },
+        "UKAT-P1": {
+          "score": 2,
+          "rationale": "Student-partner interpretation is built into evaluation design.",
+          "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+          "corroborated": false
+        },
+        "UKAT-P3": {
+          "score": 2,
+          "rationale": "Advising-specific developmental research is planned.",
+          "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+          "corroborated": false
+        },
+        "UKAT-P4": {
+          "score": 2,
+          "rationale": "Design explicitly evaluates and develops advising across delivery cycles.",
+          "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
           "corroborated": false
         }
       }
@@ -750,6 +1166,18 @@ window.PORTFOLIO_CONFIG = {
           "score": 3,
           "rationale": "Tools help teams examine programme design and assessment relationships.",
           "limitation": "Independent validation, use and improvements require corroboration.",
+          "corroborated": false
+        },
+        "UKAT-I2": {
+          "score": 2,
+          "rationale": "Curriculum coherence and framework analysis support understanding of programme structures.",
+          "limitation": "Curriculum intelligence is adjacent decision support, not evidence that tools are used in advising interactions.",
+          "corroborated": false
+        },
+        "UKAT-I7": {
+          "score": 2,
+          "rationale": "Digital curriculum analysis is relevant to programme information; direct advising use requires evidence.",
+          "limitation": "Curriculum intelligence is adjacent decision support, not evidence that tools are used in advising interactions.",
           "corroborated": false
         }
       }
@@ -829,6 +1257,12 @@ window.PORTFOLIO_CONFIG = {
           "score": 3,
           "rationale": "Glasgow public staff-development guide cites the handbook.",
           "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+          "corroborated": false
+        },
+        "UKAT-P3": {
+          "score": 1,
+          "rationale": "Open educational scholarship supports broader professional learning; explicit advising application needed.",
+          "limitation": "General pedagogical scholarship is transferable but not automatically advising scholarship or impact.",
           "corroborated": false
         }
       }
@@ -921,6 +1355,36 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Scaffolded tasks and feedback support learners.",
           "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
           "corroborated": false
+        },
+        "UKAT-C5": {
+          "score": 1,
+          "rationale": "Inclusive teaching provides relevant background for equitable advising.",
+          "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
+          "corroborated": false
+        },
+        "UKAT-R1": {
+          "score": 1,
+          "rationale": "Illustrative learner reflections suggest supportive educational practice, not documented advising relationships.",
+          "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
+          "corroborated": false
+        },
+        "UKAT-R2": {
+          "score": 1,
+          "rationale": "Reflective tasks and feedback provide related communication examples; advising-specific evidence needed.",
+          "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
+          "corroborated": false
+        },
+        "UKAT-R3": {
+          "score": 1,
+          "rationale": "Scaffolded tasks and feedback illustrate encouragement in teaching, not verified advising.",
+          "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
+          "corroborated": false
+        },
+        "UKAT-P2": {
+          "score": 1,
+          "rationale": "Inclusive teaching provides transferable evidence; advising-specific fairness needs examination.",
+          "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
+          "corroborated": false
         }
       }
     },
@@ -981,6 +1445,30 @@ window.PORTFOLIO_CONFIG = {
           "score": 3,
           "rationale": "UDL peer learning, mentoring and professional development facilitation described.",
           "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+          "corroborated": false
+        },
+        "UKAT-C5": {
+          "score": 2,
+          "rationale": "UDL and learner partnership inform inclusive educational design; connection to advising needs articulation.",
+          "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
+          "corroborated": false
+        },
+        "UKAT-P1": {
+          "score": 2,
+          "rationale": "Co-design with learners provides a relevant student-partnership approach.",
+          "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
+          "corroborated": false
+        },
+        "UKAT-P2": {
+          "score": 1,
+          "rationale": "Inclusive pedagogy provides background, not independent evidence of advising conduct.",
+          "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
+          "corroborated": false
+        },
+        "UKAT-P3": {
+          "score": 1,
+          "rationale": "Mentoring and professional learning are relevant background, not advising-specific CPD.",
+          "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
           "corroborated": false
         }
       }
@@ -1068,6 +1556,12 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Ongoing doctoral study demonstrates professional learning commitment.",
           "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
           "corroborated": false
+        },
+        "UKAT-P3": {
+          "score": 1,
+          "rationale": "Doctoral inquiry into learner-centred institutional enactment relates to professional learning.",
+          "limitation": "Ongoing doctoral inquiry; advising-specific application and findings not established.",
+          "corroborated": false
         }
       }
     },
@@ -1148,6 +1642,24 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Intended to support campus familiarisation and educational choices.",
           "limitation": "Prototype; learner use and evaluation not established.",
           "corroborated": false
+        },
+        "UKAT-I7": {
+          "score": 2,
+          "rationale": "Interactive campus and choice narrative demonstrates a relevant digital information approach.",
+          "limitation": "Game prototype; no evaluated learner outcomes or advising adoption.",
+          "corroborated": false
+        },
+        "UKAT-R5": {
+          "score": 1,
+          "rationale": "Game is designed to explain choices and programme navigation.",
+          "limitation": "Game prototype; no evaluated learner outcomes or advising adoption.",
+          "corroborated": false
+        },
+        "UKAT-R6": {
+          "score": 1,
+          "rationale": "Prototype explores decisions about subjects and pathways.",
+          "limitation": "Game prototype; no evaluated learner outcomes or advising adoption.",
+          "corroborated": false
         }
       }
     },
@@ -1209,6 +1721,30 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Curriculum tools support professional learning and team reflection.",
           "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
           "corroborated": false
+        },
+        "UKAT-I1": {
+          "score": 2,
+          "rationale": "Collaborative educational development reflects institutional and sector context.",
+          "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
+          "corroborated": false
+        },
+        "UKAT-I2": {
+          "score": 2,
+          "rationale": "Curriculum design and NorthStar support knowledge of programme structures.",
+          "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
+          "corroborated": false
+        },
+        "UKAT-I3": {
+          "score": 2,
+          "rationale": "Programme design and validation work demonstrate knowledge of academic requirements.",
+          "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
+          "corroborated": false
+        },
+        "UKAT-P4": {
+          "score": 1,
+          "rationale": "Curriculum enhancement tools are adjacent to quality improvement in advising.",
+          "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
+          "corroborated": false
         }
       }
     },
@@ -1239,6 +1775,12 @@ window.PORTFOLIO_CONFIG = {
           "score": 2,
           "rationale": "Scholarly dissemination and professional activities recorded.",
           "limitation": "Bibliographic index overlaps other records; full texts and uptake not assessed.",
+          "corroborated": false
+        },
+        "UKAT-P3": {
+          "score": 1,
+          "rationale": "Bibliography includes advising and flexible pathways scholarship.",
+          "limitation": "Bibliographic index overlaps original works; no new independent contribution.",
           "corroborated": false
         }
       }
@@ -1308,7 +1850,30 @@ window.PORTFOLIO_CONFIG = {
     "PSF-A2": "Show enacted practice, effectiveness and learner experience.",
     "PSF-A3": "Add original assessment/feedback artefacts, evaluation and ungrading scholarship.",
     "PSF-A4": "Demonstrate learner guidance outcomes and equitable pathways.",
-    "PSF-A5": "Show critical reflection, CPD and evidence of resulting change."
+    "PSF-A5": "Show critical reflection, CPD and evidence of resulting change.",
+    "UKAT-C1": "Show how advising values inform actual decisions and practice.",
+    "UKAT-C2": "Identify advising theories and demonstrate their application.",
+    "UKAT-C3": "Provide advising handbook, operating model and actual interactions.",
+    "UKAT-C4": "Define outcomes and evaluate learner experience, decisions and progression.",
+    "UKAT-C5": "Evidence accessibility, equity and responses to diverse needs.",
+    "UKAT-I1": "Link role and decisions to institutional strategy and culture.",
+    "UKAT-I2": "Provide validated pathway guides, rules and examples of academically appropriate options.",
+    "UKAT-I3": "Provide programme rules, procedures, escalation and policy application.",
+    "UKAT-I4": "Provide privacy/confidentiality procedures, professional boundaries and relevant legal training; no private student records.",
+    "UKAT-I5": "Provide aggregate student needs and experience data, including underrepresented populations.",
+    "UKAT-I6": "Provide referral/resource directory and evidence of appropriate signposting.",
+    "UKAT-I7": "Show advising data use, digital tools, data governance and effectiveness.",
+    "UKAT-R1": "Provide anonymised reflective examples of empathetic listening and accessible advising.",
+    "UKAT-R2": "Provide anonymised evidence of inclusive, respectful advising communication.",
+    "UKAT-R3": "Show how advising helps students build confidence and address challenges.",
+    "UKAT-R4": "Provide meeting design, anonymised examples, feedback and outcomes.",
+    "UKAT-R5": "Show examples of explaining curricular purpose and pathway consequences.",
+    "UKAT-R6": "Show examples of student-owned planning, decisions and follow-up.",
+    "UKAT-R7": "Document effective collaboration and referral pathways with campus services.",
+    "UKAT-P1": "Show how student feedback shapes advising design and provision.",
+    "UKAT-P2": "Evidence sensitive and equitable practice in advising, not just general teaching.",
+    "UKAT-P3": "Document advising-specific scholarship, CPD, reflection and resulting practice changes.",
+    "UKAT-P4": "Show quality processes, completed evaluations and implementation of improvements."
   },
   "restrictedPrompts": [
     {
@@ -1923,5 +2488,467 @@ window.PORTFOLIO_CONFIG = {
       "E02 E03",
       "Connect scholarship and strategy to programme enactment; evaluate learner outcomes."
     ]
-  ]
+  ],
+  "ukatSeed": {
+    "E01": {
+      "UKAT-C1": {
+        "score": 3,
+        "rationale": "Learner support and choice underpin the UEM and academic/holistic advising proposals.",
+        "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+        "corroborated": false
+      },
+      "UKAT-C3": {
+        "score": 2,
+        "rationale": "Institutional discussion paper addresses academic and holistic advising.",
+        "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+        "corroborated": false
+      },
+      "UKAT-C4": {
+        "score": 2,
+        "rationale": "Support and choice articulate intended outcomes, not achieved outcomes.",
+        "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+        "corroborated": false
+      },
+      "UKAT-C5": {
+        "score": 2,
+        "rationale": "Access and learner participation are institutional design concerns.",
+        "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+        "corroborated": false
+      },
+      "UKAT-I1": {
+        "score": 3,
+        "rationale": "UEM links educational strategy to institutional arrangements.",
+        "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+        "corroborated": false
+      },
+      "UKAT-I2": {
+        "score": 3,
+        "rationale": "Flexible pathways and curriculum design documented.",
+        "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+        "corroborated": false
+      },
+      "UKAT-I3": {
+        "score": 3,
+        "rationale": "Governance, curriculum requirements and system planning are part of institutional work.",
+        "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+        "corroborated": false
+      },
+      "UKAT-I7": {
+        "score": 2,
+        "rationale": "Student record and timetabling systems considered from educational perspective.",
+        "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+        "corroborated": false
+      },
+      "UKAT-P1": {
+        "score": 3,
+        "rationale": "Learner Assembly and model co-development incorporate student perspectives.",
+        "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+        "corroborated": false
+      },
+      "UKAT-P3": {
+        "score": 2,
+        "rationale": "Advising discussion paper and professional collaboration contribute to development.",
+        "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+        "corroborated": false
+      },
+      "UKAT-P4": {
+        "score": 2,
+        "rationale": "UEM implementation review offers a basis for evaluating institutional support; advising-specific outcomes need evidence.",
+        "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+        "corroborated": false
+      }
+    },
+    "E02": {
+      "UKAT-I2": {
+        "score": 3,
+        "rationale": "Published work on flexible learning pathways directly informs knowledge of curricular options.",
+        "limitation": "Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
+        "corroborated": false
+      },
+      "UKAT-C3": {
+        "score": 2,
+        "rationale": "Flexible pathway design informs the context for academic advising.",
+        "limitation": "Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
+        "corroborated": false
+      },
+      "UKAT-P3": {
+        "score": 2,
+        "rationale": "Published educational discussion informs advising-related curriculum design.",
+        "limitation": "Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
+        "corroborated": false
+      }
+    },
+    "E03": {
+      "UKAT-C1": {
+        "score": 3,
+        "rationale": "Personalised academic advising centres student interests and informed choice.",
+        "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+        "corroborated": false
+      },
+      "UKAT-C3": {
+        "score": 3,
+        "rationale": "Structured exploration, informed choice and continuing support are documented approaches.",
+        "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+        "corroborated": false
+      },
+      "UKAT-C4": {
+        "score": 2,
+        "rationale": "Viable pathways and developing interests are stated aims.",
+        "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+        "corroborated": false
+      },
+      "UKAT-C5": {
+        "score": 2,
+        "rationale": "Personalised support addresses individual aspirations; equitable outcomes not yet evidenced.",
+        "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+        "corroborated": false
+      },
+      "UKAT-I1": {
+        "score": 2,
+        "rationale": "Role connects programme and institutional educational commitments.",
+        "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+        "corroborated": false
+      },
+      "UKAT-I2": {
+        "score": 3,
+        "rationale": "General education design and subject/pathway choices are core responsibilities.",
+        "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+        "corroborated": false
+      },
+      "UKAT-I3": {
+        "score": 2,
+        "rationale": "Advising explicitly connects interests with programme requirements.",
+        "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+        "corroborated": false
+      },
+      "UKAT-R4": {
+        "score": 2,
+        "rationale": "Structured personalised advising described; anonymised meeting records needed.",
+        "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+        "corroborated": false
+      },
+      "UKAT-R5": {
+        "score": 3,
+        "rationale": "Advising connects student choices to curriculum requirements and viable pathways.",
+        "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+        "corroborated": false
+      },
+      "UKAT-R6": {
+        "score": 3,
+        "rationale": "Supporting students in navigating subject choices is a substantive role.",
+        "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+        "corroborated": false
+      },
+      "UKAT-P1": {
+        "score": 3,
+        "rationale": "Learner interests and individual pathway needs inform advising.",
+        "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+        "corroborated": false
+      },
+      "UKAT-P2": {
+        "score": 2,
+        "rationale": "Personalised learner-centred approach stated; fairness in practice needs evidence.",
+        "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+        "corroborated": false
+      },
+      "UKAT-P4": {
+        "score": 2,
+        "rationale": "Continuing development of advising through reflection and feedback described.",
+        "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+        "corroborated": false
+      }
+    },
+    "E04": {
+      "UKAT-C2": {
+        "score": 1,
+        "rationale": "Research-informed advising evaluation provides a starting point for examining relevant theory; named theories not yet reviewed.",
+        "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+        "corroborated": false
+      },
+      "UKAT-C4": {
+        "score": 2,
+        "rationale": "Evaluation targets how students experience choices and pathway formation.",
+        "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+        "corroborated": false
+      },
+      "UKAT-I5": {
+        "score": 1,
+        "rationale": "Design seeks to understand student experiences; findings not yet available.",
+        "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+        "corroborated": false
+      },
+      "UKAT-I7": {
+        "score": 1,
+        "rationale": "Aggregate operational indicators are proposed for evaluation.",
+        "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+        "corroborated": false
+      },
+      "UKAT-P1": {
+        "score": 2,
+        "rationale": "Student-partner interpretation is built into evaluation design.",
+        "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+        "corroborated": false
+      },
+      "UKAT-P3": {
+        "score": 2,
+        "rationale": "Advising-specific developmental research is planned.",
+        "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+        "corroborated": false
+      },
+      "UKAT-P4": {
+        "score": 2,
+        "rationale": "Design explicitly evaluates and develops advising across delivery cycles.",
+        "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+        "corroborated": false
+      }
+    },
+    "E05": {
+      "UKAT-I2": {
+        "score": 2,
+        "rationale": "Curriculum coherence and framework analysis support understanding of programme structures.",
+        "limitation": "Curriculum intelligence is adjacent decision support, not evidence that tools are used in advising interactions.",
+        "corroborated": false
+      },
+      "UKAT-I7": {
+        "score": 2,
+        "rationale": "Digital curriculum analysis is relevant to programme information; direct advising use requires evidence.",
+        "limitation": "Curriculum intelligence is adjacent decision support, not evidence that tools are used in advising interactions.",
+        "corroborated": false
+      }
+    },
+    "E06": {
+      "UKAT-P3": {
+        "score": 1,
+        "rationale": "Open educational scholarship supports broader professional learning; explicit advising application needed.",
+        "limitation": "General pedagogical scholarship is transferable but not automatically advising scholarship or impact.",
+        "corroborated": false
+      }
+    },
+    "E07": {
+      "UKAT-C5": {
+        "score": 1,
+        "rationale": "Inclusive teaching provides relevant background for equitable advising.",
+        "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
+        "corroborated": false
+      },
+      "UKAT-R1": {
+        "score": 1,
+        "rationale": "Illustrative learner reflections suggest supportive educational practice, not documented advising relationships.",
+        "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
+        "corroborated": false
+      },
+      "UKAT-R2": {
+        "score": 1,
+        "rationale": "Reflective tasks and feedback provide related communication examples; advising-specific evidence needed.",
+        "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
+        "corroborated": false
+      },
+      "UKAT-R3": {
+        "score": 1,
+        "rationale": "Scaffolded tasks and feedback illustrate encouragement in teaching, not verified advising.",
+        "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
+        "corroborated": false
+      },
+      "UKAT-P2": {
+        "score": 1,
+        "rationale": "Inclusive teaching provides transferable evidence; advising-specific fairness needs examination.",
+        "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
+        "corroborated": false
+      }
+    },
+    "E08": {
+      "UKAT-C5": {
+        "score": 2,
+        "rationale": "UDL and learner partnership inform inclusive educational design; connection to advising needs articulation.",
+        "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
+        "corroborated": false
+      },
+      "UKAT-P1": {
+        "score": 2,
+        "rationale": "Co-design with learners provides a relevant student-partnership approach.",
+        "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
+        "corroborated": false
+      },
+      "UKAT-P2": {
+        "score": 1,
+        "rationale": "Inclusive pedagogy provides background, not independent evidence of advising conduct.",
+        "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
+        "corroborated": false
+      },
+      "UKAT-P3": {
+        "score": 1,
+        "rationale": "Mentoring and professional learning are relevant background, not advising-specific CPD.",
+        "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
+        "corroborated": false
+      }
+    },
+    "E10": {
+      "UKAT-P3": {
+        "score": 1,
+        "rationale": "Doctoral inquiry into learner-centred institutional enactment relates to professional learning.",
+        "limitation": "Ongoing doctoral inquiry; advising-specific application and findings not established.",
+        "corroborated": false
+      }
+    },
+    "E12": {
+      "UKAT-I7": {
+        "score": 2,
+        "rationale": "Interactive campus and choice narrative demonstrates a relevant digital information approach.",
+        "limitation": "Game prototype; no evaluated learner outcomes or advising adoption.",
+        "corroborated": false
+      },
+      "UKAT-R5": {
+        "score": 1,
+        "rationale": "Game is designed to explain choices and programme navigation.",
+        "limitation": "Game prototype; no evaluated learner outcomes or advising adoption.",
+        "corroborated": false
+      },
+      "UKAT-R6": {
+        "score": 1,
+        "rationale": "Prototype explores decisions about subjects and pathways.",
+        "limitation": "Game prototype; no evaluated learner outcomes or advising adoption.",
+        "corroborated": false
+      }
+    },
+    "E13": {
+      "UKAT-I1": {
+        "score": 2,
+        "rationale": "Collaborative educational development reflects institutional and sector context.",
+        "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
+        "corroborated": false
+      },
+      "UKAT-I2": {
+        "score": 2,
+        "rationale": "Curriculum design and NorthStar support knowledge of programme structures.",
+        "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
+        "corroborated": false
+      },
+      "UKAT-I3": {
+        "score": 2,
+        "rationale": "Programme design and validation work demonstrate knowledge of academic requirements.",
+        "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
+        "corroborated": false
+      },
+      "UKAT-P4": {
+        "score": 1,
+        "rationale": "Curriculum enhancement tools are adjacent to quality improvement in advising.",
+        "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
+        "corroborated": false
+      }
+    },
+    "E14": {
+      "UKAT-P3": {
+        "score": 1,
+        "rationale": "Bibliography includes advising and flexible pathways scholarship.",
+        "limitation": "Bibliographic index overlaps original works; no new independent contribution.",
+        "corroborated": false
+      }
+    }
+  },
+  "ukatReview": {
+    "source": "https://www.ukat.ac.uk/standards/professional-recognition",
+    "frameworkPDF": "https://www.ukat.ac.uk/media/idqht4uh/ukat-professional-framework-for-academic-advising-and-personal-tutoring.pdf",
+    "affiliate": [
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "I4",
+      "I6",
+      "I7",
+      "R1",
+      "R2",
+      "R3",
+      "R6",
+      "P1",
+      "P2"
+    ],
+    "descriptors": [
+      {
+        "id": "RAA",
+        "name": "Recognised Affiliate Advisor",
+        "summary": "Effective support within a more limited advising role; specified competencies plus relevant scholarship.",
+        "gap": "Check the 13 specified competencies and demonstrate effectiveness, including confidentiality, signposting and direct advising interactions."
+      },
+      {
+        "id": "RPA",
+        "name": "Recognised Practitioner in Advising",
+        "summary": "Broad effectiveness in direct advising or tutoring across the four components, informed by scholarship.",
+        "gap": "Consolidate comprehensive advising evidence, including direct interactions, referral knowledge and student outcomes."
+      },
+      {
+        "id": "RSA",
+        "name": "Recognised Senior Advisor",
+        "summary": "Sustained effectiveness through leading, organising, coordinating or mentoring local advising provision.",
+        "gap": "BA Arts advising leadership and UEM advising development are relevant. Verify team coordination, mentor support, implementation across competencies, advising scholarship and sustained effectiveness.",
+        "criteria": [
+          [
+            "Local advising leadership",
+            "E01 E03",
+            "Show how conceptual and informational competencies underpin local provision."
+          ],
+          [
+            "Developing others",
+            "E03 E13",
+            "Provide advising-specific evidence of coordination, adviser development and relational practice."
+          ],
+          [
+            "Scholarship and professional development",
+            "E01 E04",
+            "Show how relevant scholarship is applied to leadership and evaluated."
+          ]
+        ]
+      },
+      {
+        "id": "RLA",
+        "name": "Recognised Leader in Advising",
+        "summary": "Sustained strategic impact on advising quality at institutional or wider scope.",
+        "gap": "Potential longer-term case; general institutional leadership is not sufficient. All five strategic requirements need separate evidence.",
+        "criteria": [
+          [
+            "Strategic advising quality",
+            "E01 E03",
+            "Trace strategic advising decisions to sustained improvements in provision and student success."
+          ],
+          [
+            "Organisational strategies and support for others",
+            "E01 E03",
+            "Evidence implementation of advising policies, adviser support and mentoring."
+          ],
+          [
+            "Championing the UKAT framework",
+            "",
+            "No public evidence currently evaluated of active institutional or wider promotion of the UKAT framework. Explicit requirement; do not infer from general leadership or this portfolio mapping."
+          ],
+          [
+            "Sustained advising-specific CPD",
+            "E04 E14",
+            "Provide dated advising professional learning, reflection and resulting change."
+          ],
+          [
+            "Critical advising scholarship",
+            "E01 E04",
+            "Trace critical engagement with advising literature into strategy and evaluation. SPADE findings are not yet established."
+          ]
+        ]
+      }
+    ],
+    "cases": [
+      [
+        "Institutional advising strategy (2021–2026)",
+        "E01 E02",
+        "Trace the 2023 academic and holistic advising discussion paper and related pathways work to actual adoption."
+      ],
+      [
+        "BA Arts academic advising (2026 onwards)",
+        "E03",
+        "Show programme-level leadership, adviser development, student-facing practice and outcomes."
+      ],
+      [
+        "SPADE developmental evaluation",
+        "E04",
+        "Document research design, findings when available and evidence of enhancement; distinguish future work from completed impact."
+      ]
+    ]
+  }
 };

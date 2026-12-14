@@ -4,3 +4,5 @@
 #restricted button{font:inherit;border:1px solid var(--blue);border-radius:5px;padding:8px 12px;background:var(--blue);color:white;cursor:pointer}#restricted input,#restricted select{font:inherit;padding:7px;max-width:100%}.p-contributions details,.p-record details{margin:8px 0}.p-contributions summary,.p-record summary{cursor:pointer;color:var(--blue)}@media print{#restricted-editor,#restricted button,#include-restricted{display:none!important}}
 
 #psf-review[hidden],#psf-method[hidden],#nprf-method[hidden]{display:none!important}#psf-review .p-record h3{margin:6px 0}#psf-review .p-contributions p{overflow-wrap:anywhere}#framework{max-width:100%;font-weight:600}
+
+#ukat-review[hidden],#ukat-method[hidden]{display:none!important}#ukat-review .p-record h3{margin:6px 0}#ukat-review .p-contributions p{overflow-wrap:anywhere}#ukat-review .p-score a{white-space:nowrap}
