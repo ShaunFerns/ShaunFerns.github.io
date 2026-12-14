@@ -31,3 +31,6 @@ Rebranded the landing page, academic profile and professional journey as a Profe
 
 ## v0.5.4 — framework selector placement
 Moved the framework picker from the top of the portfolio into the attainment dashboard, immediately before the assessment heading and chart. Existing navigation, deep links, evidence and scores are unchanged.
+
+## v0.5.5 — streamlined assessment
+Removed the recorded independent review form, chart mode, metric and gap-table column for all frameworks. Existing legacy review values are preserved in browser snapshots and are not overwritten on self-assessment save. Restricted corroboration and the authorised evidence scenario remain separate. Selector stays in the dashboard. No changes to scores or evidence.
