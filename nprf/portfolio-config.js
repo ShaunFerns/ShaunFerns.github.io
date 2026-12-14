@@ -1,5 +1,5 @@
 window.PORTFOLIO_CONFIG = {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "frameworks": [
     {
       "id": "nprf-prototype",
@@ -99,6 +99,116 @@ window.PORTFOLIO_CONFIG = {
           ]
         }
       ]
+    },
+    {
+      "id": "psf-2023",
+      "name": "Advance HE · PSF 2023",
+      "status": "Official PSF dimensions, paraphrased; local developmental evidence-strength rubric, not official Fellowship assessment",
+      "source": "https://advance-he.ac.uk/expertise/educational-excellence/professional-standards-framework/",
+      "levels": [
+        "Initial evidence",
+        "Applied evidence",
+        "Substantial evidence",
+        "Corroborated impact"
+      ],
+      "pillars": [
+        {
+          "id": "PV",
+          "name": "Professional Values",
+          "color": "#9a702c",
+          "indicators": [
+            [
+              "PSF-V1",
+              "Respect learners",
+              "Respect individual learners and diverse groups."
+            ],
+            [
+              "PSF-V2",
+              "Engagement and equity",
+              "Promote engagement and equitable opportunities to succeed."
+            ],
+            [
+              "PSF-V3",
+              "Evidence-informed practice",
+              "Draw on scholarship, research, professional learning or other evidence."
+            ],
+            [
+              "PSF-V4",
+              "Wider HE context",
+              "Respond to the wider context of higher education and its implications."
+            ],
+            [
+              "PSF-V5",
+              "Collaboration",
+              "Collaborate with others to enhance practice."
+            ]
+          ]
+        },
+        {
+          "id": "PK",
+          "name": "Core Knowledge",
+          "color": "#326a91",
+          "indicators": [
+            [
+              "PSF-K1",
+              "How learners learn",
+              "Understand how learners learn generally and within specific subjects."
+            ],
+            [
+              "PSF-K2",
+              "Approaches to learning",
+              "Select teaching and learning support approaches appropriate to subject and level."
+            ],
+            [
+              "PSF-K3",
+              "Critical evaluation",
+              "Use critical evaluation as a basis for effective practice."
+            ],
+            [
+              "PSF-K4",
+              "Technology and resources",
+              "Use digital and other technologies and resources appropriately."
+            ],
+            [
+              "PSF-K5",
+              "Quality assurance and enhancement",
+              "Understand QA and enhancement requirements and their implications."
+            ]
+          ]
+        },
+        {
+          "id": "PA",
+          "name": "Areas of Activity",
+          "color": "#28634d",
+          "indicators": [
+            [
+              "PSF-A1",
+              "Design and planning",
+              "Design and plan learning activities and programmes."
+            ],
+            [
+              "PSF-A2",
+              "Teaching and supporting learning",
+              "Teach or support learning through appropriate approaches and environments."
+            ],
+            [
+              "PSF-A3",
+              "Assessment and feedback",
+              "Assess and give feedback for learning."
+            ],
+            [
+              "PSF-A4",
+              "Guidance and support",
+              "Support and guide learners."
+            ],
+            [
+              "PSF-A5",
+              "Continuing development",
+              "Enhance practice through continuing professional development."
+            ]
+          ]
+        }
+      ]
     }
   ],
   "evidence": [
@@ -111,7 +221,15 @@ window.PORTFOLIO_CONFIG = {
         "K4",
         "B3",
         "B4",
-        "D3"
+        "D3",
+        "PSF-V2",
+        "PSF-V3",
+        "PSF-V4",
+        "PSF-V5",
+        "PSF-K3",
+        "PSF-K5",
+        "PSF-A1",
+        "PSF-A4"
       ],
       "Review reports, implementation evidence and personal contribution; distinguish team achievements from institutional outcomes."
     ],
@@ -122,7 +240,11 @@ window.PORTFOLIO_CONFIG = {
       [
         "K2",
         "K4",
-        "D3"
+        "D3",
+        "PSF-V3",
+        "PSF-V4",
+        "PSF-K5",
+        "PSF-A1"
       ],
       "Identify the specific publication and its subsequent use."
     ],
@@ -133,7 +255,13 @@ window.PORTFOLIO_CONFIG = {
       [
         "B1",
         "B3",
-        "D3"
+        "D3",
+        "PSF-V1",
+        "PSF-V2",
+        "PSF-V5",
+        "PSF-K2",
+        "PSF-A1",
+        "PSF-A4"
       ],
       "Document advising design, student feedback and pathway outcomes."
     ],
@@ -145,7 +273,11 @@ window.PORTFOLIO_CONFIG = {
         "K2",
         "K3",
         "B1",
-        "B3"
+        "B3",
+        "PSF-V1",
+        "PSF-V3",
+        "PSF-V5",
+        "PSF-K3"
       ],
       "Distinguish research design from findings; retain participant evidence privately."
     ],
@@ -157,7 +289,12 @@ window.PORTFOLIO_CONFIG = {
         "K4",
         "K3",
         "D4",
-        "D3"
+        "D3",
+        "PSF-V3",
+        "PSF-K3",
+        "PSF-K4",
+        "PSF-K5",
+        "PSF-A1"
       ],
       "Gather review examples, usability evidence and programme-team feedback."
     ],
@@ -171,7 +308,13 @@ window.PORTFOLIO_CONFIG = {
         "D1",
         "B3",
         "B4",
-        "D4"
+        "D4",
+        "PSF-V3",
+        "PSF-V5",
+        "PSF-K2",
+        "PSF-K4",
+        "PSF-A2",
+        "PSF-A5"
       ],
       "Verify dated download statistics, additional documented adoption, individual leadership contribution, sustained influence and outcomes. Seek permission for restricted corroboration separately."
     ],
@@ -183,7 +326,17 @@ window.PORTFOLIO_CONFIG = {
         "K1",
         "B1",
         "D1",
-        "D2"
+        "D2",
+        "PSF-V1",
+        "PSF-V2",
+        "PSF-K1",
+        "PSF-K2",
+        "PSF-K3",
+        "PSF-K4",
+        "PSF-A1",
+        "PSF-A2",
+        "PSF-A3",
+        "PSF-A4"
       ],
       "Select concrete teaching and assessment examples and evidence of learner outcomes."
     ],
@@ -194,7 +347,13 @@ window.PORTFOLIO_CONFIG = {
       [
         "B1",
         "B3",
-        "D1"
+        "D1",
+        "PSF-V1",
+        "PSF-V2",
+        "PSF-V5",
+        "PSF-K2",
+        "PSF-A3",
+        "PSF-A5"
       ],
       "Identify examples of learner influence on decisions and resulting changes."
     ],
@@ -205,7 +364,9 @@ window.PORTFOLIO_CONFIG = {
       [
         "B3",
         "D4",
-        "D1"
+        "D1",
+        "PSF-V4",
+        "PSF-K4"
       ],
       "Explain educational design and community learning contribution; substantiate reach and outcomes."
     ],
@@ -216,7 +377,11 @@ window.PORTFOLIO_CONFIG = {
       [
         "K2",
         "K3",
-        "B2"
+        "B2",
+        "PSF-V3",
+        "PSF-V4",
+        "PSF-K3",
+        "PSF-A5"
       ],
       "Distinguish ongoing research from completed findings and impact."
     ],
@@ -226,7 +391,9 @@ window.PORTFOLIO_CONFIG = {
       "profile.html",
       [
         "B2",
-        "B4"
+        "B4",
+        "PSF-V5",
+        "PSF-A5"
       ],
       "Add appropriate evidence of professional learning and recognition; no automatic equivalence between frameworks."
     ],
@@ -237,7 +404,11 @@ window.PORTFOLIO_CONFIG = {
       [
         "D1",
         "D4",
-        "B1"
+        "B1",
+        "PSF-V2",
+        "PSF-K4",
+        "PSF-A1",
+        "PSF-A4"
       ],
       "Distinguish a prototype from evaluated learner use."
     ],
@@ -248,7 +419,13 @@ window.PORTFOLIO_CONFIG = {
       [
         "B4",
         "B3",
-        "K4"
+        "K4",
+        "PSF-V4",
+        "PSF-V5",
+        "PSF-K2",
+        "PSF-K5",
+        "PSF-A1",
+        "PSF-A5"
       ],
       "Corroborate scope, responsibility and sustained educational change."
     ],
@@ -258,7 +435,9 @@ window.PORTFOLIO_CONFIG = {
       "publications.html",
       [
         "K2",
-        "K1"
+        "K1",
+        "PSF-V3",
+        "PSF-A5"
       ],
       "Select relevant outputs; publication counts alone do not establish impact."
     ]
@@ -298,6 +477,54 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Model integrates support, choice and experience with curriculum guidance.",
           "limitation": "Team contribution; original report and individual attribution not independently assessed.",
           "corroborated": false
+        },
+        "PSF-V2": {
+          "score": 3,
+          "rationale": "Learner choice, support and access inform the education model.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false
+        },
+        "PSF-V3": {
+          "score": 3,
+          "rationale": "Institutional model co-development and implementation review documented.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false
+        },
+        "PSF-V4": {
+          "score": 3,
+          "rationale": "University-wide strategy, governance and systems shape decisions.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false
+        },
+        "PSF-V5": {
+          "score": 3,
+          "rationale": "Co-development with staff and learners over five years.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false
+        },
+        "PSF-K3": {
+          "score": 3,
+          "rationale": "Implementation examined and reported in UEM Final Report.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false
+        },
+        "PSF-K5": {
+          "score": 3,
+          "rationale": "Curriculum support, validation and academic governance work.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false
+        },
+        "PSF-A1": {
+          "score": 3,
+          "rationale": "Education model and curriculum guidance inform programme design.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false
+        },
+        "PSF-A4": {
+          "score": 2,
+          "rationale": "Support and choice are model priorities; advising guidance developed.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false
         }
       }
     },
@@ -323,6 +550,30 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Discussion paper addresses flexible pathways; implementation not evidenced.",
           "limitation": "Bibliographic record and summary; not full paper or learner outcomes.",
           "corroborated": false
+        },
+        "PSF-V3": {
+          "score": 2,
+          "rationale": "Published flexible pathways discussion paper.",
+          "limitation": "Publication record and summary; not full-text or implementation evaluation.",
+          "corroborated": false
+        },
+        "PSF-V4": {
+          "score": 3,
+          "rationale": "Connects curricular flexibility with institutional arrangements.",
+          "limitation": "Publication record and summary; not full-text or implementation evaluation.",
+          "corroborated": false
+        },
+        "PSF-K5": {
+          "score": 2,
+          "rationale": "Addresses curriculum structures and requirements.",
+          "limitation": "Publication record and summary; not full-text or implementation evaluation.",
+          "corroborated": false
+        },
+        "PSF-A1": {
+          "score": 2,
+          "rationale": "Proposes flexible curriculum design.",
+          "limitation": "Publication record and summary; not full-text or implementation evaluation.",
+          "corroborated": false
         }
       }
     },
@@ -347,6 +598,42 @@ window.PORTFOLIO_CONFIG = {
           "score": 3,
           "rationale": "Led general education design and implements structured personalised pathway advising.",
           "limitation": "Student experiences, equity and pathway outcomes need evaluation.",
+          "corroborated": false
+        },
+        "PSF-V1": {
+          "score": 2,
+          "rationale": "Personalised academic advising attends to individual interests.",
+          "limitation": "Student outcomes and equitable access need evaluation.",
+          "corroborated": false
+        },
+        "PSF-V2": {
+          "score": 2,
+          "rationale": "Supports informed choice and viable pathways.",
+          "limitation": "Student outcomes and equitable access need evaluation.",
+          "corroborated": false
+        },
+        "PSF-V5": {
+          "score": 2,
+          "rationale": "Advising connects learners and programme colleagues.",
+          "limitation": "Student outcomes and equitable access need evaluation.",
+          "corroborated": false
+        },
+        "PSF-K2": {
+          "score": 2,
+          "rationale": "Structured individual guidance appropriate to flexible degree.",
+          "limitation": "Student outcomes and equitable access need evaluation.",
+          "corroborated": false
+        },
+        "PSF-A1": {
+          "score": 3,
+          "rationale": "General education design within BA Arts.",
+          "limitation": "Student outcomes and equitable access need evaluation.",
+          "corroborated": false
+        },
+        "PSF-A4": {
+          "score": 3,
+          "rationale": "Academic Advising Lead implements personalised pathway support.",
+          "limitation": "Student outcomes and equitable access need evaluation.",
           "corroborated": false
         }
       }
@@ -379,6 +666,30 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Student-partner interpretation workshops are proposed.",
           "limitation": "Research in development; no completed findings or partnership outcomes.",
           "corroborated": false
+        },
+        "PSF-V1": {
+          "score": 2,
+          "rationale": "Evaluation focuses on learner experience.",
+          "limitation": "Research ongoing; no completed findings.",
+          "corroborated": false
+        },
+        "PSF-V3": {
+          "score": 2,
+          "rationale": "Research-informed developmental evaluation design.",
+          "limitation": "Research ongoing; no completed findings.",
+          "corroborated": false
+        },
+        "PSF-V5": {
+          "score": 1,
+          "rationale": "Student-partner interpretation workshops planned.",
+          "limitation": "Research ongoing; no completed findings.",
+          "corroborated": false
+        },
+        "PSF-K3": {
+          "score": 2,
+          "rationale": "Proposed triangulation of operational and qualitative evidence.",
+          "limitation": "Research ongoing; no completed findings.",
+          "corroborated": false
         }
       }
     },
@@ -409,6 +720,36 @@ window.PORTFOLIO_CONFIG = {
           "score": 2,
           "rationale": "Analysis makes pathway and curriculum relationships visible.",
           "limitation": "Independent validation, uptake and curriculum change not established.",
+          "corroborated": false
+        },
+        "PSF-V3": {
+          "score": 3,
+          "rationale": "Structured evidence-informed curriculum review reports.",
+          "limitation": "Independent validation, use and improvements require corroboration.",
+          "corroborated": false
+        },
+        "PSF-K3": {
+          "score": 2,
+          "rationale": "Curriculum analysis and feedback methodology in development.",
+          "limitation": "Independent validation, use and improvements require corroboration.",
+          "corroborated": false
+        },
+        "PSF-K4": {
+          "score": 3,
+          "rationale": "Digital curriculum intelligence supports programme-team judgement.",
+          "limitation": "Independent validation, use and improvements require corroboration.",
+          "corroborated": false
+        },
+        "PSF-K5": {
+          "score": 3,
+          "rationale": "Alignment and coherence analysis support programme enhancement.",
+          "limitation": "Independent validation, use and improvements require corroboration.",
+          "corroborated": false
+        },
+        "PSF-A1": {
+          "score": 3,
+          "rationale": "Tools help teams examine programme design and assessment relationships.",
+          "limitation": "Independent validation, use and improvements require corroboration.",
           "corroborated": false
         }
       }
@@ -453,6 +794,42 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "The second volume is openly disseminated via Canadian and Irish educational resource platforms and provides practical technology tools for teaching.",
           "limitation": "Document how educators used the tools and resulting changes in practice.",
           "corroborated": false
+        },
+        "PSF-V3": {
+          "score": 3,
+          "rationale": "Published active-learning and technology handbooks translate scholarship into practical resources.",
+          "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+          "corroborated": false
+        },
+        "PSF-V5": {
+          "score": 3,
+          "rationale": "Irish–Canadian collaboration independently documented.",
+          "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+          "corroborated": false
+        },
+        "PSF-K2": {
+          "score": 3,
+          "rationale": "Practical cross-disciplinary teaching approaches published.",
+          "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+          "corroborated": false
+        },
+        "PSF-K4": {
+          "score": 3,
+          "rationale": "Technology Tools volume supports educational use of digital resources.",
+          "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+          "corroborated": false
+        },
+        "PSF-A2": {
+          "score": 2,
+          "rationale": "Practical teaching strategies disseminated to educators.",
+          "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+          "corroborated": false
+        },
+        "PSF-A5": {
+          "score": 3,
+          "rationale": "Glasgow public staff-development guide cites the handbook.",
+          "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+          "corroborated": false
         }
       }
     },
@@ -484,6 +861,66 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Co-developed project criteria, mid-module feedback and audio feedback described.",
           "limitation": "Selected student reflections not representative; assessment artefacts and systematic outcome data needed.",
           "corroborated": false
+        },
+        "PSF-V1": {
+          "score": 3,
+          "rationale": "Authentic assessment, choice and reflective learning attend to learner differences.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false
+        },
+        "PSF-V2": {
+          "score": 3,
+          "rationale": "Missions and varied learning opportunities support engagement.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false
+        },
+        "PSF-K1": {
+          "score": 2,
+          "rationale": "Reflective tasks and learner comments show attention to learning processes.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false
+        },
+        "PSF-K2": {
+          "score": 3,
+          "rationale": "Multiple creative media learning activities and environments documented.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false
+        },
+        "PSF-K3": {
+          "score": 2,
+          "rationale": "Student reflection and mid-module feedback inform practice.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false
+        },
+        "PSF-K4": {
+          "score": 3,
+          "rationale": "Digital tasks, tutorials and collaborative tools implemented.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false
+        },
+        "PSF-A1": {
+          "score": 3,
+          "rationale": "Missions and learning activities designed for Creative Digital Media.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false
+        },
+        "PSF-A2": {
+          "score": 3,
+          "rationale": "Teaching activities and learner reflections show enactment.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false
+        },
+        "PSF-A3": {
+          "score": 3,
+          "rationale": "Assessment co-design, audio feedback and mid-module feedback documented.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false
+        },
+        "PSF-A4": {
+          "score": 2,
+          "rationale": "Scaffolded tasks and feedback support learners.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false
         }
       }
     },
@@ -508,6 +945,42 @@ window.PORTFOLIO_CONFIG = {
           "score": 3,
           "rationale": "Authentic assessment, reflective practice and UDL across teaching contexts.",
           "limitation": "Overlaps E07; independent accounts of learner/colleague influence and accessibility needed.",
+          "corroborated": false
+        },
+        "PSF-V1": {
+          "score": 3,
+          "rationale": "UDL and inclusive pedagogies described across teaching contexts.",
+          "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+          "corroborated": false
+        },
+        "PSF-V2": {
+          "score": 3,
+          "rationale": "Learner partnership in assessment supports participation.",
+          "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+          "corroborated": false
+        },
+        "PSF-V5": {
+          "score": 3,
+          "rationale": "Peer learning communities and co-design of assessment documented.",
+          "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+          "corroborated": false
+        },
+        "PSF-K2": {
+          "score": 3,
+          "rationale": "Authentic and inclusive assessment approaches used.",
+          "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+          "corroborated": false
+        },
+        "PSF-A3": {
+          "score": 3,
+          "rationale": "Co-developed project criteria and formative feedback documented.",
+          "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+          "corroborated": false
+        },
+        "PSF-A5": {
+          "score": 3,
+          "rationale": "UDL peer learning, mentoring and professional development facilitation described.",
+          "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
           "corroborated": false
         }
       }
@@ -534,6 +1007,18 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Learner-directed exploration and multiple pathways through cultural resources implemented.",
           "limitation": "Award is collective, not an individual award or measurement of learning; outcomes not evaluated.",
           "corroborated": false
+        },
+        "PSF-V4": {
+          "score": 1,
+          "rationale": "Community knowledge exchange reflects wider educational context.",
+          "limitation": "Community learning rather than direct HE evidence; transfer to HE practice needs justification.",
+          "corroborated": false
+        },
+        "PSF-K4": {
+          "score": 2,
+          "rationale": "Digital archive and learner-directed discovery design demonstrate relevant resource expertise.",
+          "limitation": "Community learning rather than direct HE evidence; transfer to HE practice needs justification.",
+          "corroborated": false
         }
       }
     },
@@ -559,6 +1044,30 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Ongoing doctoral study demonstrates professional learning commitment.",
           "limitation": "No thesis findings, methods or progression evidence assessed.",
           "corroborated": false
+        },
+        "PSF-V3": {
+          "score": 1,
+          "rationale": "Research question on learner-centred policy enactment.",
+          "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
+          "corroborated": false
+        },
+        "PSF-V4": {
+          "score": 2,
+          "rationale": "Research addresses institutional commitments and HE context.",
+          "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
+          "corroborated": false
+        },
+        "PSF-K3": {
+          "score": 1,
+          "rationale": "Critical inquiry into learner experience and enactment proposed.",
+          "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
+          "corroborated": false
+        },
+        "PSF-A5": {
+          "score": 2,
+          "rationale": "Ongoing doctoral study demonstrates professional learning commitment.",
+          "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
+          "corroborated": false
         }
       }
     },
@@ -577,6 +1086,18 @@ window.PORTFOLIO_CONFIG = {
           "score": 2,
           "rationale": "SFHEA and support for colleagues reported, not proof of sustained influence.",
           "limitation": "Fellowship portfolio and reflective evidence not assessed; no automatic equivalence.",
+          "corroborated": false
+        },
+        "PSF-V5": {
+          "score": 2,
+          "rationale": "Professional profile describes supporting colleagues.",
+          "limitation": "SFHEA is existing recognition, not proof of new D4 criteria; original reflective record needed.",
+          "corroborated": false
+        },
+        "PSF-A5": {
+          "score": 3,
+          "rationale": "Professional learning across teaching and educational development; SFHEA reported.",
+          "limitation": "SFHEA is existing recognition, not proof of new D4 criteria; original reflective record needed.",
           "corroborated": false
         }
       }
@@ -603,6 +1124,30 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Design intention supports learner choice and familiarisation.",
           "limitation": "Prototype not yet evaluated with learners.",
           "corroborated": false
+        },
+        "PSF-V2": {
+          "score": 1,
+          "rationale": "Design intention supports access to programme information.",
+          "limitation": "Prototype; learner use and evaluation not established.",
+          "corroborated": false
+        },
+        "PSF-K4": {
+          "score": 2,
+          "rationale": "Interactive campus narrative prototype developed.",
+          "limitation": "Prototype; learner use and evaluation not established.",
+          "corroborated": false
+        },
+        "PSF-A1": {
+          "score": 2,
+          "rationale": "Narrative learning environment designed.",
+          "limitation": "Prototype; learner use and evaluation not established.",
+          "corroborated": false
+        },
+        "PSF-A4": {
+          "score": 1,
+          "rationale": "Intended to support campus familiarisation and educational choices.",
+          "limitation": "Prototype; learner use and evaluation not established.",
+          "corroborated": false
         }
       }
     },
@@ -628,6 +1173,42 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Developed curriculum tools and programmes in multiple applied contexts.",
           "limitation": "Independent confirmation of individual contribution, sustained influence and outcomes needed.",
           "corroborated": false
+        },
+        "PSF-V4": {
+          "score": 3,
+          "rationale": "Industry-informed programmes respond to sector and institutional context.",
+          "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+          "corroborated": false
+        },
+        "PSF-V5": {
+          "score": 3,
+          "rationale": "CoCREATE, IMPACT and industry/public-service collaboration.",
+          "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+          "corroborated": false
+        },
+        "PSF-K2": {
+          "score": 3,
+          "rationale": "Applied programme design across disciplinary contexts.",
+          "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+          "corroborated": false
+        },
+        "PSF-K5": {
+          "score": 3,
+          "rationale": "NorthStar curriculum tool supports programme design and review.",
+          "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+          "corroborated": false
+        },
+        "PSF-A1": {
+          "score": 3,
+          "rationale": "Led NorthStar design and contributed to collaborative programme development.",
+          "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+          "corroborated": false
+        },
+        "PSF-A5": {
+          "score": 2,
+          "rationale": "Curriculum tools support professional learning and team reflection.",
+          "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+          "corroborated": false
         }
       }
     },
@@ -646,6 +1227,18 @@ window.PORTFOLIO_CONFIG = {
           "score": 2,
           "rationale": "Bibliography includes active learning, UDL and ungrading scholarship.",
           "limitation": "Index overlaps other evidence; full texts not assessed; counts are not attainment.",
+          "corroborated": false
+        },
+        "PSF-V3": {
+          "score": 2,
+          "rationale": "Sustained educational publications and resources documented.",
+          "limitation": "Bibliographic index overlaps other records; full texts and uptake not assessed.",
+          "corroborated": false
+        },
+        "PSF-A5": {
+          "score": 2,
+          "rationale": "Scholarly dissemination and professional activities recorded.",
+          "limitation": "Bibliographic index overlaps other records; full texts and uptake not assessed.",
           "corroborated": false
         }
       }
@@ -700,7 +1293,22 @@ window.PORTFOLIO_CONFIG = {
     "D1": "Provide artefacts, evidence of enactment and learner outcomes.",
     "D2": "Add ungrading scholarship, assessment artefacts, feedback and distinct corroborating evidence.",
     "D3": "Provide aggregate pathway and advising outcomes, equity and implementation evidence.",
-    "D4": "Document digital uptake, evaluation and changes in educators’ or learners’ practice."
+    "D4": "Document digital uptake, evaluation and changes in educators’ or learners’ practice.",
+    "PSF-V1": "Document diverse learner experiences and response to individual needs.",
+    "PSF-V2": "Evidence equitable access, engagement and outcomes, not intention alone.",
+    "PSF-V3": "Link named scholarship and evidence to specific decisions and evaluation.",
+    "PSF-V4": "Show how policy, sector context and institutional constraints informed decisions.",
+    "PSF-V5": "Establish partner contribution, sustained collaboration and outcomes.",
+    "PSF-K1": "Connect theory of learning to actual choices and learner evidence.",
+    "PSF-K2": "Justify approaches for different disciplines, levels and learners.",
+    "PSF-K3": "Provide evaluation methods, results and changes arising from evaluation.",
+    "PSF-K4": "Demonstrate appropriate use, accessibility, uptake and learning impact.",
+    "PSF-K5": "Trace QA and enhancement decisions into implementation and outcomes.",
+    "PSF-A1": "Provide curriculum artefacts, rationale, implementation and evaluation.",
+    "PSF-A2": "Show enacted practice, effectiveness and learner experience.",
+    "PSF-A3": "Add original assessment/feedback artefacts, evaluation and ungrading scholarship.",
+    "PSF-A4": "Demonstrate learner guidance outcomes and equitable pathways.",
+    "PSF-A5": "Show critical reflection, CPD and evidence of resulting change."
   },
   "restrictedPrompts": [
     {
@@ -727,5 +1335,593 @@ window.PORTFOLIO_CONFIG = {
       "date": "",
       "score": null
     }
+  ],
+  "psfSeed": {
+    "E01": {
+      "PSF-V2": {
+        "score": 3,
+        "rationale": "Learner choice, support and access inform the education model.",
+        "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+        "corroborated": false
+      },
+      "PSF-V3": {
+        "score": 3,
+        "rationale": "Institutional model co-development and implementation review documented.",
+        "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+        "corroborated": false
+      },
+      "PSF-V4": {
+        "score": 3,
+        "rationale": "University-wide strategy, governance and systems shape decisions.",
+        "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+        "corroborated": false
+      },
+      "PSF-V5": {
+        "score": 3,
+        "rationale": "Co-development with staff and learners over five years.",
+        "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+        "corroborated": false
+      },
+      "PSF-K3": {
+        "score": 3,
+        "rationale": "Implementation examined and reported in UEM Final Report.",
+        "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+        "corroborated": false
+      },
+      "PSF-K5": {
+        "score": 3,
+        "rationale": "Curriculum support, validation and academic governance work.",
+        "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+        "corroborated": false
+      },
+      "PSF-A1": {
+        "score": 3,
+        "rationale": "Education model and curriculum guidance inform programme design.",
+        "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+        "corroborated": false
+      },
+      "PSF-A4": {
+        "score": 2,
+        "rationale": "Support and choice are model priorities; advising guidance developed.",
+        "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+        "corroborated": false
+      }
+    },
+    "E02": {
+      "PSF-V3": {
+        "score": 2,
+        "rationale": "Published flexible pathways discussion paper.",
+        "limitation": "Publication record and summary; not full-text or implementation evaluation.",
+        "corroborated": false
+      },
+      "PSF-V4": {
+        "score": 3,
+        "rationale": "Connects curricular flexibility with institutional arrangements.",
+        "limitation": "Publication record and summary; not full-text or implementation evaluation.",
+        "corroborated": false
+      },
+      "PSF-K5": {
+        "score": 2,
+        "rationale": "Addresses curriculum structures and requirements.",
+        "limitation": "Publication record and summary; not full-text or implementation evaluation.",
+        "corroborated": false
+      },
+      "PSF-A1": {
+        "score": 2,
+        "rationale": "Proposes flexible curriculum design.",
+        "limitation": "Publication record and summary; not full-text or implementation evaluation.",
+        "corroborated": false
+      }
+    },
+    "E03": {
+      "PSF-V1": {
+        "score": 2,
+        "rationale": "Personalised academic advising attends to individual interests.",
+        "limitation": "Student outcomes and equitable access need evaluation.",
+        "corroborated": false
+      },
+      "PSF-V2": {
+        "score": 2,
+        "rationale": "Supports informed choice and viable pathways.",
+        "limitation": "Student outcomes and equitable access need evaluation.",
+        "corroborated": false
+      },
+      "PSF-V5": {
+        "score": 2,
+        "rationale": "Advising connects learners and programme colleagues.",
+        "limitation": "Student outcomes and equitable access need evaluation.",
+        "corroborated": false
+      },
+      "PSF-K2": {
+        "score": 2,
+        "rationale": "Structured individual guidance appropriate to flexible degree.",
+        "limitation": "Student outcomes and equitable access need evaluation.",
+        "corroborated": false
+      },
+      "PSF-A1": {
+        "score": 3,
+        "rationale": "General education design within BA Arts.",
+        "limitation": "Student outcomes and equitable access need evaluation.",
+        "corroborated": false
+      },
+      "PSF-A4": {
+        "score": 3,
+        "rationale": "Academic Advising Lead implements personalised pathway support.",
+        "limitation": "Student outcomes and equitable access need evaluation.",
+        "corroborated": false
+      }
+    },
+    "E04": {
+      "PSF-V1": {
+        "score": 2,
+        "rationale": "Evaluation focuses on learner experience.",
+        "limitation": "Research ongoing; no completed findings.",
+        "corroborated": false
+      },
+      "PSF-V3": {
+        "score": 2,
+        "rationale": "Research-informed developmental evaluation design.",
+        "limitation": "Research ongoing; no completed findings.",
+        "corroborated": false
+      },
+      "PSF-V5": {
+        "score": 1,
+        "rationale": "Student-partner interpretation workshops planned.",
+        "limitation": "Research ongoing; no completed findings.",
+        "corroborated": false
+      },
+      "PSF-K3": {
+        "score": 2,
+        "rationale": "Proposed triangulation of operational and qualitative evidence.",
+        "limitation": "Research ongoing; no completed findings.",
+        "corroborated": false
+      }
+    },
+    "E05": {
+      "PSF-V3": {
+        "score": 3,
+        "rationale": "Structured evidence-informed curriculum review reports.",
+        "limitation": "Independent validation, use and improvements require corroboration.",
+        "corroborated": false
+      },
+      "PSF-K3": {
+        "score": 2,
+        "rationale": "Curriculum analysis and feedback methodology in development.",
+        "limitation": "Independent validation, use and improvements require corroboration.",
+        "corroborated": false
+      },
+      "PSF-K4": {
+        "score": 3,
+        "rationale": "Digital curriculum intelligence supports programme-team judgement.",
+        "limitation": "Independent validation, use and improvements require corroboration.",
+        "corroborated": false
+      },
+      "PSF-K5": {
+        "score": 3,
+        "rationale": "Alignment and coherence analysis support programme enhancement.",
+        "limitation": "Independent validation, use and improvements require corroboration.",
+        "corroborated": false
+      },
+      "PSF-A1": {
+        "score": 3,
+        "rationale": "Tools help teams examine programme design and assessment relationships.",
+        "limitation": "Independent validation, use and improvements require corroboration.",
+        "corroborated": false
+      }
+    },
+    "E06": {
+      "PSF-V3": {
+        "score": 3,
+        "rationale": "Published active-learning and technology handbooks translate scholarship into practical resources.",
+        "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+        "corroborated": false
+      },
+      "PSF-V5": {
+        "score": 3,
+        "rationale": "Irish–Canadian collaboration independently documented.",
+        "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+        "corroborated": false
+      },
+      "PSF-K2": {
+        "score": 3,
+        "rationale": "Practical cross-disciplinary teaching approaches published.",
+        "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+        "corroborated": false
+      },
+      "PSF-K4": {
+        "score": 3,
+        "rationale": "Technology Tools volume supports educational use of digital resources.",
+        "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+        "corroborated": false
+      },
+      "PSF-A2": {
+        "score": 2,
+        "rationale": "Practical teaching strategies disseminated to educators.",
+        "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+        "corroborated": false
+      },
+      "PSF-A5": {
+        "score": 3,
+        "rationale": "Glasgow public staff-development guide cites the handbook.",
+        "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+        "corroborated": false
+      }
+    },
+    "E07": {
+      "PSF-V1": {
+        "score": 3,
+        "rationale": "Authentic assessment, choice and reflective learning attend to learner differences.",
+        "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+        "corroborated": false
+      },
+      "PSF-V2": {
+        "score": 3,
+        "rationale": "Missions and varied learning opportunities support engagement.",
+        "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+        "corroborated": false
+      },
+      "PSF-K1": {
+        "score": 2,
+        "rationale": "Reflective tasks and learner comments show attention to learning processes.",
+        "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+        "corroborated": false
+      },
+      "PSF-K2": {
+        "score": 3,
+        "rationale": "Multiple creative media learning activities and environments documented.",
+        "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+        "corroborated": false
+      },
+      "PSF-K3": {
+        "score": 2,
+        "rationale": "Student reflection and mid-module feedback inform practice.",
+        "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+        "corroborated": false
+      },
+      "PSF-K4": {
+        "score": 3,
+        "rationale": "Digital tasks, tutorials and collaborative tools implemented.",
+        "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+        "corroborated": false
+      },
+      "PSF-A1": {
+        "score": 3,
+        "rationale": "Missions and learning activities designed for Creative Digital Media.",
+        "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+        "corroborated": false
+      },
+      "PSF-A2": {
+        "score": 3,
+        "rationale": "Teaching activities and learner reflections show enactment.",
+        "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+        "corroborated": false
+      },
+      "PSF-A3": {
+        "score": 3,
+        "rationale": "Assessment co-design, audio feedback and mid-module feedback documented.",
+        "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+        "corroborated": false
+      },
+      "PSF-A4": {
+        "score": 2,
+        "rationale": "Scaffolded tasks and feedback support learners.",
+        "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+        "corroborated": false
+      }
+    },
+    "E08": {
+      "PSF-V1": {
+        "score": 3,
+        "rationale": "UDL and inclusive pedagogies described across teaching contexts.",
+        "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+        "corroborated": false
+      },
+      "PSF-V2": {
+        "score": 3,
+        "rationale": "Learner partnership in assessment supports participation.",
+        "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+        "corroborated": false
+      },
+      "PSF-V5": {
+        "score": 3,
+        "rationale": "Peer learning communities and co-design of assessment documented.",
+        "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+        "corroborated": false
+      },
+      "PSF-K2": {
+        "score": 3,
+        "rationale": "Authentic and inclusive assessment approaches used.",
+        "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+        "corroborated": false
+      },
+      "PSF-A3": {
+        "score": 3,
+        "rationale": "Co-developed project criteria and formative feedback documented.",
+        "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+        "corroborated": false
+      },
+      "PSF-A5": {
+        "score": 3,
+        "rationale": "UDL peer learning, mentoring and professional development facilitation described.",
+        "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+        "corroborated": false
+      }
+    },
+    "E09": {
+      "PSF-V4": {
+        "score": 1,
+        "rationale": "Community knowledge exchange reflects wider educational context.",
+        "limitation": "Community learning rather than direct HE evidence; transfer to HE practice needs justification.",
+        "corroborated": false
+      },
+      "PSF-K4": {
+        "score": 2,
+        "rationale": "Digital archive and learner-directed discovery design demonstrate relevant resource expertise.",
+        "limitation": "Community learning rather than direct HE evidence; transfer to HE practice needs justification.",
+        "corroborated": false
+      }
+    },
+    "E10": {
+      "PSF-V3": {
+        "score": 1,
+        "rationale": "Research question on learner-centred policy enactment.",
+        "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
+        "corroborated": false
+      },
+      "PSF-V4": {
+        "score": 2,
+        "rationale": "Research addresses institutional commitments and HE context.",
+        "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
+        "corroborated": false
+      },
+      "PSF-K3": {
+        "score": 1,
+        "rationale": "Critical inquiry into learner experience and enactment proposed.",
+        "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
+        "corroborated": false
+      },
+      "PSF-A5": {
+        "score": 2,
+        "rationale": "Ongoing doctoral study demonstrates professional learning commitment.",
+        "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
+        "corroborated": false
+      }
+    },
+    "E11": {
+      "PSF-V5": {
+        "score": 2,
+        "rationale": "Professional profile describes supporting colleagues.",
+        "limitation": "SFHEA is existing recognition, not proof of new D4 criteria; original reflective record needed.",
+        "corroborated": false
+      },
+      "PSF-A5": {
+        "score": 3,
+        "rationale": "Professional learning across teaching and educational development; SFHEA reported.",
+        "limitation": "SFHEA is existing recognition, not proof of new D4 criteria; original reflective record needed.",
+        "corroborated": false
+      }
+    },
+    "E12": {
+      "PSF-V2": {
+        "score": 1,
+        "rationale": "Design intention supports access to programme information.",
+        "limitation": "Prototype; learner use and evaluation not established.",
+        "corroborated": false
+      },
+      "PSF-K4": {
+        "score": 2,
+        "rationale": "Interactive campus narrative prototype developed.",
+        "limitation": "Prototype; learner use and evaluation not established.",
+        "corroborated": false
+      },
+      "PSF-A1": {
+        "score": 2,
+        "rationale": "Narrative learning environment designed.",
+        "limitation": "Prototype; learner use and evaluation not established.",
+        "corroborated": false
+      },
+      "PSF-A4": {
+        "score": 1,
+        "rationale": "Intended to support campus familiarisation and educational choices.",
+        "limitation": "Prototype; learner use and evaluation not established.",
+        "corroborated": false
+      }
+    },
+    "E13": {
+      "PSF-V4": {
+        "score": 3,
+        "rationale": "Industry-informed programmes respond to sector and institutional context.",
+        "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+        "corroborated": false
+      },
+      "PSF-V5": {
+        "score": 3,
+        "rationale": "CoCREATE, IMPACT and industry/public-service collaboration.",
+        "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+        "corroborated": false
+      },
+      "PSF-K2": {
+        "score": 3,
+        "rationale": "Applied programme design across disciplinary contexts.",
+        "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+        "corroborated": false
+      },
+      "PSF-K5": {
+        "score": 3,
+        "rationale": "NorthStar curriculum tool supports programme design and review.",
+        "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+        "corroborated": false
+      },
+      "PSF-A1": {
+        "score": 3,
+        "rationale": "Led NorthStar design and contributed to collaborative programme development.",
+        "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+        "corroborated": false
+      },
+      "PSF-A5": {
+        "score": 2,
+        "rationale": "Curriculum tools support professional learning and team reflection.",
+        "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+        "corroborated": false
+      }
+    },
+    "E14": {
+      "PSF-V3": {
+        "score": 2,
+        "rationale": "Sustained educational publications and resources documented.",
+        "limitation": "Bibliographic index overlaps other records; full texts and uptake not assessed.",
+        "corroborated": false
+      },
+      "PSF-A5": {
+        "score": 2,
+        "rationale": "Scholarly dissemination and professional activities recorded.",
+        "limitation": "Bibliographic index overlaps other records; full texts and uptake not assessed.",
+        "corroborated": false
+      }
+    }
+  },
+  "psfDescriptors": [
+    {
+      "id": "D1",
+      "name": "Associate Fellowship (AFHEA)",
+      "source": "https://advance-he.ac.uk/fellowship/associate-fellowship/",
+      "summary": "Effective and inclusive teaching or support across a relevant subset of dimensions.",
+      "criteria": [
+        [
+          "D1.1",
+          "Appropriate values, including V1 and V3"
+        ],
+        [
+          "D1.2",
+          "Appropriate knowledge, including K1–K3"
+        ],
+        [
+          "D1.3",
+          "Effective inclusive practice in at least two activities"
+        ]
+      ],
+      "evidence": [
+        "E07",
+        "E08",
+        "E03"
+      ],
+      "gap": "Document direct practice and effectiveness; dimension coverage is only a screening check."
+    },
+    {
+      "id": "D2",
+      "name": "Fellowship (FHEA)",
+      "source": "https://advance-he.ac.uk/fellowship/fellowship/",
+      "summary": "Effective, inclusive practice across all 15 dimensions.",
+      "criteria": [
+        [
+          "D2.1",
+          "Use of all five values"
+        ],
+        [
+          "D2.2",
+          "Application of all five knowledge dimensions"
+        ],
+        [
+          "D2.3",
+          "Effective inclusive practice across all five activities"
+        ]
+      ],
+      "evidence": [
+        "E07",
+        "E08",
+        "E03",
+        "E06",
+        "E13"
+      ],
+      "gap": "Integrate the dimensions in a reflective account of effective HE teaching and support."
+    },
+    {
+      "id": "D3",
+      "name": "Senior Fellowship (SFHEA)",
+      "source": "https://advance-he.ac.uk/fellowship/senior-fellowship/",
+      "summary": "Sustained leadership or influence on other educators, integrated effective and inclusive practice, and work extending beyond direct teaching.",
+      "criteria": [
+        [
+          "D3.1",
+          "Sustained leading or influencing others' practice"
+        ],
+        [
+          "D3.2",
+          "Effective inclusive practice integrating all dimensions"
+        ],
+        [
+          "D3.3",
+          "Practice significantly beyond direct teaching or support"
+        ]
+      ],
+      "evidence": [
+        "E01",
+        "E06",
+        "E08",
+        "E11",
+        "E13"
+      ],
+      "gap": "Existing SFHEA recognition is reported in the public profile; separate it from fresh evidence review."
+    },
+    {
+      "id": "D4",
+      "name": "Principal Fellowship (PFHEA)",
+      "source": "https://advance-he.ac.uk/fellowship/principal-fellowship/",
+      "summary": "Sustained effective strategic educational leadership with extensive impact, inclusive implementation and integration of all dimensions.",
+      "criteria": [
+        [
+          "D4.1",
+          "Sustained strategic leadership and extensive impact",
+          "E01 E06 E13",
+          "Document personal strategic contribution and lasting effect on high-quality learning across settings."
+        ],
+        [
+          "D4.2",
+          "Effective inclusive strategies, policies or initiatives developed and implemented",
+          "E01 E02 E03 E13",
+          "Trace adoption, implementation, inclusive outcomes and limitations; distinguish endorsement from enactment."
+        ],
+        [
+          "D4.3",
+          "Integration of all dimensions in strategic leadership",
+          "E01 E06 E07 E08 E13 E05",
+          "Demonstrate how all dimensions inform strategic decisions, not merely direct teaching."
+        ]
+      ],
+      "evidence": [
+        "E01",
+        "E06",
+        "E13",
+        "E03",
+        "E05"
+      ],
+      "gap": "Develop a dated record of strategic impact and obtain independent corroboration. Do not equate extensive reach or high radar scores with meeting D4."
+    }
+  ],
+  "psfCases": [
+    [
+      "2021–2026",
+      "University Education Model",
+      "E01 E02",
+      "Institutional strategy, curriculum support and system change; review implementation and attribution."
+    ],
+    [
+      "2019–2020 and onward",
+      "Practical Handbook Series",
+      "E06",
+      "International pedagogical resources and public example of uptake; verify duration and influence."
+    ],
+    [
+      "CoCREATE / IMPACT and 2026",
+      "Curriculum leadership and intelligence",
+      "E13 E05",
+      "NorthStar and CAST support curriculum design; verify team uptake and subsequent change."
+    ],
+    [
+      "2022–2026",
+      "Flexible pathways and BA Arts",
+      "E02 E03",
+      "Connect scholarship and strategy to programme enactment; evaluate learner outcomes."
+    ]
   ]
 };
