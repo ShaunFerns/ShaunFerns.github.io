@@ -10,3 +10,6 @@ Public-source reviewer audit trail, criterion-specific gap prompts, expanded han
 
 ## Professional journey map
 DFM-inspired conceptual routes through public portfolio milestones using stable evidence IDs. Five guided journeys, selectable stops, previous/next navigation, shareable route links, evidence and indicator deep links. Routes are thematic and overlap; they do not imply geographic travel or strict chronology. Scores are not changed. The copied academic profile remains at profile.html.
+
+## v0.3.1 — longitudinal professional trajectory
+Journey routes now include route-level interpretive synthesis and evidence links, milestone-level contribution, scope, continuity, route-specific transitions and independent reviewer verification questions. Dashboard links to the Knowing/Being/Doing trajectory lenses. Synthesis is based on existing public descriptions and is explicitly interpretive, not independent proof of causal development or formal recognition. No scores or private statements are added; no duplicate evidence points. The existing radar remains distinct from holistic review.
