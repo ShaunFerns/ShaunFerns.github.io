@@ -1,5 +1,5 @@
 window.PORTFOLIO_CONFIG = {
-  "version": "0.5.2",
+  "version": "0.6.0",
   "frameworks": [
     {
       "id": "nprf-prototype",
@@ -664,145 +664,241 @@ window.PORTFOLIO_CONFIG = {
           "score": 3,
           "rationale": "Five-year implementation and examination of commitments documented in final report.",
           "limitation": "Team contribution; original report and individual attribution not independently assessed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "K4": {
           "score": 3,
           "rationale": "Co-developed education model and supported curriculum and institutional systems.",
           "limitation": "Team contribution; original report and individual attribution not independently assessed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "B3": {
           "score": 3,
           "rationale": "Co-development with colleagues and learners; Learner Assembly.",
           "limitation": "Team contribution; original report and individual attribution not independently assessed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "B4": {
           "score": 3,
           "rationale": "Programme-team support and institutional implementation work 2021–26.",
           "limitation": "Team contribution; original report and individual attribution not independently assessed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "D3": {
           "score": 3,
           "rationale": "Model integrates support, choice and experience with curriculum guidance.",
           "limitation": "Team contribution; original report and individual attribution not independently assessed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V2": {
           "score": 3,
           "rationale": "Learner choice, support and access inform the education model.",
           "limitation": "Team achievement; attribution and implementation outcomes require verification.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V3": {
           "score": 3,
           "rationale": "Institutional model co-development and implementation review documented.",
           "limitation": "Team achievement; attribution and implementation outcomes require verification.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V4": {
           "score": 3,
           "rationale": "University-wide strategy, governance and systems shape decisions.",
           "limitation": "Team achievement; attribution and implementation outcomes require verification.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V5": {
           "score": 3,
           "rationale": "Co-development with staff and learners over five years.",
           "limitation": "Team achievement; attribution and implementation outcomes require verification.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-K3": {
           "score": 3,
           "rationale": "Implementation examined and reported in UEM Final Report.",
           "limitation": "Team achievement; attribution and implementation outcomes require verification.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-K5": {
           "score": 3,
           "rationale": "Curriculum support, validation and academic governance work.",
           "limitation": "Team achievement; attribution and implementation outcomes require verification.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-A1": {
           "score": 3,
           "rationale": "Education model and curriculum guidance inform programme design.",
           "limitation": "Team achievement; attribution and implementation outcomes require verification.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-A4": {
           "score": 2,
           "rationale": "Support and choice are model priorities; advising guidance developed.",
           "limitation": "Team achievement; attribution and implementation outcomes require verification.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-C1": {
           "score": 3,
           "rationale": "Learner support and choice underpin the UEM and academic/holistic advising proposals.",
           "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-C3": {
           "score": 2,
           "rationale": "Institutional discussion paper addresses academic and holistic advising.",
           "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-C4": {
           "score": 2,
           "rationale": "Support and choice articulate intended outcomes, not achieved outcomes.",
           "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-C5": {
           "score": 2,
           "rationale": "Access and learner participation are institutional design concerns.",
           "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-I1": {
           "score": 3,
           "rationale": "UEM links educational strategy to institutional arrangements.",
           "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-I2": {
           "score": 3,
           "rationale": "Flexible pathways and curriculum design documented.",
           "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-I3": {
           "score": 3,
           "rationale": "Governance, curriculum requirements and system planning are part of institutional work.",
           "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-I7": {
           "score": 2,
           "rationale": "Student record and timetabling systems considered from educational perspective.",
           "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-P1": {
           "score": 3,
           "rationale": "Learner Assembly and model co-development incorporate student perspectives.",
           "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-P3": {
           "score": 2,
           "rationale": "Advising discussion paper and professional collaboration contribute to development.",
           "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-P4": {
           "score": 2,
           "rationale": "UEM implementation review offers a basis for evaluating institutional support; advising-specific outcomes need evidence.",
           "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         }
       }
     },
@@ -815,61 +911,101 @@ window.PORTFOLIO_CONFIG = {
           "score": 2,
           "rationale": "Named co-authored discussion paper disseminated through ARROW.",
           "limitation": "Bibliographic record and summary; not full paper or learner outcomes.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "K4": {
           "score": 3,
           "rationale": "Flexible pathways work connects curriculum options with institutional requirements.",
           "limitation": "Bibliographic record and summary; not full paper or learner outcomes.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "D3": {
           "score": 2,
           "rationale": "Discussion paper addresses flexible pathways; implementation not evidenced.",
           "limitation": "Bibliographic record and summary; not full paper or learner outcomes.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V3": {
           "score": 2,
           "rationale": "Published flexible pathways discussion paper.",
           "limitation": "Publication record and summary; not full-text or implementation evaluation.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V4": {
           "score": 3,
           "rationale": "Connects curricular flexibility with institutional arrangements.",
           "limitation": "Publication record and summary; not full-text or implementation evaluation.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-K5": {
           "score": 2,
           "rationale": "Addresses curriculum structures and requirements.",
           "limitation": "Publication record and summary; not full-text or implementation evaluation.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-A1": {
           "score": 2,
           "rationale": "Proposes flexible curriculum design.",
           "limitation": "Publication record and summary; not full-text or implementation evaluation.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-I2": {
           "score": 3,
           "rationale": "Published work on flexible learning pathways directly informs knowledge of curricular options.",
           "limitation": "Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-C3": {
           "score": 2,
           "rationale": "Flexible pathway design informs the context for academic advising.",
           "limitation": "Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-P3": {
           "score": 2,
           "rationale": "Published educational discussion informs advising-related curriculum design.",
           "limitation": "Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         }
       }
     },
@@ -882,133 +1018,221 @@ window.PORTFOLIO_CONFIG = {
           "score": 2,
           "rationale": "Personalised advising foregrounds learners' interests and informed choice.",
           "limitation": "Student experiences, equity and pathway outcomes need evaluation.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "B3": {
           "score": 2,
           "rationale": "Advising connects aspirations and programme requirements.",
           "limitation": "Student experiences, equity and pathway outcomes need evaluation.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "D3": {
           "score": 3,
           "rationale": "Led general education design and implements structured personalised pathway advising.",
           "limitation": "Student experiences, equity and pathway outcomes need evaluation.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V1": {
           "score": 2,
           "rationale": "Personalised academic advising attends to individual interests.",
           "limitation": "Student outcomes and equitable access need evaluation.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V2": {
           "score": 2,
           "rationale": "Supports informed choice and viable pathways.",
           "limitation": "Student outcomes and equitable access need evaluation.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V5": {
           "score": 2,
           "rationale": "Advising connects learners and programme colleagues.",
           "limitation": "Student outcomes and equitable access need evaluation.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-K2": {
           "score": 2,
           "rationale": "Structured individual guidance appropriate to flexible degree.",
           "limitation": "Student outcomes and equitable access need evaluation.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-A1": {
           "score": 3,
           "rationale": "General education design within BA Arts.",
           "limitation": "Student outcomes and equitable access need evaluation.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-A4": {
           "score": 3,
           "rationale": "Academic Advising Lead implements personalised pathway support.",
           "limitation": "Student outcomes and equitable access need evaluation.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-C1": {
           "score": 3,
           "rationale": "Personalised academic advising centres student interests and informed choice.",
           "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-C3": {
           "score": 3,
           "rationale": "Structured exploration, informed choice and continuing support are documented approaches.",
           "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-C4": {
           "score": 2,
           "rationale": "Viable pathways and developing interests are stated aims.",
           "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-C5": {
           "score": 2,
           "rationale": "Personalised support addresses individual aspirations; equitable outcomes not yet evidenced.",
           "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-I1": {
           "score": 2,
           "rationale": "Role connects programme and institutional educational commitments.",
           "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-I2": {
           "score": 3,
           "rationale": "General education design and subject/pathway choices are core responsibilities.",
           "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-I3": {
           "score": 2,
           "rationale": "Advising explicitly connects interests with programme requirements.",
           "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-R4": {
           "score": 2,
           "rationale": "Structured personalised advising described; anonymised meeting records needed.",
           "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-R5": {
           "score": 3,
           "rationale": "Advising connects student choices to curriculum requirements and viable pathways.",
           "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-R6": {
           "score": 3,
           "rationale": "Supporting students in navigating subject choices is a substantive role.",
           "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-P1": {
           "score": 3,
           "rationale": "Learner interests and individual pathway needs inform advising.",
           "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-P2": {
           "score": 2,
           "rationale": "Personalised learner-centred approach stated; fairness in practice needs evidence.",
           "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-P4": {
           "score": 2,
           "rationale": "Continuing development of advising through reflection and feedback described.",
           "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         }
       }
     },
@@ -1021,91 +1245,151 @@ window.PORTFOLIO_CONFIG = {
           "score": 2,
           "rationale": "Defined research-informed developmental evaluation design.",
           "limitation": "Research in development; no completed findings or partnership outcomes.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "K3": {
           "score": 2,
           "rationale": "Proposed triangulation of documents, perspectives and operational indicators.",
           "limitation": "Research in development; no completed findings or partnership outcomes.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "B1": {
           "score": 2,
           "rationale": "Developmental focus avoids evaluating individuals.",
           "limitation": "Research in development; no completed findings or partnership outcomes.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "B3": {
           "score": 1,
           "rationale": "Student-partner interpretation workshops are proposed.",
           "limitation": "Research in development; no completed findings or partnership outcomes.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V1": {
           "score": 2,
           "rationale": "Evaluation focuses on learner experience.",
           "limitation": "Research ongoing; no completed findings.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V3": {
           "score": 2,
           "rationale": "Research-informed developmental evaluation design.",
           "limitation": "Research ongoing; no completed findings.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V5": {
           "score": 1,
           "rationale": "Student-partner interpretation workshops planned.",
           "limitation": "Research ongoing; no completed findings.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-K3": {
           "score": 2,
           "rationale": "Proposed triangulation of operational and qualitative evidence.",
           "limitation": "Research ongoing; no completed findings.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-C2": {
           "score": 1,
           "rationale": "Research-informed advising evaluation provides a starting point for examining relevant theory; named theories not yet reviewed.",
           "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-C4": {
           "score": 2,
           "rationale": "Evaluation targets how students experience choices and pathway formation.",
           "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-I5": {
           "score": 1,
           "rationale": "Design seeks to understand student experiences; findings not yet available.",
           "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-I7": {
           "score": 1,
           "rationale": "Aggregate operational indicators are proposed for evaluation.",
           "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-P1": {
           "score": 2,
           "rationale": "Student-partner interpretation is built into evaluation design.",
           "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-P3": {
           "score": 2,
           "rationale": "Advising-specific developmental research is planned.",
           "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-P4": {
           "score": 2,
           "rationale": "Design explicitly evaluates and develops advising across delivery cycles.",
           "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         }
       }
     },
@@ -1118,67 +1402,111 @@ window.PORTFOLIO_CONFIG = {
           "score": 3,
           "rationale": "Structured analysis of outcomes, assessment and curriculum coherence applied to review reports.",
           "limitation": "Independent validation, uptake and curriculum change not established.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "K3": {
           "score": 2,
           "rationale": "Evidence and visual summaries support programme review.",
           "limitation": "Independent validation, uptake and curriculum change not established.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "D4": {
           "score": 3,
           "rationale": "Developed and applied curriculum intelligence and reporting tools.",
           "limitation": "Independent validation, uptake and curriculum change not established.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "D3": {
           "score": 2,
           "rationale": "Analysis makes pathway and curriculum relationships visible.",
           "limitation": "Independent validation, uptake and curriculum change not established.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V3": {
           "score": 3,
           "rationale": "Structured evidence-informed curriculum review reports.",
           "limitation": "Independent validation, use and improvements require corroboration.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-K3": {
           "score": 2,
           "rationale": "Curriculum analysis and feedback methodology in development.",
           "limitation": "Independent validation, use and improvements require corroboration.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-K4": {
           "score": 3,
           "rationale": "Digital curriculum intelligence supports programme-team judgement.",
           "limitation": "Independent validation, use and improvements require corroboration.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-K5": {
           "score": 3,
           "rationale": "Alignment and coherence analysis support programme enhancement.",
           "limitation": "Independent validation, use and improvements require corroboration.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-A1": {
           "score": 3,
           "rationale": "Tools help teams examine programme design and assessment relationships.",
           "limitation": "Independent validation, use and improvements require corroboration.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-I2": {
           "score": 2,
           "rationale": "Curriculum coherence and framework analysis support understanding of programme structures.",
           "limitation": "Curriculum intelligence is adjacent decision support, not evidence that tools are used in advising interactions.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-I7": {
           "score": 2,
           "rationale": "Digital curriculum analysis is relevant to programme information; direct advising use requires evidence.",
           "limitation": "Curriculum intelligence is adjacent decision support, not evidence that tools are used in advising interactions.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         }
       }
     },
@@ -1191,79 +1519,131 @@ window.PORTFOLIO_CONFIG = {
           "score": 3,
           "rationale": "Two practical educational handbooks translate active learning and digital pedagogy into resources for educators; public editorial records identify Ferns.",
           "limitation": "Review chapters against pedagogical criteria and document individual contribution.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "K2": {
-          "score": 3,
-          "rationale": "Public records document the two published volumes and international dissemination; Glasgow's staff guide cites the first volume.",
-          "limitation": "A public citation demonstrates uptake in guidance, not sustained wider impact by itself. Verify dated usage and additional adoption.",
-          "corroborated": false
+          "score": 4,
+          "rationale": "International open educational scholarship with a documented example of external uptake in professional guidance.",
+          "limitation": "The extent of individual leadership, duration and breadth of subsequent adoption, and direct learner outcomes remain unverified. Local Level 4 is criterion-specific, not an award or a D4 finding.",
+          "corroborated": true,
+          "scope": "Sector / international influence",
+          "impact": "Wider or sustained influence",
+          "confidence": "External corroboration",
+          "outcome": "Durham College documents a three-institution international collaboration and launch in January 2019; the University of Glasgow's public Jigsaw classroom staff-development guide cites a chapter and links to the handbook, identifying Ferns as editor. This is concrete external scholarly uptake and a collaborative educational resource outcome, not proof of improved learner attainment."
         },
         "B3": {
-          "score": 3,
-          "rationale": "Durham College independently documents collaboration among practitioners from three institutions in Ireland and Canada; the second volume continues that collaboration.",
-          "limitation": "Corroborate individual responsibilities and sustained partnership outcomes.",
-          "corroborated": false
+          "score": 4,
+          "rationale": "International collaboration yielded an open educational resource subsequently cited and linked by an external university staff-development guide.",
+          "limitation": "The extent of individual leadership, duration and breadth of subsequent adoption, and direct learner outcomes remain unverified. Local Level 4 is criterion-specific, not an award or a D4 finding.",
+          "corroborated": true,
+          "scope": "Sector / international influence",
+          "impact": "Wider or sustained influence",
+          "confidence": "External corroboration",
+          "outcome": "Durham College documents a three-institution international collaboration and launch in January 2019; the University of Glasgow's public Jigsaw classroom staff-development guide cites a chapter and links to the handbook, identifying Ferns as editor. This is concrete external scholarly uptake and a collaborative educational resource outcome, not proof of improved learner attainment."
         },
         "B4": {
           "score": 3,
           "rationale": "Editorial roles and independent evidence of uptake in a Glasgow staff-development guide support educational influence beyond TU Dublin.",
           "limitation": "Establish the extent and duration of individual leadership and changes in educators' practice; seek authorised corroboration.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "D1": {
           "score": 3,
           "rationale": "The active learning handbook provides practical strategies; a public external staff guide incorporates it as a resource.",
           "limitation": "Direct implementation and learner outcomes attributable to the series are not established.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "D4": {
           "score": 3,
           "rationale": "The second volume is openly disseminated via Canadian and Irish educational resource platforms and provides practical technology tools for teaching.",
           "limitation": "Document how educators used the tools and resulting changes in practice.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V3": {
           "score": 3,
           "rationale": "Published active-learning and technology handbooks translate scholarship into practical resources.",
           "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V5": {
-          "score": 3,
-          "rationale": "Irish–Canadian collaboration independently documented.",
-          "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
-          "corroborated": false
+          "score": 4,
+          "rationale": "Collaboration across institutions produced a practical educational resource with independently documented external uptake; the editorial contribution is publicly identified.",
+          "limitation": "The extent of individual leadership, duration and breadth of subsequent adoption, and direct learner outcomes remain unverified. Local Level 4 is criterion-specific, not an award or a D4 finding.",
+          "corroborated": true,
+          "scope": "Sector / international influence",
+          "impact": "Wider or sustained influence",
+          "confidence": "External corroboration",
+          "outcome": "Durham College documents a three-institution international collaboration and launch in January 2019; the University of Glasgow's public Jigsaw classroom staff-development guide cites a chapter and links to the handbook, identifying Ferns as editor. This is concrete external scholarly uptake and a collaborative educational resource outcome, not proof of improved learner attainment."
         },
         "PSF-K2": {
           "score": 3,
           "rationale": "Practical cross-disciplinary teaching approaches published.",
           "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-K4": {
           "score": 3,
           "rationale": "Technology Tools volume supports educational use of digital resources.",
           "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-A2": {
           "score": 2,
           "rationale": "Practical teaching strategies disseminated to educators.",
           "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-A5": {
           "score": 3,
           "rationale": "Glasgow public staff-development guide cites the handbook.",
           "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-P3": {
           "score": 1,
           "rationale": "Open educational scholarship supports broader professional learning; explicit advising application needed.",
           "limitation": "General pedagogical scholarship is transferable but not automatically advising scholarship or impact.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         }
       }
     },
@@ -1276,115 +1656,191 @@ window.PORTFOLIO_CONFIG = {
           "score": 2,
           "rationale": "Missions, choice, reflection and active learning described in practice.",
           "limitation": "Selected student reflections not representative; assessment artefacts and systematic outcome data needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "B1": {
           "score": 3,
           "rationale": "Authentic tasks, choice and reflective learning with illustrative learner comments.",
           "limitation": "Selected student reflections not representative; assessment artefacts and systematic outcome data needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "D1": {
           "score": 3,
           "rationale": "Multiple teaching activities and learner reflections illustrate design and enactment across modules.",
           "limitation": "Selected student reflections not representative; assessment artefacts and systematic outcome data needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "D2": {
           "score": 3,
           "rationale": "Co-developed project criteria, mid-module feedback and audio feedback described.",
           "limitation": "Selected student reflections not representative; assessment artefacts and systematic outcome data needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V1": {
           "score": 3,
           "rationale": "Authentic assessment, choice and reflective learning attend to learner differences.",
           "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V2": {
           "score": 3,
           "rationale": "Missions and varied learning opportunities support engagement.",
           "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-K1": {
           "score": 2,
           "rationale": "Reflective tasks and learner comments show attention to learning processes.",
           "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-K2": {
           "score": 3,
           "rationale": "Multiple creative media learning activities and environments documented.",
           "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-K3": {
           "score": 2,
           "rationale": "Student reflection and mid-module feedback inform practice.",
           "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-K4": {
           "score": 3,
           "rationale": "Digital tasks, tutorials and collaborative tools implemented.",
           "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-A1": {
           "score": 3,
           "rationale": "Missions and learning activities designed for Creative Digital Media.",
           "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-A2": {
           "score": 3,
           "rationale": "Teaching activities and learner reflections show enactment.",
           "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-A3": {
           "score": 3,
           "rationale": "Assessment co-design, audio feedback and mid-module feedback documented.",
           "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-A4": {
           "score": 2,
           "rationale": "Scaffolded tasks and feedback support learners.",
           "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-C5": {
           "score": 1,
           "rationale": "Inclusive teaching provides relevant background for equitable advising.",
           "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-R1": {
           "score": 1,
           "rationale": "Illustrative learner reflections suggest supportive educational practice, not documented advising relationships.",
           "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-R2": {
           "score": 1,
           "rationale": "Reflective tasks and feedback provide related communication examples; advising-specific evidence needed.",
           "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-R3": {
           "score": 1,
           "rationale": "Scaffolded tasks and feedback illustrate encouragement in teaching, not verified advising.",
           "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-P2": {
           "score": 1,
           "rationale": "Inclusive teaching provides transferable evidence; advising-specific fairness needs examination.",
           "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         }
       }
     },
@@ -1397,79 +1853,131 @@ window.PORTFOLIO_CONFIG = {
           "score": 3,
           "rationale": "Inclusive practice includes UDL, authentic assessment and student partnership.",
           "limitation": "Overlaps E07; independent accounts of learner/colleague influence and accessibility needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "B3": {
           "score": 3,
           "rationale": "Learner co-development of assessment and professional communities documented.",
           "limitation": "Overlaps E07; independent accounts of learner/colleague influence and accessibility needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "D1": {
           "score": 3,
           "rationale": "Authentic assessment, reflective practice and UDL across teaching contexts.",
           "limitation": "Overlaps E07; independent accounts of learner/colleague influence and accessibility needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V1": {
           "score": 3,
           "rationale": "UDL and inclusive pedagogies described across teaching contexts.",
           "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V2": {
           "score": 3,
           "rationale": "Learner partnership in assessment supports participation.",
           "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V5": {
           "score": 3,
           "rationale": "Peer learning communities and co-design of assessment documented.",
           "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-K2": {
           "score": 3,
           "rationale": "Authentic and inclusive assessment approaches used.",
           "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-A3": {
           "score": 3,
           "rationale": "Co-developed project criteria and formative feedback documented.",
           "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-A5": {
           "score": 3,
           "rationale": "UDL peer learning, mentoring and professional development facilitation described.",
           "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-C5": {
           "score": 2,
           "rationale": "UDL and learner partnership inform inclusive educational design; connection to advising needs articulation.",
           "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-P1": {
           "score": 2,
           "rationale": "Co-design with learners provides a relevant student-partnership approach.",
           "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-P2": {
           "score": 1,
           "rationale": "Inclusive pedagogy provides background, not independent evidence of advising conduct.",
           "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-P3": {
           "score": 1,
           "rationale": "Mentoring and professional learning are relevant background, not advising-specific CPD.",
           "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         }
       }
     },
@@ -1482,31 +1990,51 @@ window.PORTFOLIO_CONFIG = {
           "score": 2,
           "rationale": "Community archive work connects contributors and community-led heritage.",
           "limitation": "Award is collective, not an individual award or measurement of learning; outcomes not evaluated.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Community practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "D4": {
           "score": 3,
           "rationale": "Longitudinal digital development, mapping and searchable profiles; collective recognition noted.",
           "limitation": "Award is collective, not an individual award or measurement of learning; outcomes not evaluated.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Community practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "D1": {
           "score": 3,
           "rationale": "Learner-directed exploration and multiple pathways through cultural resources implemented.",
           "limitation": "Award is collective, not an individual award or measurement of learning; outcomes not evaluated.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Community practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V4": {
           "score": 1,
           "rationale": "Community knowledge exchange reflects wider educational context.",
           "limitation": "Community learning rather than direct HE evidence; transfer to HE practice needs justification.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Community practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-K4": {
           "score": 2,
           "rationale": "Digital archive and learner-directed discovery design demonstrate relevant resource expertise.",
           "limitation": "Community learning rather than direct HE evidence; transfer to HE practice needs justification.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Community practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         }
       }
     },
@@ -1519,49 +2047,81 @@ window.PORTFOLIO_CONFIG = {
           "score": 1,
           "rationale": "Doctoral research question and direction articulated.",
           "limitation": "No thesis findings, methods or progression evidence assessed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "K3": {
           "score": 1,
           "rationale": "Research explores enactment and experience of learner-centredness.",
           "limitation": "No thesis findings, methods or progression evidence assessed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "B2": {
           "score": 2,
           "rationale": "Ongoing doctoral study demonstrates professional learning commitment.",
           "limitation": "No thesis findings, methods or progression evidence assessed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V3": {
           "score": 1,
           "rationale": "Research question on learner-centred policy enactment.",
           "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V4": {
           "score": 2,
           "rationale": "Research addresses institutional commitments and HE context.",
           "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-K3": {
           "score": 1,
           "rationale": "Critical inquiry into learner experience and enactment proposed.",
           "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-A5": {
           "score": 2,
           "rationale": "Ongoing doctoral study demonstrates professional learning commitment.",
           "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-P3": {
           "score": 1,
           "rationale": "Doctoral inquiry into learner-centred institutional enactment relates to professional learning.",
           "limitation": "Ongoing doctoral inquiry; advising-specific application and findings not established.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         }
       }
     },
@@ -1574,25 +2134,41 @@ window.PORTFOLIO_CONFIG = {
           "score": 3,
           "rationale": "Professional development across apprenticeship, engineering, digital media and educational development; SFHEA reported.",
           "limitation": "Fellowship portfolio and reflective evidence not assessed; no automatic equivalence.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "B4": {
           "score": 2,
           "rationale": "SFHEA and support for colleagues reported, not proof of sustained influence.",
           "limitation": "Fellowship portfolio and reflective evidence not assessed; no automatic equivalence.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V5": {
           "score": 2,
           "rationale": "Professional profile describes supporting colleagues.",
           "limitation": "SFHEA is existing recognition, not proof of new D4 criteria; original reflective record needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-A5": {
           "score": 3,
           "rationale": "Professional learning across teaching and educational development; SFHEA reported.",
           "limitation": "SFHEA is existing recognition, not proof of new D4 criteria; original reflective record needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         }
       }
     },
@@ -1605,61 +2181,101 @@ window.PORTFOLIO_CONFIG = {
           "score": 2,
           "rationale": "Designed interactive campus narrative to explore educational choices.",
           "limitation": "Prototype not yet evaluated with learners.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "D4": {
           "score": 2,
           "rationale": "Playable digital narrative prototype demonstrates applied development.",
           "limitation": "Prototype not yet evaluated with learners.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "B1": {
           "score": 1,
           "rationale": "Design intention supports learner choice and familiarisation.",
           "limitation": "Prototype not yet evaluated with learners.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V2": {
           "score": 1,
           "rationale": "Design intention supports access to programme information.",
           "limitation": "Prototype; learner use and evaluation not established.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-K4": {
           "score": 2,
           "rationale": "Interactive campus narrative prototype developed.",
           "limitation": "Prototype; learner use and evaluation not established.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-A1": {
           "score": 2,
           "rationale": "Narrative learning environment designed.",
           "limitation": "Prototype; learner use and evaluation not established.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-A4": {
           "score": 1,
           "rationale": "Intended to support campus familiarisation and educational choices.",
           "limitation": "Prototype; learner use and evaluation not established.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-I7": {
           "score": 2,
           "rationale": "Interactive campus and choice narrative demonstrates a relevant digital information approach.",
           "limitation": "Game prototype; no evaluated learner outcomes or advising adoption.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-R5": {
           "score": 1,
           "rationale": "Game is designed to explain choices and programme navigation.",
           "limitation": "Game prototype; no evaluated learner outcomes or advising adoption.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-R6": {
           "score": 1,
           "rationale": "Prototype explores decisions about subjects and pathways.",
           "limitation": "Game prototype; no evaluated learner outcomes or advising adoption.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         }
       }
     },
@@ -1672,79 +2288,131 @@ window.PORTFOLIO_CONFIG = {
           "score": 3,
           "rationale": "Led NorthStar tool design and contributed to collaborative programme development.",
           "limitation": "Independent confirmation of individual contribution, sustained influence and outcomes needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "B3": {
           "score": 3,
           "rationale": "CoCREATE, IMPACT and industry/public-service curriculum work show collaboration.",
           "limitation": "Independent confirmation of individual contribution, sustained influence and outcomes needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "K4": {
           "score": 3,
           "rationale": "Developed curriculum tools and programmes in multiple applied contexts.",
           "limitation": "Independent confirmation of individual contribution, sustained influence and outcomes needed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V4": {
           "score": 3,
           "rationale": "Industry-informed programmes respond to sector and institutional context.",
           "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V5": {
           "score": 3,
           "rationale": "CoCREATE, IMPACT and industry/public-service collaboration.",
           "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-K2": {
           "score": 3,
           "rationale": "Applied programme design across disciplinary contexts.",
           "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-K5": {
           "score": 3,
           "rationale": "NorthStar curriculum tool supports programme design and review.",
           "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-A1": {
           "score": 3,
           "rationale": "Led NorthStar design and contributed to collaborative programme development.",
           "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-A5": {
           "score": 2,
           "rationale": "Curriculum tools support professional learning and team reflection.",
           "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-I1": {
           "score": 2,
           "rationale": "Collaborative educational development reflects institutional and sector context.",
           "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-I2": {
           "score": 2,
           "rationale": "Curriculum design and NorthStar support knowledge of programme structures.",
           "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-I3": {
           "score": 2,
           "rationale": "Programme design and validation work demonstrate knowledge of academic requirements.",
           "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-P4": {
           "score": 1,
           "rationale": "Curriculum enhancement tools are adjacent to quality improvement in advising.",
           "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         }
       }
     },
@@ -1757,43 +2425,85 @@ window.PORTFOLIO_CONFIG = {
           "score": 2,
           "rationale": "Bibliography documents publications, reports and conference contributions.",
           "limitation": "Index overlaps other evidence; full texts not assessed; counts are not attainment.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "K1": {
           "score": 2,
           "rationale": "Bibliography includes active learning, UDL and ungrading scholarship.",
           "limitation": "Index overlaps other evidence; full texts not assessed; counts are not attainment.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-V3": {
           "score": 2,
           "rationale": "Sustained educational publications and resources documented.",
           "limitation": "Bibliographic index overlaps other records; full texts and uptake not assessed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "PSF-A5": {
           "score": 2,
           "rationale": "Scholarly dissemination and professional activities recorded.",
           "limitation": "Bibliographic index overlaps other records; full texts and uptake not assessed.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         },
         "UKAT-P3": {
           "score": 1,
           "rationale": "Bibliography includes advising and flexible pathways scholarship.",
           "limitation": "Bibliographic index overlaps original works; no new independent contribution.",
-          "corroborated": false
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         }
       }
     }
   },
   "scoring": {
     "levels": [
-      "Relevant intention or developing knowledge",
-      "Specific applied practice or output",
-      "Substantial or sustained practice with concrete evidence",
-      "Sustained wider influence and independently corroborated demonstrable impact"
+      "Relevant foundation or emerging practice",
+      "Applied practice with a specific contribution",
+      "Substantial or sustained relevant practice, at an appropriate scope",
+      "Significant wider or sustained educational influence or improvement, supported by credible outcome evidence"
     ],
-    "aggregation": "Support points sum the maximum score per related evidence family. Level 3 needs one family at 3+ and a second at 2+. Level 4 needs a corroborated score of 4 and another family at 3+. Otherwise level 2 needs a score of 2+, and level 1 a score of 1+. Local rubric, not official NPRF criteria."
+    "aggregation": "A criterion is judged on the strongest defensible contribution, with other evidence used to substantiate the judgement, not to impose a minimum project count. Scope, personal contribution, impact and confidence are assessed together. Level 4 requires a specific documented wider or sustained outcome relevant to the criterion, or independently corroborated evidence of that outcome. Reach, seniority and outputs alone do not establish impact. Related records are not added as attainment points. This is a local developmental rubric, not official recognition.",
+    "scopes": [
+      "Not established",
+      "Direct educational practice",
+      "Influence on colleagues",
+      "Programme leadership",
+      "Institutional strategic practice",
+      "Sector / international influence",
+      "Community practice"
+    ],
+    "impacts": [
+      "Not established",
+      "Intended outcome",
+      "Documented activity or output",
+      "Demonstrated change",
+      "Wider or sustained influence"
+    ],
+    "confidences": [
+      "Not established",
+      "Public portfolio description",
+      "Documented source",
+      "External corroboration"
+    ]
   },
   "publicSources": {
     "E06": [
@@ -1907,49 +2617,81 @@ window.PORTFOLIO_CONFIG = {
         "score": 3,
         "rationale": "Learner choice, support and access inform the education model.",
         "limitation": "Team achievement; attribution and implementation outcomes require verification.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-V3": {
         "score": 3,
         "rationale": "Institutional model co-development and implementation review documented.",
         "limitation": "Team achievement; attribution and implementation outcomes require verification.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-V4": {
         "score": 3,
         "rationale": "University-wide strategy, governance and systems shape decisions.",
         "limitation": "Team achievement; attribution and implementation outcomes require verification.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-V5": {
         "score": 3,
         "rationale": "Co-development with staff and learners over five years.",
         "limitation": "Team achievement; attribution and implementation outcomes require verification.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-K3": {
         "score": 3,
         "rationale": "Implementation examined and reported in UEM Final Report.",
         "limitation": "Team achievement; attribution and implementation outcomes require verification.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-K5": {
         "score": 3,
         "rationale": "Curriculum support, validation and academic governance work.",
         "limitation": "Team achievement; attribution and implementation outcomes require verification.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-A1": {
         "score": 3,
         "rationale": "Education model and curriculum guidance inform programme design.",
         "limitation": "Team achievement; attribution and implementation outcomes require verification.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-A4": {
         "score": 2,
         "rationale": "Support and choice are model priorities; advising guidance developed.",
         "limitation": "Team achievement; attribution and implementation outcomes require verification.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E02": {
@@ -1957,25 +2699,41 @@ window.PORTFOLIO_CONFIG = {
         "score": 2,
         "rationale": "Published flexible pathways discussion paper.",
         "limitation": "Publication record and summary; not full-text or implementation evaluation.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-V4": {
         "score": 3,
         "rationale": "Connects curricular flexibility with institutional arrangements.",
         "limitation": "Publication record and summary; not full-text or implementation evaluation.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-K5": {
         "score": 2,
         "rationale": "Addresses curriculum structures and requirements.",
         "limitation": "Publication record and summary; not full-text or implementation evaluation.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-A1": {
         "score": 2,
         "rationale": "Proposes flexible curriculum design.",
         "limitation": "Publication record and summary; not full-text or implementation evaluation.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E03": {
@@ -1983,37 +2741,61 @@ window.PORTFOLIO_CONFIG = {
         "score": 2,
         "rationale": "Personalised academic advising attends to individual interests.",
         "limitation": "Student outcomes and equitable access need evaluation.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-V2": {
         "score": 2,
         "rationale": "Supports informed choice and viable pathways.",
         "limitation": "Student outcomes and equitable access need evaluation.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-V5": {
         "score": 2,
         "rationale": "Advising connects learners and programme colleagues.",
         "limitation": "Student outcomes and equitable access need evaluation.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-K2": {
         "score": 2,
         "rationale": "Structured individual guidance appropriate to flexible degree.",
         "limitation": "Student outcomes and equitable access need evaluation.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-A1": {
         "score": 3,
         "rationale": "General education design within BA Arts.",
         "limitation": "Student outcomes and equitable access need evaluation.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-A4": {
         "score": 3,
         "rationale": "Academic Advising Lead implements personalised pathway support.",
         "limitation": "Student outcomes and equitable access need evaluation.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E04": {
@@ -2021,25 +2803,41 @@ window.PORTFOLIO_CONFIG = {
         "score": 2,
         "rationale": "Evaluation focuses on learner experience.",
         "limitation": "Research ongoing; no completed findings.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-V3": {
         "score": 2,
         "rationale": "Research-informed developmental evaluation design.",
         "limitation": "Research ongoing; no completed findings.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-V5": {
         "score": 1,
         "rationale": "Student-partner interpretation workshops planned.",
         "limitation": "Research ongoing; no completed findings.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-K3": {
         "score": 2,
         "rationale": "Proposed triangulation of operational and qualitative evidence.",
         "limitation": "Research ongoing; no completed findings.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E05": {
@@ -2047,31 +2845,51 @@ window.PORTFOLIO_CONFIG = {
         "score": 3,
         "rationale": "Structured evidence-informed curriculum review reports.",
         "limitation": "Independent validation, use and improvements require corroboration.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-K3": {
         "score": 2,
         "rationale": "Curriculum analysis and feedback methodology in development.",
         "limitation": "Independent validation, use and improvements require corroboration.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-K4": {
         "score": 3,
         "rationale": "Digital curriculum intelligence supports programme-team judgement.",
         "limitation": "Independent validation, use and improvements require corroboration.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-K5": {
         "score": 3,
         "rationale": "Alignment and coherence analysis support programme enhancement.",
         "limitation": "Independent validation, use and improvements require corroboration.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-A1": {
         "score": 3,
         "rationale": "Tools help teams examine programme design and assessment relationships.",
         "limitation": "Independent validation, use and improvements require corroboration.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E06": {
@@ -2079,37 +2897,61 @@ window.PORTFOLIO_CONFIG = {
         "score": 3,
         "rationale": "Published active-learning and technology handbooks translate scholarship into practical resources.",
         "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Sector / international influence",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-V5": {
-        "score": 3,
-        "rationale": "Irish–Canadian collaboration independently documented.",
-        "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
-        "corroborated": false
+        "score": 4,
+        "rationale": "Collaboration across institutions produced a practical educational resource with independently documented external uptake; the editorial contribution is publicly identified.",
+        "limitation": "The extent of individual leadership, duration and breadth of subsequent adoption, and direct learner outcomes remain unverified. Local Level 4 is criterion-specific, not an award or a D4 finding.",
+        "corroborated": true,
+        "scope": "Sector / international influence",
+        "impact": "Wider or sustained influence",
+        "confidence": "External corroboration",
+        "outcome": "Durham College documents a three-institution international collaboration and launch in January 2019; the University of Glasgow's public Jigsaw classroom staff-development guide cites a chapter and links to the handbook, identifying Ferns as editor. This is concrete external scholarly uptake and a collaborative educational resource outcome, not proof of improved learner attainment."
       },
       "PSF-K2": {
         "score": 3,
         "rationale": "Practical cross-disciplinary teaching approaches published.",
         "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Sector / international influence",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-K4": {
         "score": 3,
         "rationale": "Technology Tools volume supports educational use of digital resources.",
         "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Sector / international influence",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-A2": {
         "score": 2,
         "rationale": "Practical teaching strategies disseminated to educators.",
         "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Sector / international influence",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-A5": {
         "score": 3,
         "rationale": "Glasgow public staff-development guide cites the handbook.",
         "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Sector / international influence",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E07": {
@@ -2117,61 +2959,101 @@ window.PORTFOLIO_CONFIG = {
         "score": 3,
         "rationale": "Authentic assessment, choice and reflective learning attend to learner differences.",
         "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-V2": {
         "score": 3,
         "rationale": "Missions and varied learning opportunities support engagement.",
         "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-K1": {
         "score": 2,
         "rationale": "Reflective tasks and learner comments show attention to learning processes.",
         "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-K2": {
         "score": 3,
         "rationale": "Multiple creative media learning activities and environments documented.",
         "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-K3": {
         "score": 2,
         "rationale": "Student reflection and mid-module feedback inform practice.",
         "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-K4": {
         "score": 3,
         "rationale": "Digital tasks, tutorials and collaborative tools implemented.",
         "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-A1": {
         "score": 3,
         "rationale": "Missions and learning activities designed for Creative Digital Media.",
         "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-A2": {
         "score": 3,
         "rationale": "Teaching activities and learner reflections show enactment.",
         "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-A3": {
         "score": 3,
         "rationale": "Assessment co-design, audio feedback and mid-module feedback documented.",
         "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-A4": {
         "score": 2,
         "rationale": "Scaffolded tasks and feedback support learners.",
         "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E08": {
@@ -2179,37 +3061,61 @@ window.PORTFOLIO_CONFIG = {
         "score": 3,
         "rationale": "UDL and inclusive pedagogies described across teaching contexts.",
         "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-V2": {
         "score": 3,
         "rationale": "Learner partnership in assessment supports participation.",
         "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-V5": {
         "score": 3,
         "rationale": "Peer learning communities and co-design of assessment documented.",
         "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Influence on colleagues",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-K2": {
         "score": 3,
         "rationale": "Authentic and inclusive assessment approaches used.",
         "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-A3": {
         "score": 3,
         "rationale": "Co-developed project criteria and formative feedback documented.",
         "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-A5": {
         "score": 3,
         "rationale": "UDL peer learning, mentoring and professional development facilitation described.",
         "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Influence on colleagues",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E09": {
@@ -2217,13 +3123,21 @@ window.PORTFOLIO_CONFIG = {
         "score": 1,
         "rationale": "Community knowledge exchange reflects wider educational context.",
         "limitation": "Community learning rather than direct HE evidence; transfer to HE practice needs justification.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Community practice",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-K4": {
         "score": 2,
         "rationale": "Digital archive and learner-directed discovery design demonstrate relevant resource expertise.",
         "limitation": "Community learning rather than direct HE evidence; transfer to HE practice needs justification.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Community practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E10": {
@@ -2231,25 +3145,41 @@ window.PORTFOLIO_CONFIG = {
         "score": 1,
         "rationale": "Research question on learner-centred policy enactment.",
         "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-V4": {
         "score": 2,
         "rationale": "Research addresses institutional commitments and HE context.",
         "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-K3": {
         "score": 1,
         "rationale": "Critical inquiry into learner experience and enactment proposed.",
         "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-A5": {
         "score": 2,
         "rationale": "Ongoing doctoral study demonstrates professional learning commitment.",
         "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E11": {
@@ -2257,13 +3187,21 @@ window.PORTFOLIO_CONFIG = {
         "score": 2,
         "rationale": "Professional profile describes supporting colleagues.",
         "limitation": "SFHEA is existing recognition, not proof of new D4 criteria; original reflective record needed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Influence on colleagues",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-A5": {
         "score": 3,
         "rationale": "Professional learning across teaching and educational development; SFHEA reported.",
         "limitation": "SFHEA is existing recognition, not proof of new D4 criteria; original reflective record needed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Influence on colleagues",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E12": {
@@ -2271,25 +3209,41 @@ window.PORTFOLIO_CONFIG = {
         "score": 1,
         "rationale": "Design intention supports access to programme information.",
         "limitation": "Prototype; learner use and evaluation not established.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-K4": {
         "score": 2,
         "rationale": "Interactive campus narrative prototype developed.",
         "limitation": "Prototype; learner use and evaluation not established.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-A1": {
         "score": 2,
         "rationale": "Narrative learning environment designed.",
         "limitation": "Prototype; learner use and evaluation not established.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-A4": {
         "score": 1,
         "rationale": "Intended to support campus familiarisation and educational choices.",
         "limitation": "Prototype; learner use and evaluation not established.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E13": {
@@ -2297,37 +3251,61 @@ window.PORTFOLIO_CONFIG = {
         "score": 3,
         "rationale": "Industry-informed programmes respond to sector and institutional context.",
         "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-V5": {
         "score": 3,
         "rationale": "CoCREATE, IMPACT and industry/public-service collaboration.",
         "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-K2": {
         "score": 3,
         "rationale": "Applied programme design across disciplinary contexts.",
         "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-K5": {
         "score": 3,
         "rationale": "NorthStar curriculum tool supports programme design and review.",
         "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-A1": {
         "score": 3,
         "rationale": "Led NorthStar design and contributed to collaborative programme development.",
         "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-A5": {
         "score": 2,
         "rationale": "Curriculum tools support professional learning and team reflection.",
         "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E14": {
@@ -2335,13 +3313,21 @@ window.PORTFOLIO_CONFIG = {
         "score": 2,
         "rationale": "Sustained educational publications and resources documented.",
         "limitation": "Bibliographic index overlaps other records; full texts and uptake not assessed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Not established",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "PSF-A5": {
         "score": 2,
         "rationale": "Scholarly dissemination and professional activities recorded.",
         "limitation": "Bibliographic index overlaps other records; full texts and uptake not assessed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Not established",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     }
   },
@@ -2495,67 +3481,111 @@ window.PORTFOLIO_CONFIG = {
         "score": 3,
         "rationale": "Learner support and choice underpin the UEM and academic/holistic advising proposals.",
         "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-C3": {
         "score": 2,
         "rationale": "Institutional discussion paper addresses academic and holistic advising.",
         "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-C4": {
         "score": 2,
         "rationale": "Support and choice articulate intended outcomes, not achieved outcomes.",
         "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-C5": {
         "score": 2,
         "rationale": "Access and learner participation are institutional design concerns.",
         "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-I1": {
         "score": 3,
         "rationale": "UEM links educational strategy to institutional arrangements.",
         "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-I2": {
         "score": 3,
         "rationale": "Flexible pathways and curriculum design documented.",
         "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-I3": {
         "score": 3,
         "rationale": "Governance, curriculum requirements and system planning are part of institutional work.",
         "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-I7": {
         "score": 2,
         "rationale": "Student record and timetabling systems considered from educational perspective.",
         "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-P1": {
         "score": 3,
         "rationale": "Learner Assembly and model co-development incorporate student perspectives.",
         "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-P3": {
         "score": 2,
         "rationale": "Advising discussion paper and professional collaboration contribute to development.",
         "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-P4": {
         "score": 2,
         "rationale": "UEM implementation review offers a basis for evaluating institutional support; advising-specific outcomes need evidence.",
         "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E02": {
@@ -2563,19 +3593,31 @@ window.PORTFOLIO_CONFIG = {
         "score": 3,
         "rationale": "Published work on flexible learning pathways directly informs knowledge of curricular options.",
         "limitation": "Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-C3": {
         "score": 2,
         "rationale": "Flexible pathway design informs the context for academic advising.",
         "limitation": "Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-P3": {
         "score": 2,
         "rationale": "Published educational discussion informs advising-related curriculum design.",
         "limitation": "Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Institutional strategic practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E03": {
@@ -2583,79 +3625,131 @@ window.PORTFOLIO_CONFIG = {
         "score": 3,
         "rationale": "Personalised academic advising centres student interests and informed choice.",
         "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-C3": {
         "score": 3,
         "rationale": "Structured exploration, informed choice and continuing support are documented approaches.",
         "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-C4": {
         "score": 2,
         "rationale": "Viable pathways and developing interests are stated aims.",
         "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-C5": {
         "score": 2,
         "rationale": "Personalised support addresses individual aspirations; equitable outcomes not yet evidenced.",
         "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-I1": {
         "score": 2,
         "rationale": "Role connects programme and institutional educational commitments.",
         "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-I2": {
         "score": 3,
         "rationale": "General education design and subject/pathway choices are core responsibilities.",
         "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-I3": {
         "score": 2,
         "rationale": "Advising explicitly connects interests with programme requirements.",
         "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-R4": {
         "score": 2,
         "rationale": "Structured personalised advising described; anonymised meeting records needed.",
         "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-R5": {
         "score": 3,
         "rationale": "Advising connects student choices to curriculum requirements and viable pathways.",
         "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-R6": {
         "score": 3,
         "rationale": "Supporting students in navigating subject choices is a substantive role.",
         "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-P1": {
         "score": 3,
         "rationale": "Learner interests and individual pathway needs inform advising.",
         "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-P2": {
         "score": 2,
         "rationale": "Personalised learner-centred approach stated; fairness in practice needs evidence.",
         "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-P4": {
         "score": 2,
         "rationale": "Continuing development of advising through reflection and feedback described.",
         "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E04": {
@@ -2663,43 +3757,71 @@ window.PORTFOLIO_CONFIG = {
         "score": 1,
         "rationale": "Research-informed advising evaluation provides a starting point for examining relevant theory; named theories not yet reviewed.",
         "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-C4": {
         "score": 2,
         "rationale": "Evaluation targets how students experience choices and pathway formation.",
         "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-I5": {
         "score": 1,
         "rationale": "Design seeks to understand student experiences; findings not yet available.",
         "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-I7": {
         "score": 1,
         "rationale": "Aggregate operational indicators are proposed for evaluation.",
         "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-P1": {
         "score": 2,
         "rationale": "Student-partner interpretation is built into evaluation design.",
         "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-P3": {
         "score": 2,
         "rationale": "Advising-specific developmental research is planned.",
         "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-P4": {
         "score": 2,
         "rationale": "Design explicitly evaluates and develops advising across delivery cycles.",
         "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E05": {
@@ -2707,13 +3829,21 @@ window.PORTFOLIO_CONFIG = {
         "score": 2,
         "rationale": "Curriculum coherence and framework analysis support understanding of programme structures.",
         "limitation": "Curriculum intelligence is adjacent decision support, not evidence that tools are used in advising interactions.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-I7": {
         "score": 2,
         "rationale": "Digital curriculum analysis is relevant to programme information; direct advising use requires evidence.",
         "limitation": "Curriculum intelligence is adjacent decision support, not evidence that tools are used in advising interactions.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E06": {
@@ -2721,7 +3851,11 @@ window.PORTFOLIO_CONFIG = {
         "score": 1,
         "rationale": "Open educational scholarship supports broader professional learning; explicit advising application needed.",
         "limitation": "General pedagogical scholarship is transferable but not automatically advising scholarship or impact.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Sector / international influence",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E07": {
@@ -2729,31 +3863,51 @@ window.PORTFOLIO_CONFIG = {
         "score": 1,
         "rationale": "Inclusive teaching provides relevant background for equitable advising.",
         "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-R1": {
         "score": 1,
         "rationale": "Illustrative learner reflections suggest supportive educational practice, not documented advising relationships.",
         "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-R2": {
         "score": 1,
         "rationale": "Reflective tasks and feedback provide related communication examples; advising-specific evidence needed.",
         "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-R3": {
         "score": 1,
         "rationale": "Scaffolded tasks and feedback illustrate encouragement in teaching, not verified advising.",
         "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-P2": {
         "score": 1,
         "rationale": "Inclusive teaching provides transferable evidence; advising-specific fairness needs examination.",
         "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E08": {
@@ -2761,25 +3915,41 @@ window.PORTFOLIO_CONFIG = {
         "score": 2,
         "rationale": "UDL and learner partnership inform inclusive educational design; connection to advising needs articulation.",
         "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Influence on colleagues",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-P1": {
         "score": 2,
         "rationale": "Co-design with learners provides a relevant student-partnership approach.",
         "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Influence on colleagues",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-P2": {
         "score": 1,
         "rationale": "Inclusive pedagogy provides background, not independent evidence of advising conduct.",
         "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Influence on colleagues",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-P3": {
         "score": 1,
         "rationale": "Mentoring and professional learning are relevant background, not advising-specific CPD.",
         "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Influence on colleagues",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E10": {
@@ -2787,7 +3957,11 @@ window.PORTFOLIO_CONFIG = {
         "score": 1,
         "rationale": "Doctoral inquiry into learner-centred institutional enactment relates to professional learning.",
         "limitation": "Ongoing doctoral inquiry; advising-specific application and findings not established.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E12": {
@@ -2795,19 +3969,31 @@ window.PORTFOLIO_CONFIG = {
         "score": 2,
         "rationale": "Interactive campus and choice narrative demonstrates a relevant digital information approach.",
         "limitation": "Game prototype; no evaluated learner outcomes or advising adoption.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-R5": {
         "score": 1,
         "rationale": "Game is designed to explain choices and programme navigation.",
         "limitation": "Game prototype; no evaluated learner outcomes or advising adoption.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-R6": {
         "score": 1,
         "rationale": "Prototype explores decisions about subjects and pathways.",
         "limitation": "Game prototype; no evaluated learner outcomes or advising adoption.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Direct educational practice",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E13": {
@@ -2815,25 +4001,41 @@ window.PORTFOLIO_CONFIG = {
         "score": 2,
         "rationale": "Collaborative educational development reflects institutional and sector context.",
         "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-I2": {
         "score": 2,
         "rationale": "Curriculum design and NorthStar support knowledge of programme structures.",
         "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-I3": {
         "score": 2,
         "rationale": "Programme design and validation work demonstrate knowledge of academic requirements.",
         "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Documented activity or output",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       },
       "UKAT-P4": {
         "score": 1,
         "rationale": "Curriculum enhancement tools are adjacent to quality improvement in advising.",
         "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Programme leadership",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     },
     "E14": {
@@ -2841,7 +4043,11 @@ window.PORTFOLIO_CONFIG = {
         "score": 1,
         "rationale": "Bibliography includes advising and flexible pathways scholarship.",
         "limitation": "Bibliographic index overlaps original works; no new independent contribution.",
-        "corroborated": false
+        "corroborated": false,
+        "scope": "Not established",
+        "impact": "Intended outcome",
+        "confidence": "Public portfolio description",
+        "outcome": ""
       }
     }
   },
@@ -3026,6 +4232,3132 @@ window.PORTFOLIO_CONFIG = {
           "Trace inquiry and enhancement"
         ]
       ]
+    }
+  },
+  "balanceSeed": {
+    "E01": {
+      "K3": {
+        "old": {
+          "score": 3,
+          "rationale": "Five-year implementation and examination of commitments documented in final report.",
+          "limitation": "Team contribution; original report and individual attribution not independently assessed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Five-year implementation and examination of commitments documented in final report.",
+          "limitation": "Team contribution; original report and individual attribution not independently assessed.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "K4": {
+        "old": {
+          "score": 3,
+          "rationale": "Co-developed education model and supported curriculum and institutional systems.",
+          "limitation": "Team contribution; original report and individual attribution not independently assessed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Co-developed education model and supported curriculum and institutional systems.",
+          "limitation": "Team contribution; original report and individual attribution not independently assessed.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "B3": {
+        "old": {
+          "score": 3,
+          "rationale": "Co-development with colleagues and learners; Learner Assembly.",
+          "limitation": "Team contribution; original report and individual attribution not independently assessed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Co-development with colleagues and learners; Learner Assembly.",
+          "limitation": "Team contribution; original report and individual attribution not independently assessed.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "B4": {
+        "old": {
+          "score": 3,
+          "rationale": "Programme-team support and institutional implementation work 2021–26.",
+          "limitation": "Team contribution; original report and individual attribution not independently assessed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Programme-team support and institutional implementation work 2021–26.",
+          "limitation": "Team contribution; original report and individual attribution not independently assessed.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "D3": {
+        "old": {
+          "score": 3,
+          "rationale": "Model integrates support, choice and experience with curriculum guidance.",
+          "limitation": "Team contribution; original report and individual attribution not independently assessed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Model integrates support, choice and experience with curriculum guidance.",
+          "limitation": "Team contribution; original report and individual attribution not independently assessed.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V2": {
+        "old": {
+          "score": 3,
+          "rationale": "Learner choice, support and access inform the education model.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Learner choice, support and access inform the education model.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V3": {
+        "old": {
+          "score": 3,
+          "rationale": "Institutional model co-development and implementation review documented.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Institutional model co-development and implementation review documented.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V4": {
+        "old": {
+          "score": 3,
+          "rationale": "University-wide strategy, governance and systems shape decisions.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "University-wide strategy, governance and systems shape decisions.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V5": {
+        "old": {
+          "score": 3,
+          "rationale": "Co-development with staff and learners over five years.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Co-development with staff and learners over five years.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-K3": {
+        "old": {
+          "score": 3,
+          "rationale": "Implementation examined and reported in UEM Final Report.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Implementation examined and reported in UEM Final Report.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-K5": {
+        "old": {
+          "score": 3,
+          "rationale": "Curriculum support, validation and academic governance work.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Curriculum support, validation and academic governance work.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-A1": {
+        "old": {
+          "score": 3,
+          "rationale": "Education model and curriculum guidance inform programme design.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Education model and curriculum guidance inform programme design.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-A4": {
+        "old": {
+          "score": 2,
+          "rationale": "Support and choice are model priorities; advising guidance developed.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Support and choice are model priorities; advising guidance developed.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-C1": {
+        "old": {
+          "score": 3,
+          "rationale": "Learner support and choice underpin the UEM and academic/holistic advising proposals.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Learner support and choice underpin the UEM and academic/holistic advising proposals.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-C3": {
+        "old": {
+          "score": 2,
+          "rationale": "Institutional discussion paper addresses academic and holistic advising.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Institutional discussion paper addresses academic and holistic advising.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-C4": {
+        "old": {
+          "score": 2,
+          "rationale": "Support and choice articulate intended outcomes, not achieved outcomes.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Support and choice articulate intended outcomes, not achieved outcomes.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-C5": {
+        "old": {
+          "score": 2,
+          "rationale": "Access and learner participation are institutional design concerns.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Access and learner participation are institutional design concerns.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-I1": {
+        "old": {
+          "score": 3,
+          "rationale": "UEM links educational strategy to institutional arrangements.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "UEM links educational strategy to institutional arrangements.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-I2": {
+        "old": {
+          "score": 3,
+          "rationale": "Flexible pathways and curriculum design documented.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Flexible pathways and curriculum design documented.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-I3": {
+        "old": {
+          "score": 3,
+          "rationale": "Governance, curriculum requirements and system planning are part of institutional work.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Governance, curriculum requirements and system planning are part of institutional work.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-I7": {
+        "old": {
+          "score": 2,
+          "rationale": "Student record and timetabling systems considered from educational perspective.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Student record and timetabling systems considered from educational perspective.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-P1": {
+        "old": {
+          "score": 3,
+          "rationale": "Learner Assembly and model co-development incorporate student perspectives.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Learner Assembly and model co-development incorporate student perspectives.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-P3": {
+        "old": {
+          "score": 2,
+          "rationale": "Advising discussion paper and professional collaboration contribute to development.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Advising discussion paper and professional collaboration contribute to development.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-P4": {
+        "old": {
+          "score": 2,
+          "rationale": "UEM implementation review offers a basis for evaluating institutional support; advising-specific outcomes need evidence.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "UEM implementation review offers a basis for evaluating institutional support; advising-specific outcomes need evidence.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E02": {
+      "K2": {
+        "old": {
+          "score": 2,
+          "rationale": "Named co-authored discussion paper disseminated through ARROW.",
+          "limitation": "Bibliographic record and summary; not full paper or learner outcomes.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Named co-authored discussion paper disseminated through ARROW.",
+          "limitation": "Bibliographic record and summary; not full paper or learner outcomes.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "K4": {
+        "old": {
+          "score": 3,
+          "rationale": "Flexible pathways work connects curriculum options with institutional requirements.",
+          "limitation": "Bibliographic record and summary; not full paper or learner outcomes.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Flexible pathways work connects curriculum options with institutional requirements.",
+          "limitation": "Bibliographic record and summary; not full paper or learner outcomes.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "D3": {
+        "old": {
+          "score": 2,
+          "rationale": "Discussion paper addresses flexible pathways; implementation not evidenced.",
+          "limitation": "Bibliographic record and summary; not full paper or learner outcomes.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Discussion paper addresses flexible pathways; implementation not evidenced.",
+          "limitation": "Bibliographic record and summary; not full paper or learner outcomes.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V3": {
+        "old": {
+          "score": 2,
+          "rationale": "Published flexible pathways discussion paper.",
+          "limitation": "Publication record and summary; not full-text or implementation evaluation.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Published flexible pathways discussion paper.",
+          "limitation": "Publication record and summary; not full-text or implementation evaluation.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V4": {
+        "old": {
+          "score": 3,
+          "rationale": "Connects curricular flexibility with institutional arrangements.",
+          "limitation": "Publication record and summary; not full-text or implementation evaluation.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Connects curricular flexibility with institutional arrangements.",
+          "limitation": "Publication record and summary; not full-text or implementation evaluation.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-K5": {
+        "old": {
+          "score": 2,
+          "rationale": "Addresses curriculum structures and requirements.",
+          "limitation": "Publication record and summary; not full-text or implementation evaluation.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Addresses curriculum structures and requirements.",
+          "limitation": "Publication record and summary; not full-text or implementation evaluation.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-A1": {
+        "old": {
+          "score": 2,
+          "rationale": "Proposes flexible curriculum design.",
+          "limitation": "Publication record and summary; not full-text or implementation evaluation.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Proposes flexible curriculum design.",
+          "limitation": "Publication record and summary; not full-text or implementation evaluation.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-I2": {
+        "old": {
+          "score": 3,
+          "rationale": "Published work on flexible learning pathways directly informs knowledge of curricular options.",
+          "limitation": "Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Published work on flexible learning pathways directly informs knowledge of curricular options.",
+          "limitation": "Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-C3": {
+        "old": {
+          "score": 2,
+          "rationale": "Flexible pathway design informs the context for academic advising.",
+          "limitation": "Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Flexible pathway design informs the context for academic advising.",
+          "limitation": "Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-P3": {
+        "old": {
+          "score": 2,
+          "rationale": "Published educational discussion informs advising-related curriculum design.",
+          "limitation": "Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Published educational discussion informs advising-related curriculum design.",
+          "limitation": "Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E03": {
+      "B1": {
+        "old": {
+          "score": 2,
+          "rationale": "Personalised advising foregrounds learners' interests and informed choice.",
+          "limitation": "Student experiences, equity and pathway outcomes need evaluation.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Personalised advising foregrounds learners' interests and informed choice.",
+          "limitation": "Student experiences, equity and pathway outcomes need evaluation.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "B3": {
+        "old": {
+          "score": 2,
+          "rationale": "Advising connects aspirations and programme requirements.",
+          "limitation": "Student experiences, equity and pathway outcomes need evaluation.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Advising connects aspirations and programme requirements.",
+          "limitation": "Student experiences, equity and pathway outcomes need evaluation.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "D3": {
+        "old": {
+          "score": 3,
+          "rationale": "Led general education design and implements structured personalised pathway advising.",
+          "limitation": "Student experiences, equity and pathway outcomes need evaluation.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Led general education design and implements structured personalised pathway advising.",
+          "limitation": "Student experiences, equity and pathway outcomes need evaluation.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V1": {
+        "old": {
+          "score": 2,
+          "rationale": "Personalised academic advising attends to individual interests.",
+          "limitation": "Student outcomes and equitable access need evaluation.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Personalised academic advising attends to individual interests.",
+          "limitation": "Student outcomes and equitable access need evaluation.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V2": {
+        "old": {
+          "score": 2,
+          "rationale": "Supports informed choice and viable pathways.",
+          "limitation": "Student outcomes and equitable access need evaluation.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Supports informed choice and viable pathways.",
+          "limitation": "Student outcomes and equitable access need evaluation.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V5": {
+        "old": {
+          "score": 2,
+          "rationale": "Advising connects learners and programme colleagues.",
+          "limitation": "Student outcomes and equitable access need evaluation.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Advising connects learners and programme colleagues.",
+          "limitation": "Student outcomes and equitable access need evaluation.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-K2": {
+        "old": {
+          "score": 2,
+          "rationale": "Structured individual guidance appropriate to flexible degree.",
+          "limitation": "Student outcomes and equitable access need evaluation.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Structured individual guidance appropriate to flexible degree.",
+          "limitation": "Student outcomes and equitable access need evaluation.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-A1": {
+        "old": {
+          "score": 3,
+          "rationale": "General education design within BA Arts.",
+          "limitation": "Student outcomes and equitable access need evaluation.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "General education design within BA Arts.",
+          "limitation": "Student outcomes and equitable access need evaluation.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-A4": {
+        "old": {
+          "score": 3,
+          "rationale": "Academic Advising Lead implements personalised pathway support.",
+          "limitation": "Student outcomes and equitable access need evaluation.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Academic Advising Lead implements personalised pathway support.",
+          "limitation": "Student outcomes and equitable access need evaluation.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-C1": {
+        "old": {
+          "score": 3,
+          "rationale": "Personalised academic advising centres student interests and informed choice.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Personalised academic advising centres student interests and informed choice.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-C3": {
+        "old": {
+          "score": 3,
+          "rationale": "Structured exploration, informed choice and continuing support are documented approaches.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Structured exploration, informed choice and continuing support are documented approaches.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-C4": {
+        "old": {
+          "score": 2,
+          "rationale": "Viable pathways and developing interests are stated aims.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Viable pathways and developing interests are stated aims.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-C5": {
+        "old": {
+          "score": 2,
+          "rationale": "Personalised support addresses individual aspirations; equitable outcomes not yet evidenced.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Personalised support addresses individual aspirations; equitable outcomes not yet evidenced.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-I1": {
+        "old": {
+          "score": 2,
+          "rationale": "Role connects programme and institutional educational commitments.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Role connects programme and institutional educational commitments.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-I2": {
+        "old": {
+          "score": 3,
+          "rationale": "General education design and subject/pathway choices are core responsibilities.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "General education design and subject/pathway choices are core responsibilities.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-I3": {
+        "old": {
+          "score": 2,
+          "rationale": "Advising explicitly connects interests with programme requirements.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Advising explicitly connects interests with programme requirements.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-R4": {
+        "old": {
+          "score": 2,
+          "rationale": "Structured personalised advising described; anonymised meeting records needed.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Structured personalised advising described; anonymised meeting records needed.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-R5": {
+        "old": {
+          "score": 3,
+          "rationale": "Advising connects student choices to curriculum requirements and viable pathways.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Advising connects student choices to curriculum requirements and viable pathways.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-R6": {
+        "old": {
+          "score": 3,
+          "rationale": "Supporting students in navigating subject choices is a substantive role.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Supporting students in navigating subject choices is a substantive role.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-P1": {
+        "old": {
+          "score": 3,
+          "rationale": "Learner interests and individual pathway needs inform advising.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Learner interests and individual pathway needs inform advising.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-P2": {
+        "old": {
+          "score": 2,
+          "rationale": "Personalised learner-centred approach stated; fairness in practice needs evidence.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Personalised learner-centred approach stated; fairness in practice needs evidence.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-P4": {
+        "old": {
+          "score": 2,
+          "rationale": "Continuing development of advising through reflection and feedback described.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Continuing development of advising through reflection and feedback described.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E04": {
+      "K2": {
+        "old": {
+          "score": 2,
+          "rationale": "Defined research-informed developmental evaluation design.",
+          "limitation": "Research in development; no completed findings or partnership outcomes.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Defined research-informed developmental evaluation design.",
+          "limitation": "Research in development; no completed findings or partnership outcomes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "K3": {
+        "old": {
+          "score": 2,
+          "rationale": "Proposed triangulation of documents, perspectives and operational indicators.",
+          "limitation": "Research in development; no completed findings or partnership outcomes.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Proposed triangulation of documents, perspectives and operational indicators.",
+          "limitation": "Research in development; no completed findings or partnership outcomes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "B1": {
+        "old": {
+          "score": 2,
+          "rationale": "Developmental focus avoids evaluating individuals.",
+          "limitation": "Research in development; no completed findings or partnership outcomes.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Developmental focus avoids evaluating individuals.",
+          "limitation": "Research in development; no completed findings or partnership outcomes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "B3": {
+        "old": {
+          "score": 1,
+          "rationale": "Student-partner interpretation workshops are proposed.",
+          "limitation": "Research in development; no completed findings or partnership outcomes.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Student-partner interpretation workshops are proposed.",
+          "limitation": "Research in development; no completed findings or partnership outcomes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V1": {
+        "old": {
+          "score": 2,
+          "rationale": "Evaluation focuses on learner experience.",
+          "limitation": "Research ongoing; no completed findings.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Evaluation focuses on learner experience.",
+          "limitation": "Research ongoing; no completed findings.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V3": {
+        "old": {
+          "score": 2,
+          "rationale": "Research-informed developmental evaluation design.",
+          "limitation": "Research ongoing; no completed findings.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Research-informed developmental evaluation design.",
+          "limitation": "Research ongoing; no completed findings.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V5": {
+        "old": {
+          "score": 1,
+          "rationale": "Student-partner interpretation workshops planned.",
+          "limitation": "Research ongoing; no completed findings.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Student-partner interpretation workshops planned.",
+          "limitation": "Research ongoing; no completed findings.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-K3": {
+        "old": {
+          "score": 2,
+          "rationale": "Proposed triangulation of operational and qualitative evidence.",
+          "limitation": "Research ongoing; no completed findings.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Proposed triangulation of operational and qualitative evidence.",
+          "limitation": "Research ongoing; no completed findings.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-C2": {
+        "old": {
+          "score": 1,
+          "rationale": "Research-informed advising evaluation provides a starting point for examining relevant theory; named theories not yet reviewed.",
+          "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Research-informed advising evaluation provides a starting point for examining relevant theory; named theories not yet reviewed.",
+          "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-C4": {
+        "old": {
+          "score": 2,
+          "rationale": "Evaluation targets how students experience choices and pathway formation.",
+          "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Evaluation targets how students experience choices and pathway formation.",
+          "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-I5": {
+        "old": {
+          "score": 1,
+          "rationale": "Design seeks to understand student experiences; findings not yet available.",
+          "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Design seeks to understand student experiences; findings not yet available.",
+          "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-I7": {
+        "old": {
+          "score": 1,
+          "rationale": "Aggregate operational indicators are proposed for evaluation.",
+          "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Aggregate operational indicators are proposed for evaluation.",
+          "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-P1": {
+        "old": {
+          "score": 2,
+          "rationale": "Student-partner interpretation is built into evaluation design.",
+          "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Student-partner interpretation is built into evaluation design.",
+          "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-P3": {
+        "old": {
+          "score": 2,
+          "rationale": "Advising-specific developmental research is planned.",
+          "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Advising-specific developmental research is planned.",
+          "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-P4": {
+        "old": {
+          "score": 2,
+          "rationale": "Design explicitly evaluates and develops advising across delivery cycles.",
+          "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Design explicitly evaluates and develops advising across delivery cycles.",
+          "limitation": "SPADE is a developing evaluation; research design does not establish completed results, compliance in direct advising or impact.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E05": {
+      "K4": {
+        "old": {
+          "score": 3,
+          "rationale": "Structured analysis of outcomes, assessment and curriculum coherence applied to review reports.",
+          "limitation": "Independent validation, uptake and curriculum change not established.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Structured analysis of outcomes, assessment and curriculum coherence applied to review reports.",
+          "limitation": "Independent validation, uptake and curriculum change not established.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "K3": {
+        "old": {
+          "score": 2,
+          "rationale": "Evidence and visual summaries support programme review.",
+          "limitation": "Independent validation, uptake and curriculum change not established.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Evidence and visual summaries support programme review.",
+          "limitation": "Independent validation, uptake and curriculum change not established.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "D4": {
+        "old": {
+          "score": 3,
+          "rationale": "Developed and applied curriculum intelligence and reporting tools.",
+          "limitation": "Independent validation, uptake and curriculum change not established.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Developed and applied curriculum intelligence and reporting tools.",
+          "limitation": "Independent validation, uptake and curriculum change not established.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "D3": {
+        "old": {
+          "score": 2,
+          "rationale": "Analysis makes pathway and curriculum relationships visible.",
+          "limitation": "Independent validation, uptake and curriculum change not established.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Analysis makes pathway and curriculum relationships visible.",
+          "limitation": "Independent validation, uptake and curriculum change not established.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V3": {
+        "old": {
+          "score": 3,
+          "rationale": "Structured evidence-informed curriculum review reports.",
+          "limitation": "Independent validation, use and improvements require corroboration.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Structured evidence-informed curriculum review reports.",
+          "limitation": "Independent validation, use and improvements require corroboration.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-K3": {
+        "old": {
+          "score": 2,
+          "rationale": "Curriculum analysis and feedback methodology in development.",
+          "limitation": "Independent validation, use and improvements require corroboration.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Curriculum analysis and feedback methodology in development.",
+          "limitation": "Independent validation, use and improvements require corroboration.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-K4": {
+        "old": {
+          "score": 3,
+          "rationale": "Digital curriculum intelligence supports programme-team judgement.",
+          "limitation": "Independent validation, use and improvements require corroboration.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Digital curriculum intelligence supports programme-team judgement.",
+          "limitation": "Independent validation, use and improvements require corroboration.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-K5": {
+        "old": {
+          "score": 3,
+          "rationale": "Alignment and coherence analysis support programme enhancement.",
+          "limitation": "Independent validation, use and improvements require corroboration.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Alignment and coherence analysis support programme enhancement.",
+          "limitation": "Independent validation, use and improvements require corroboration.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-A1": {
+        "old": {
+          "score": 3,
+          "rationale": "Tools help teams examine programme design and assessment relationships.",
+          "limitation": "Independent validation, use and improvements require corroboration.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Tools help teams examine programme design and assessment relationships.",
+          "limitation": "Independent validation, use and improvements require corroboration.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-I2": {
+        "old": {
+          "score": 2,
+          "rationale": "Curriculum coherence and framework analysis support understanding of programme structures.",
+          "limitation": "Curriculum intelligence is adjacent decision support, not evidence that tools are used in advising interactions.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Curriculum coherence and framework analysis support understanding of programme structures.",
+          "limitation": "Curriculum intelligence is adjacent decision support, not evidence that tools are used in advising interactions.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-I7": {
+        "old": {
+          "score": 2,
+          "rationale": "Digital curriculum analysis is relevant to programme information; direct advising use requires evidence.",
+          "limitation": "Curriculum intelligence is adjacent decision support, not evidence that tools are used in advising interactions.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Digital curriculum analysis is relevant to programme information; direct advising use requires evidence.",
+          "limitation": "Curriculum intelligence is adjacent decision support, not evidence that tools are used in advising interactions.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E06": {
+      "K1": {
+        "old": {
+          "score": 3,
+          "rationale": "Two practical educational handbooks translate active learning and digital pedagogy into resources for educators; public editorial records identify Ferns.",
+          "limitation": "Review chapters against pedagogical criteria and document individual contribution.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Two practical educational handbooks translate active learning and digital pedagogy into resources for educators; public editorial records identify Ferns.",
+          "limitation": "Review chapters against pedagogical criteria and document individual contribution.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "K2": {
+        "old": {
+          "score": 3,
+          "rationale": "Public records document the two published volumes and international dissemination; Glasgow's staff guide cites the first volume.",
+          "limitation": "A public citation demonstrates uptake in guidance, not sustained wider impact by itself. Verify dated usage and additional adoption.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 4,
+          "rationale": "International open educational scholarship with a documented example of external uptake in professional guidance.",
+          "limitation": "The extent of individual leadership, duration and breadth of subsequent adoption, and direct learner outcomes remain unverified. Local Level 4 is criterion-specific, not an award or a D4 finding.",
+          "corroborated": true,
+          "scope": "Sector / international influence",
+          "impact": "Wider or sustained influence",
+          "confidence": "External corroboration",
+          "outcome": "Durham College documents a three-institution international collaboration and launch in January 2019; the University of Glasgow's public Jigsaw classroom staff-development guide cites a chapter and links to the handbook, identifying Ferns as editor. This is concrete external scholarly uptake and a collaborative educational resource outcome, not proof of improved learner attainment."
+        }
+      },
+      "B3": {
+        "old": {
+          "score": 3,
+          "rationale": "Durham College independently documents collaboration among practitioners from three institutions in Ireland and Canada; the second volume continues that collaboration.",
+          "limitation": "Corroborate individual responsibilities and sustained partnership outcomes.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 4,
+          "rationale": "International collaboration yielded an open educational resource subsequently cited and linked by an external university staff-development guide.",
+          "limitation": "The extent of individual leadership, duration and breadth of subsequent adoption, and direct learner outcomes remain unverified. Local Level 4 is criterion-specific, not an award or a D4 finding.",
+          "corroborated": true,
+          "scope": "Sector / international influence",
+          "impact": "Wider or sustained influence",
+          "confidence": "External corroboration",
+          "outcome": "Durham College documents a three-institution international collaboration and launch in January 2019; the University of Glasgow's public Jigsaw classroom staff-development guide cites a chapter and links to the handbook, identifying Ferns as editor. This is concrete external scholarly uptake and a collaborative educational resource outcome, not proof of improved learner attainment."
+        }
+      },
+      "B4": {
+        "old": {
+          "score": 3,
+          "rationale": "Editorial roles and independent evidence of uptake in a Glasgow staff-development guide support educational influence beyond TU Dublin.",
+          "limitation": "Establish the extent and duration of individual leadership and changes in educators' practice; seek authorised corroboration.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Editorial roles and independent evidence of uptake in a Glasgow staff-development guide support educational influence beyond TU Dublin.",
+          "limitation": "Establish the extent and duration of individual leadership and changes in educators' practice; seek authorised corroboration.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "D1": {
+        "old": {
+          "score": 3,
+          "rationale": "The active learning handbook provides practical strategies; a public external staff guide incorporates it as a resource.",
+          "limitation": "Direct implementation and learner outcomes attributable to the series are not established.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "The active learning handbook provides practical strategies; a public external staff guide incorporates it as a resource.",
+          "limitation": "Direct implementation and learner outcomes attributable to the series are not established.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "D4": {
+        "old": {
+          "score": 3,
+          "rationale": "The second volume is openly disseminated via Canadian and Irish educational resource platforms and provides practical technology tools for teaching.",
+          "limitation": "Document how educators used the tools and resulting changes in practice.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "The second volume is openly disseminated via Canadian and Irish educational resource platforms and provides practical technology tools for teaching.",
+          "limitation": "Document how educators used the tools and resulting changes in practice.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V3": {
+        "old": {
+          "score": 3,
+          "rationale": "Published active-learning and technology handbooks translate scholarship into practical resources.",
+          "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Published active-learning and technology handbooks translate scholarship into practical resources.",
+          "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V5": {
+        "old": {
+          "score": 3,
+          "rationale": "Irish–Canadian collaboration independently documented.",
+          "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 4,
+          "rationale": "Collaboration across institutions produced a practical educational resource with independently documented external uptake; the editorial contribution is publicly identified.",
+          "limitation": "The extent of individual leadership, duration and breadth of subsequent adoption, and direct learner outcomes remain unverified. Local Level 4 is criterion-specific, not an award or a D4 finding.",
+          "corroborated": true,
+          "scope": "Sector / international influence",
+          "impact": "Wider or sustained influence",
+          "confidence": "External corroboration",
+          "outcome": "Durham College documents a three-institution international collaboration and launch in January 2019; the University of Glasgow's public Jigsaw classroom staff-development guide cites a chapter and links to the handbook, identifying Ferns as editor. This is concrete external scholarly uptake and a collaborative educational resource outcome, not proof of improved learner attainment."
+        }
+      },
+      "PSF-K2": {
+        "old": {
+          "score": 3,
+          "rationale": "Practical cross-disciplinary teaching approaches published.",
+          "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Practical cross-disciplinary teaching approaches published.",
+          "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-K4": {
+        "old": {
+          "score": 3,
+          "rationale": "Technology Tools volume supports educational use of digital resources.",
+          "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Technology Tools volume supports educational use of digital resources.",
+          "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-A2": {
+        "old": {
+          "score": 2,
+          "rationale": "Practical teaching strategies disseminated to educators.",
+          "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Practical teaching strategies disseminated to educators.",
+          "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-A5": {
+        "old": {
+          "score": 3,
+          "rationale": "Glasgow public staff-development guide cites the handbook.",
+          "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Glasgow public staff-development guide cites the handbook.",
+          "limitation": "Public publication and example external uptake; individual contribution and lasting influence need fuller evidence.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-P3": {
+        "old": {
+          "score": 1,
+          "rationale": "Open educational scholarship supports broader professional learning; explicit advising application needed.",
+          "limitation": "General pedagogical scholarship is transferable but not automatically advising scholarship or impact.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Open educational scholarship supports broader professional learning; explicit advising application needed.",
+          "limitation": "General pedagogical scholarship is transferable but not automatically advising scholarship or impact.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E07": {
+      "K1": {
+        "old": {
+          "score": 2,
+          "rationale": "Missions, choice, reflection and active learning described in practice.",
+          "limitation": "Selected student reflections not representative; assessment artefacts and systematic outcome data needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Missions, choice, reflection and active learning described in practice.",
+          "limitation": "Selected student reflections not representative; assessment artefacts and systematic outcome data needed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "B1": {
+        "old": {
+          "score": 3,
+          "rationale": "Authentic tasks, choice and reflective learning with illustrative learner comments.",
+          "limitation": "Selected student reflections not representative; assessment artefacts and systematic outcome data needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Authentic tasks, choice and reflective learning with illustrative learner comments.",
+          "limitation": "Selected student reflections not representative; assessment artefacts and systematic outcome data needed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "D1": {
+        "old": {
+          "score": 3,
+          "rationale": "Multiple teaching activities and learner reflections illustrate design and enactment across modules.",
+          "limitation": "Selected student reflections not representative; assessment artefacts and systematic outcome data needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Multiple teaching activities and learner reflections illustrate design and enactment across modules.",
+          "limitation": "Selected student reflections not representative; assessment artefacts and systematic outcome data needed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "D2": {
+        "old": {
+          "score": 3,
+          "rationale": "Co-developed project criteria, mid-module feedback and audio feedback described.",
+          "limitation": "Selected student reflections not representative; assessment artefacts and systematic outcome data needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Co-developed project criteria, mid-module feedback and audio feedback described.",
+          "limitation": "Selected student reflections not representative; assessment artefacts and systematic outcome data needed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V1": {
+        "old": {
+          "score": 3,
+          "rationale": "Authentic assessment, choice and reflective learning attend to learner differences.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Authentic assessment, choice and reflective learning attend to learner differences.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V2": {
+        "old": {
+          "score": 3,
+          "rationale": "Missions and varied learning opportunities support engagement.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Missions and varied learning opportunities support engagement.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-K1": {
+        "old": {
+          "score": 2,
+          "rationale": "Reflective tasks and learner comments show attention to learning processes.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Reflective tasks and learner comments show attention to learning processes.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-K2": {
+        "old": {
+          "score": 3,
+          "rationale": "Multiple creative media learning activities and environments documented.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Multiple creative media learning activities and environments documented.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-K3": {
+        "old": {
+          "score": 2,
+          "rationale": "Student reflection and mid-module feedback inform practice.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Student reflection and mid-module feedback inform practice.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-K4": {
+        "old": {
+          "score": 3,
+          "rationale": "Digital tasks, tutorials and collaborative tools implemented.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Digital tasks, tutorials and collaborative tools implemented.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-A1": {
+        "old": {
+          "score": 3,
+          "rationale": "Missions and learning activities designed for Creative Digital Media.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Missions and learning activities designed for Creative Digital Media.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-A2": {
+        "old": {
+          "score": 3,
+          "rationale": "Teaching activities and learner reflections show enactment.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Teaching activities and learner reflections show enactment.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-A3": {
+        "old": {
+          "score": 3,
+          "rationale": "Assessment co-design, audio feedback and mid-module feedback documented.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Assessment co-design, audio feedback and mid-module feedback documented.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-A4": {
+        "old": {
+          "score": 2,
+          "rationale": "Scaffolded tasks and feedback support learners.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Scaffolded tasks and feedback support learners.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-C5": {
+        "old": {
+          "score": 1,
+          "rationale": "Inclusive teaching provides relevant background for equitable advising.",
+          "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Inclusive teaching provides relevant background for equitable advising.",
+          "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-R1": {
+        "old": {
+          "score": 1,
+          "rationale": "Illustrative learner reflections suggest supportive educational practice, not documented advising relationships.",
+          "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Illustrative learner reflections suggest supportive educational practice, not documented advising relationships.",
+          "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-R2": {
+        "old": {
+          "score": 1,
+          "rationale": "Reflective tasks and feedback provide related communication examples; advising-specific evidence needed.",
+          "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Reflective tasks and feedback provide related communication examples; advising-specific evidence needed.",
+          "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-R3": {
+        "old": {
+          "score": 1,
+          "rationale": "Scaffolded tasks and feedback illustrate encouragement in teaching, not verified advising.",
+          "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Scaffolded tasks and feedback illustrate encouragement in teaching, not verified advising.",
+          "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-P2": {
+        "old": {
+          "score": 1,
+          "rationale": "Inclusive teaching provides transferable evidence; advising-specific fairness needs examination.",
+          "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Inclusive teaching provides transferable evidence; advising-specific fairness needs examination.",
+          "limitation": "Direct teaching and feedback examples are related practice, not verified advising encounters.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E08": {
+      "B1": {
+        "old": {
+          "score": 3,
+          "rationale": "Inclusive practice includes UDL, authentic assessment and student partnership.",
+          "limitation": "Overlaps E07; independent accounts of learner/colleague influence and accessibility needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Inclusive practice includes UDL, authentic assessment and student partnership.",
+          "limitation": "Overlaps E07; independent accounts of learner/colleague influence and accessibility needed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "B3": {
+        "old": {
+          "score": 3,
+          "rationale": "Learner co-development of assessment and professional communities documented.",
+          "limitation": "Overlaps E07; independent accounts of learner/colleague influence and accessibility needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Learner co-development of assessment and professional communities documented.",
+          "limitation": "Overlaps E07; independent accounts of learner/colleague influence and accessibility needed.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "D1": {
+        "old": {
+          "score": 3,
+          "rationale": "Authentic assessment, reflective practice and UDL across teaching contexts.",
+          "limitation": "Overlaps E07; independent accounts of learner/colleague influence and accessibility needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Authentic assessment, reflective practice and UDL across teaching contexts.",
+          "limitation": "Overlaps E07; independent accounts of learner/colleague influence and accessibility needed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V1": {
+        "old": {
+          "score": 3,
+          "rationale": "UDL and inclusive pedagogies described across teaching contexts.",
+          "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "UDL and inclusive pedagogies described across teaching contexts.",
+          "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V2": {
+        "old": {
+          "score": 3,
+          "rationale": "Learner partnership in assessment supports participation.",
+          "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Learner partnership in assessment supports participation.",
+          "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V5": {
+        "old": {
+          "score": 3,
+          "rationale": "Peer learning communities and co-design of assessment documented.",
+          "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Peer learning communities and co-design of assessment documented.",
+          "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-K2": {
+        "old": {
+          "score": 3,
+          "rationale": "Authentic and inclusive assessment approaches used.",
+          "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Authentic and inclusive assessment approaches used.",
+          "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-A3": {
+        "old": {
+          "score": 3,
+          "rationale": "Co-developed project criteria and formative feedback documented.",
+          "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Co-developed project criteria and formative feedback documented.",
+          "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-A5": {
+        "old": {
+          "score": 3,
+          "rationale": "UDL peer learning, mentoring and professional development facilitation described.",
+          "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "UDL peer learning, mentoring and professional development facilitation described.",
+          "limitation": "Overlaps E07; independent corroboration and evidence of accessibility and outcomes needed.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-C5": {
+        "old": {
+          "score": 2,
+          "rationale": "UDL and learner partnership inform inclusive educational design; connection to advising needs articulation.",
+          "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "UDL and learner partnership inform inclusive educational design; connection to advising needs articulation.",
+          "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-P1": {
+        "old": {
+          "score": 2,
+          "rationale": "Co-design with learners provides a relevant student-partnership approach.",
+          "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Co-design with learners provides a relevant student-partnership approach.",
+          "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-P2": {
+        "old": {
+          "score": 1,
+          "rationale": "Inclusive pedagogy provides background, not independent evidence of advising conduct.",
+          "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Inclusive pedagogy provides background, not independent evidence of advising conduct.",
+          "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-P3": {
+        "old": {
+          "score": 1,
+          "rationale": "Mentoring and professional learning are relevant background, not advising-specific CPD.",
+          "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Mentoring and professional learning are relevant background, not advising-specific CPD.",
+          "limitation": "Teaching and partnership evidence is adjacent; verify application in advising.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E09": {
+      "B3": {
+        "old": {
+          "score": 2,
+          "rationale": "Community archive work connects contributors and community-led heritage.",
+          "limitation": "Award is collective, not an individual award or measurement of learning; outcomes not evaluated.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Community archive work connects contributors and community-led heritage.",
+          "limitation": "Award is collective, not an individual award or measurement of learning; outcomes not evaluated.",
+          "corroborated": false,
+          "scope": "Community practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "D4": {
+        "old": {
+          "score": 3,
+          "rationale": "Longitudinal digital development, mapping and searchable profiles; collective recognition noted.",
+          "limitation": "Award is collective, not an individual award or measurement of learning; outcomes not evaluated.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Longitudinal digital development, mapping and searchable profiles; collective recognition noted.",
+          "limitation": "Award is collective, not an individual award or measurement of learning; outcomes not evaluated.",
+          "corroborated": false,
+          "scope": "Community practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "D1": {
+        "old": {
+          "score": 3,
+          "rationale": "Learner-directed exploration and multiple pathways through cultural resources implemented.",
+          "limitation": "Award is collective, not an individual award or measurement of learning; outcomes not evaluated.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Learner-directed exploration and multiple pathways through cultural resources implemented.",
+          "limitation": "Award is collective, not an individual award or measurement of learning; outcomes not evaluated.",
+          "corroborated": false,
+          "scope": "Community practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V4": {
+        "old": {
+          "score": 1,
+          "rationale": "Community knowledge exchange reflects wider educational context.",
+          "limitation": "Community learning rather than direct HE evidence; transfer to HE practice needs justification.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Community knowledge exchange reflects wider educational context.",
+          "limitation": "Community learning rather than direct HE evidence; transfer to HE practice needs justification.",
+          "corroborated": false,
+          "scope": "Community practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-K4": {
+        "old": {
+          "score": 2,
+          "rationale": "Digital archive and learner-directed discovery design demonstrate relevant resource expertise.",
+          "limitation": "Community learning rather than direct HE evidence; transfer to HE practice needs justification.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Digital archive and learner-directed discovery design demonstrate relevant resource expertise.",
+          "limitation": "Community learning rather than direct HE evidence; transfer to HE practice needs justification.",
+          "corroborated": false,
+          "scope": "Community practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E10": {
+      "K2": {
+        "old": {
+          "score": 1,
+          "rationale": "Doctoral research question and direction articulated.",
+          "limitation": "No thesis findings, methods or progression evidence assessed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Doctoral research question and direction articulated.",
+          "limitation": "No thesis findings, methods or progression evidence assessed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "K3": {
+        "old": {
+          "score": 1,
+          "rationale": "Research explores enactment and experience of learner-centredness.",
+          "limitation": "No thesis findings, methods or progression evidence assessed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Research explores enactment and experience of learner-centredness.",
+          "limitation": "No thesis findings, methods or progression evidence assessed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "B2": {
+        "old": {
+          "score": 2,
+          "rationale": "Ongoing doctoral study demonstrates professional learning commitment.",
+          "limitation": "No thesis findings, methods or progression evidence assessed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Ongoing doctoral study demonstrates professional learning commitment.",
+          "limitation": "No thesis findings, methods or progression evidence assessed.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V3": {
+        "old": {
+          "score": 1,
+          "rationale": "Research question on learner-centred policy enactment.",
+          "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Research question on learner-centred policy enactment.",
+          "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V4": {
+        "old": {
+          "score": 2,
+          "rationale": "Research addresses institutional commitments and HE context.",
+          "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Research addresses institutional commitments and HE context.",
+          "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-K3": {
+        "old": {
+          "score": 1,
+          "rationale": "Critical inquiry into learner experience and enactment proposed.",
+          "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Critical inquiry into learner experience and enactment proposed.",
+          "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-A5": {
+        "old": {
+          "score": 2,
+          "rationale": "Ongoing doctoral study demonstrates professional learning commitment.",
+          "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Ongoing doctoral study demonstrates professional learning commitment.",
+          "limitation": "Ongoing doctoral work, not completed findings or demonstrated impact.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-P3": {
+        "old": {
+          "score": 1,
+          "rationale": "Doctoral inquiry into learner-centred institutional enactment relates to professional learning.",
+          "limitation": "Ongoing doctoral inquiry; advising-specific application and findings not established.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Doctoral inquiry into learner-centred institutional enactment relates to professional learning.",
+          "limitation": "Ongoing doctoral inquiry; advising-specific application and findings not established.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E11": {
+      "B2": {
+        "old": {
+          "score": 3,
+          "rationale": "Professional development across apprenticeship, engineering, digital media and educational development; SFHEA reported.",
+          "limitation": "Fellowship portfolio and reflective evidence not assessed; no automatic equivalence.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Professional development across apprenticeship, engineering, digital media and educational development; SFHEA reported.",
+          "limitation": "Fellowship portfolio and reflective evidence not assessed; no automatic equivalence.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "B4": {
+        "old": {
+          "score": 2,
+          "rationale": "SFHEA and support for colleagues reported, not proof of sustained influence.",
+          "limitation": "Fellowship portfolio and reflective evidence not assessed; no automatic equivalence.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "SFHEA and support for colleagues reported, not proof of sustained influence.",
+          "limitation": "Fellowship portfolio and reflective evidence not assessed; no automatic equivalence.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V5": {
+        "old": {
+          "score": 2,
+          "rationale": "Professional profile describes supporting colleagues.",
+          "limitation": "SFHEA is existing recognition, not proof of new D4 criteria; original reflective record needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Professional profile describes supporting colleagues.",
+          "limitation": "SFHEA is existing recognition, not proof of new D4 criteria; original reflective record needed.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-A5": {
+        "old": {
+          "score": 3,
+          "rationale": "Professional learning across teaching and educational development; SFHEA reported.",
+          "limitation": "SFHEA is existing recognition, not proof of new D4 criteria; original reflective record needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Professional learning across teaching and educational development; SFHEA reported.",
+          "limitation": "SFHEA is existing recognition, not proof of new D4 criteria; original reflective record needed.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E12": {
+      "D1": {
+        "old": {
+          "score": 2,
+          "rationale": "Designed interactive campus narrative to explore educational choices.",
+          "limitation": "Prototype not yet evaluated with learners.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Designed interactive campus narrative to explore educational choices.",
+          "limitation": "Prototype not yet evaluated with learners.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "D4": {
+        "old": {
+          "score": 2,
+          "rationale": "Playable digital narrative prototype demonstrates applied development.",
+          "limitation": "Prototype not yet evaluated with learners.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Playable digital narrative prototype demonstrates applied development.",
+          "limitation": "Prototype not yet evaluated with learners.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "B1": {
+        "old": {
+          "score": 1,
+          "rationale": "Design intention supports learner choice and familiarisation.",
+          "limitation": "Prototype not yet evaluated with learners.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Design intention supports learner choice and familiarisation.",
+          "limitation": "Prototype not yet evaluated with learners.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V2": {
+        "old": {
+          "score": 1,
+          "rationale": "Design intention supports access to programme information.",
+          "limitation": "Prototype; learner use and evaluation not established.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Design intention supports access to programme information.",
+          "limitation": "Prototype; learner use and evaluation not established.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-K4": {
+        "old": {
+          "score": 2,
+          "rationale": "Interactive campus narrative prototype developed.",
+          "limitation": "Prototype; learner use and evaluation not established.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Interactive campus narrative prototype developed.",
+          "limitation": "Prototype; learner use and evaluation not established.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-A1": {
+        "old": {
+          "score": 2,
+          "rationale": "Narrative learning environment designed.",
+          "limitation": "Prototype; learner use and evaluation not established.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Narrative learning environment designed.",
+          "limitation": "Prototype; learner use and evaluation not established.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-A4": {
+        "old": {
+          "score": 1,
+          "rationale": "Intended to support campus familiarisation and educational choices.",
+          "limitation": "Prototype; learner use and evaluation not established.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Intended to support campus familiarisation and educational choices.",
+          "limitation": "Prototype; learner use and evaluation not established.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-I7": {
+        "old": {
+          "score": 2,
+          "rationale": "Interactive campus and choice narrative demonstrates a relevant digital information approach.",
+          "limitation": "Game prototype; no evaluated learner outcomes or advising adoption.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Interactive campus and choice narrative demonstrates a relevant digital information approach.",
+          "limitation": "Game prototype; no evaluated learner outcomes or advising adoption.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-R5": {
+        "old": {
+          "score": 1,
+          "rationale": "Game is designed to explain choices and programme navigation.",
+          "limitation": "Game prototype; no evaluated learner outcomes or advising adoption.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Game is designed to explain choices and programme navigation.",
+          "limitation": "Game prototype; no evaluated learner outcomes or advising adoption.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-R6": {
+        "old": {
+          "score": 1,
+          "rationale": "Prototype explores decisions about subjects and pathways.",
+          "limitation": "Game prototype; no evaluated learner outcomes or advising adoption.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Prototype explores decisions about subjects and pathways.",
+          "limitation": "Game prototype; no evaluated learner outcomes or advising adoption.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E13": {
+      "B4": {
+        "old": {
+          "score": 3,
+          "rationale": "Led NorthStar tool design and contributed to collaborative programme development.",
+          "limitation": "Independent confirmation of individual contribution, sustained influence and outcomes needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Led NorthStar tool design and contributed to collaborative programme development.",
+          "limitation": "Independent confirmation of individual contribution, sustained influence and outcomes needed.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "B3": {
+        "old": {
+          "score": 3,
+          "rationale": "CoCREATE, IMPACT and industry/public-service curriculum work show collaboration.",
+          "limitation": "Independent confirmation of individual contribution, sustained influence and outcomes needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "CoCREATE, IMPACT and industry/public-service curriculum work show collaboration.",
+          "limitation": "Independent confirmation of individual contribution, sustained influence and outcomes needed.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "K4": {
+        "old": {
+          "score": 3,
+          "rationale": "Developed curriculum tools and programmes in multiple applied contexts.",
+          "limitation": "Independent confirmation of individual contribution, sustained influence and outcomes needed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Developed curriculum tools and programmes in multiple applied contexts.",
+          "limitation": "Independent confirmation of individual contribution, sustained influence and outcomes needed.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V4": {
+        "old": {
+          "score": 3,
+          "rationale": "Industry-informed programmes respond to sector and institutional context.",
+          "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Industry-informed programmes respond to sector and institutional context.",
+          "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V5": {
+        "old": {
+          "score": 3,
+          "rationale": "CoCREATE, IMPACT and industry/public-service collaboration.",
+          "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "CoCREATE, IMPACT and industry/public-service collaboration.",
+          "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-K2": {
+        "old": {
+          "score": 3,
+          "rationale": "Applied programme design across disciplinary contexts.",
+          "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Applied programme design across disciplinary contexts.",
+          "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-K5": {
+        "old": {
+          "score": 3,
+          "rationale": "NorthStar curriculum tool supports programme design and review.",
+          "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "NorthStar curriculum tool supports programme design and review.",
+          "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-A1": {
+        "old": {
+          "score": 3,
+          "rationale": "Led NorthStar design and contributed to collaborative programme development.",
+          "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 3,
+          "rationale": "Led NorthStar design and contributed to collaborative programme development.",
+          "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-A5": {
+        "old": {
+          "score": 2,
+          "rationale": "Curriculum tools support professional learning and team reflection.",
+          "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Curriculum tools support professional learning and team reflection.",
+          "limitation": "Programme and team outcomes and personal contribution need independent corroboration.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-I1": {
+        "old": {
+          "score": 2,
+          "rationale": "Collaborative educational development reflects institutional and sector context.",
+          "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Collaborative educational development reflects institutional and sector context.",
+          "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-I2": {
+        "old": {
+          "score": 2,
+          "rationale": "Curriculum design and NorthStar support knowledge of programme structures.",
+          "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Curriculum design and NorthStar support knowledge of programme structures.",
+          "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-I3": {
+        "old": {
+          "score": 2,
+          "rationale": "Programme design and validation work demonstrate knowledge of academic requirements.",
+          "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Programme design and validation work demonstrate knowledge of academic requirements.",
+          "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-P4": {
+        "old": {
+          "score": 1,
+          "rationale": "Curriculum enhancement tools are adjacent to quality improvement in advising.",
+          "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Curriculum enhancement tools are adjacent to quality improvement in advising.",
+          "limitation": "Programme development is relevant background but not proof of advising leadership outcomes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E14": {
+      "K2": {
+        "old": {
+          "score": 2,
+          "rationale": "Bibliography documents publications, reports and conference contributions.",
+          "limitation": "Index overlaps other evidence; full texts not assessed; counts are not attainment.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Bibliography documents publications, reports and conference contributions.",
+          "limitation": "Index overlaps other evidence; full texts not assessed; counts are not attainment.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "K1": {
+        "old": {
+          "score": 2,
+          "rationale": "Bibliography includes active learning, UDL and ungrading scholarship.",
+          "limitation": "Index overlaps other evidence; full texts not assessed; counts are not attainment.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Bibliography includes active learning, UDL and ungrading scholarship.",
+          "limitation": "Index overlaps other evidence; full texts not assessed; counts are not attainment.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-V3": {
+        "old": {
+          "score": 2,
+          "rationale": "Sustained educational publications and resources documented.",
+          "limitation": "Bibliographic index overlaps other records; full texts and uptake not assessed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Sustained educational publications and resources documented.",
+          "limitation": "Bibliographic index overlaps other records; full texts and uptake not assessed.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "PSF-A5": {
+        "old": {
+          "score": 2,
+          "rationale": "Scholarly dissemination and professional activities recorded.",
+          "limitation": "Bibliographic index overlaps other records; full texts and uptake not assessed.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 2,
+          "rationale": "Scholarly dissemination and professional activities recorded.",
+          "limitation": "Bibliographic index overlaps other records; full texts and uptake not assessed.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      },
+      "UKAT-P3": {
+        "old": {
+          "score": 1,
+          "rationale": "Bibliography includes advising and flexible pathways scholarship.",
+          "limitation": "Bibliographic index overlaps original works; no new independent contribution.",
+          "corroborated": false
+        },
+        "next": {
+          "score": 1,
+          "rationale": "Bibliography includes advising and flexible pathways scholarship.",
+          "limitation": "Bibliographic index overlaps original works; no new independent contribution.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
     }
   }
 };
