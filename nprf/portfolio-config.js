@@ -655,7 +655,7 @@ window.PORTFOLIO_CONFIG = {
     ],
     [
       "E015",
-      "SDG Literacy Community of Practice (2020–2021)",
+      "SDG Literacy Community of Practice (2020–2022)",
       "institutional-transformation.html#sdg-literacy",
       [
         "B3",
