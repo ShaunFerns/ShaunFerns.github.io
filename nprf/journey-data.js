@@ -97,6 +97,24 @@ window.PROFESSIONAL_JOURNEYS = {
       "verify": "Verify editorial and leadership contributions, dated downloads, further adoption and sustained changes in educators' practice."
     },
     {
+      "id": "sdg-literacy",
+      "title": "SDG Literacy Community of Practice",
+      "label": [
+        "SDG Literacy",
+        "Community of Practice"
+      ],
+      "period": "2020–2021",
+      "description": "Early contributor to a university-wide sustainability education community, its identity, WordPress platform and two interactive open educational resources. A 2022 co-authored roundtable confirms the CoP's establishment in 2020.",
+      "link": "institutional-transformation.html#sdg-literacy",
+      "evidence": [
+        "E015"
+      ],
+      "scope": "Widening influence · cross-disciplinary sustainability education",
+      "contribution": "Helped establish the community, conceived its name, supported logo design and developed the original website and two interactive learning resources from colleagues’ materials.",
+      "continuity": "The combination of digital educational design and support for cross-disciplinary collaboration anticipates later work in curriculum development and institutional educational enhancement.",
+      "verify": "Retain original design files, WordPress archives, lesson source files and colleague corroboration; distinguish collective reach from individual outcomes."
+    },
+    {
       "id": "curriculum",
       "title": "Collaborative curriculum development",
       "label": [
@@ -242,6 +260,7 @@ window.PROFESSIONAL_JOURNEYS = {
         "creative",
         "heritage",
         "handbooks",
+        "sdg-literacy",
         "curriculum",
         "ungrading",
         "uem",
@@ -261,7 +280,8 @@ window.PROFESSIONAL_JOURNEYS = {
           "E01",
           "E03",
           "E05",
-          "E10"
+          "E10",
+          "E015"
         ]
       },
       "transitions": [
@@ -269,7 +289,8 @@ window.PROFESSIONAL_JOURNEYS = {
         "Collaborative digital learning and creative media share a concern with active, practical engagement.",
         "Learner-directed digital design extends into informal, place-based cultural learning.",
         "Open cultural resources and the handbooks share an emphasis on access and practical knowledge exchange.",
-        "Sharing pedagogical approaches with educators complements the design of tools for programme teams.",
+        "Open educational resources and professional collaboration connect the handbook series with sustainability education across disciplines.",
+        "SDG Literacy brings collaborative digital resource development into institutional educational practice, complementing subsequent work in curriculum development.",
         "Curriculum design and inclusive assessment connect through the recurring concern with learner agency.",
         "Learner partnership and inclusive practice provide a lens for institutional educational commitments.",
         "Professional recognition offers a separate opportunity to reflect on the wider record of practice.",
@@ -285,6 +306,7 @@ window.PROFESSIONAL_JOURNEYS = {
       "stops": [
         "digital",
         "handbooks",
+        "sdg-literacy",
         "curriculum",
         "uem",
         "recognition",
@@ -299,12 +321,14 @@ window.PROFESSIONAL_JOURNEYS = {
           "E13",
           "E01",
           "E11",
-          "E03"
+          "E03",
+          "E015"
         ]
       },
       "transitions": [
         "National collaboration and international scholarship demonstrate influence across different professional networks.",
-        "Supporting educators through practical scholarship connects with supporting teams through curriculum tools.",
+        "Open educational resources and professional collaboration connect the handbook series with sustainability education across disciplines.",
+        "SDG Literacy brings collaborative digital resource development into institutional educational practice, complementing subsequent work in curriculum development.",
         "Programme-level curriculum development provides a basis for examining educational design at institutional scale.",
         "Recognition provides an opportunity to examine the sustained leadership record, not an automatic proof of its level.",
         "Advising provides a programme-level context for institutional learner-centred commitments."
@@ -352,6 +376,7 @@ window.PROFESSIONAL_JOURNEYS = {
         "creative",
         "heritage",
         "handbooks",
+        "sdg-literacy",
         "curriculum",
         "intelligence"
       ],
@@ -364,14 +389,16 @@ window.PROFESSIONAL_JOURNEYS = {
           "E09",
           "E06",
           "E13",
-          "E05"
+          "E05",
+          "E015"
         ]
       },
       "transitions": [
         "Early digital learning and creative media share an emphasis on practical engagement.",
         "Interactive learning design and cultural heritage share learner-directed discovery.",
         "Open educational resources and cultural resources both widen access to practical knowledge.",
-        "Practical tools for educators and curriculum conversation tools support professional decision-making.",
+        "Open educational resources and professional collaboration connect the handbook series with sustainability education across disciplines.",
+        "SDG Literacy brings collaborative digital resource development into institutional educational practice, complementing subsequent work in curriculum development.",
         "Curriculum intelligence extends the use of digital tools to structured programme review."
       ]
     },
@@ -382,6 +409,7 @@ window.PROFESSIONAL_JOURNEYS = {
       "stops": [
         "creative",
         "handbooks",
+        "sdg-literacy",
         "ungrading",
         "uem",
         "recognition",
@@ -397,12 +425,14 @@ window.PROFESSIONAL_JOURNEYS = {
           "E08",
           "E01",
           "E11",
-          "E10"
+          "E10",
+          "E015"
         ]
       },
       "transitions": [
         "Practical teaching experience and pedagogical scholarship inform one another.",
-        "Active learning scholarship and inclusive assessment share a concern with learner agency.",
+        "Open educational resources and professional collaboration connect the handbook series with sustainability education across disciplines.",
+        "SDG Literacy brings collaborative digital resource development into institutional educational practice, complementing subsequent work in inclusive assessment and scholarship.",
         "Learner-centred pedagogical questions connect with institutional implementation and educational systems.",
         "Professional recognition invites reflection on the sustained contribution of practice and scholarship.",
         "Doctoral inquiry makes the relationship between educational commitments and lived experience an explicit research question."
