@@ -1,0 +1,495 @@
+{
+  "schemaVersion": 3,
+  "cases": [
+    {
+      "id": "hea-2025-1",
+      "discipline": "Engineering",
+      "authors": "Caitríona Quinn",
+      "institution": "TU Dublin",
+      "title": "Sustainable design in civil and structural engineering",
+      "source": "https://pressbooks.oer.ie/hea-esd-spotlight-series-case-studies-compendium/chapter/sustainable-design-in-civil-and-structural-engineering-a-case-study-of-new-module-development/",
+      "year": 2025,
+      "licence": "Individual chapter licence pending verification",
+      "practiceType": "Design project",
+      "adaptation": "Compare two building redesigns using lifecycle carbon estimates and biodiversity implications. Defend the preferred option.",
+      "mappings": [
+        {
+          "framework": "GreenComp",
+          "criterion": "2.1",
+          "status": "Proposed"
+        },
+        {
+          "framework": "GreenComp",
+          "criterion": "1.3",
+          "status": "Proposed"
+        },
+        {
+          "framework": "GreenComp",
+          "criterion": "2.2",
+          "status": "Proposed"
+        }
+      ],
+      "reviewStatus": "Chapter inspected"
+    },
+    {
+      "id": "hea-2025-2",
+      "discipline": "Business",
+      "authors": "Róisín Vize",
+      "institution": "TU Dublin",
+      "title": "Education for sustainable development: an assessment approach",
+      "source": "https://pressbooks.oer.ie/hea-esd-spotlight-series-case-studies-compendium/chapter/education-for-sustainable-development-an-assessment-approach/",
+      "year": 2025,
+      "licence": "Individual chapter licence pending verification",
+      "practiceType": "Case study",
+      "adaptation": "Evaluate competing business strategies against environmental, social and financial criteria.",
+      "mappings": [
+        {
+          "framework": "GreenComp",
+          "criterion": "2.1",
+          "status": "Proposed"
+        },
+        {
+          "framework": "GreenComp",
+          "criterion": "2.2",
+          "status": "Proposed"
+        },
+        {
+          "framework": "GreenComp",
+          "criterion": "1.2",
+          "status": "Proposed"
+        }
+      ],
+      "reviewStatus": "Bibliographic discovery; appraisal pending"
+    },
+    {
+      "id": "hea-2025-3",
+      "discipline": "Arts and humanities",
+      "authors": "Jonathan Hodgers",
+      "institution": "Trinity College Dublin",
+      "title": "Music and climate",
+      "source": "https://pressbooks.oer.ie/hea-esd-spotlight-series-case-studies-compendium/chapter/music-and-climate-a-case-study-in-ecomusicological-pedagogy/",
+      "year": 2025,
+      "licence": "Individual chapter licence pending verification",
+      "practiceType": "Critical inquiry",
+      "adaptation": "Investigate how musical practice represents climate issues and propose an evidence-informed creative response.",
+      "mappings": [
+        {
+          "framework": "GreenComp",
+          "criterion": "1.1",
+          "status": "Proposed"
+        },
+        {
+          "framework": "GreenComp",
+          "criterion": "2.2",
+          "status": "Proposed"
+        },
+        {
+          "framework": "GreenComp",
+          "criterion": "3.3",
+          "status": "Proposed"
+        }
+      ],
+      "reviewStatus": "Bibliographic discovery; appraisal pending"
+    },
+    {
+      "id": "hea-2025-4",
+      "discipline": "Computing",
+      "authors": "Mafalda Santos; Umair ul Hassan; John Breslin",
+      "institution": "University of Galway (institution to verify)",
+      "title": "ADT4Blue in the classroom",
+      "source": "https://pressbooks.oer.ie/hea-esd-spotlight-series-case-studies-compendium/chapter/adt4blue-in-the-classroom-empowering-postgraduate-students-to-lead-sustainable-digital-innovation/",
+      "year": 2025,
+      "licence": "Individual chapter licence pending verification",
+      "practiceType": "Prototype",
+      "adaptation": "Prototype a digital service addressing a marine sustainability challenge and evaluate its trade-offs.",
+      "mappings": [
+        {
+          "framework": "GreenComp",
+          "criterion": "3.3",
+          "status": "Proposed"
+        },
+        {
+          "framework": "GreenComp",
+          "criterion": "2.1",
+          "status": "Proposed"
+        },
+        {
+          "framework": "GreenComp",
+          "criterion": "4.2",
+          "status": "Proposed"
+        }
+      ],
+      "reviewStatus": "Bibliographic discovery; appraisal pending"
+    },
+    {
+      "id": "hea-2025-5",
+      "discipline": "Creative media",
+      "authors": "Sarah Durcan; Cliona Harmey; Claire Nidecker",
+      "institution": "Institution to verify",
+      "title": "Frugal filmmaking",
+      "source": "https://pressbooks.oer.ie/hea-esd-spotlight-series-case-studies-compendium/chapter/frugal-filmmaking/",
+      "year": 2025,
+      "licence": "Individual chapter licence pending verification",
+      "practiceType": "Production project",
+      "adaptation": "Produce a short film under a resource budget and document the environmental and creative consequences.",
+      "mappings": [
+        {
+          "framework": "GreenComp",
+          "criterion": "2.1",
+          "status": "Proposed"
+        },
+        {
+          "framework": "GreenComp",
+          "criterion": "3.3",
+          "status": "Proposed"
+        },
+        {
+          "framework": "GreenComp",
+          "criterion": "4.3",
+          "status": "Proposed"
+        }
+      ],
+      "reviewStatus": "Bibliographic discovery; appraisal pending"
+    },
+    {
+      "id": "hea-2025-6",
+      "discipline": "Health and nutrition",
+      "authors": "Nicola Dervan; Sarah Browne",
+      "institution": "UCD",
+      "title": "ESD competency application in clinical nutrition education",
+      "source": "https://pressbooks.oer.ie/hea-esd-spotlight-series-case-studies-compendium/chapter/esd-competency-application-in-clinical-nutrition-education/",
+      "year": 2025,
+      "licence": "Individual chapter licence pending verification",
+      "practiceType": "Case study",
+      "adaptation": "Compare nutritionally appropriate meal plans while considering affordability, environmental impact and clinical constraints.",
+      "mappings": [
+        {
+          "framework": "GreenComp",
+          "criterion": "1.2",
+          "status": "Proposed"
+        },
+        {
+          "framework": "GreenComp",
+          "criterion": "2.1",
+          "status": "Proposed"
+        },
+        {
+          "framework": "GreenComp",
+          "criterion": "2.2",
+          "status": "Proposed"
+        }
+      ],
+      "reviewStatus": "Bibliographic discovery; appraisal pending"
+    },
+    {
+      "id": "arrow-1",
+      "authors": "Edmonds, Elaine",
+      "year": 2025,
+      "title": "The Museum of the City",
+      "doi": "hqgz-bp35",
+      "source": "https://doi.org/10.21427/hqgz-bp35",
+      "institution": "TU Dublin",
+      "discipline": "Built environment",
+      "practiceType": "Self-directed site visits",
+      "mappings": [
+        {
+          "framework": "UDL 3.0",
+          "status": "Proposed lens relevance; criterion mapping pending"
+        },
+        {
+          "framework": "Modality",
+          "status": "Proposed lens relevance; criterion mapping pending"
+        }
+      ],
+      "adaptation": "Offer an equivalent self-guided field activity with accessible media and optional reflection.",
+      "licence": "CC BY-NC-SA 4.0; bibliographic links and original suggestions only",
+      "reviewStatus": "Published abstract inspected; full text appraisal pending"
+    },
+    {
+      "id": "arrow-2",
+      "authors": "Ryan, Theresa; Quinn, Bernadette",
+      "year": 2025,
+      "title": "Podcast Assessment",
+      "doi": "cqz5-g927",
+      "source": "https://doi.org/10.21427/cqz5-g927",
+      "institution": "TU Dublin",
+      "discipline": "Event management",
+      "practiceType": "Practitioner interview",
+      "mappings": [
+        {
+          "framework": "UDL 3.0",
+          "status": "Proposed lens relevance; criterion mapping pending"
+        },
+        {
+          "framework": "DigComp 3.0",
+          "status": "Proposed lens relevance; criterion mapping pending"
+        }
+      ],
+      "adaptation": "Offer an interview-based assessment with equivalent accessible output options.",
+      "licence": "CC BY-NC-SA 4.0; bibliographic links and original suggestions only",
+      "reviewStatus": "Published abstract inspected; full text appraisal pending"
+    },
+    {
+      "id": "arrow-3",
+      "authors": "O'Hora, Niamh; Delaney, Kevin; Shiels, Mark",
+      "year": 2024,
+      "title": "Enterprise Challenge Authentic Assessment Exemplar",
+      "doi": "29tc-r014",
+      "source": "https://doi.org/10.21427/29tc-r014",
+      "institution": "TU Dublin",
+      "discipline": "Creative media",
+      "practiceType": "Industry challenge",
+      "mappings": [
+        {
+          "framework": "GreenComp",
+          "status": "Proposed lens relevance; criterion mapping pending"
+        },
+        {
+          "framework": "EntreComp",
+          "status": "Proposed lens relevance; criterion mapping pending"
+        },
+        {
+          "framework": "DigComp 3.0",
+          "status": "Proposed lens relevance; criterion mapping pending"
+        }
+      ],
+      "adaptation": "Use a real partner challenge requiring research, prototyping and evaluation.",
+      "licence": "CC BY-NC-SA 4.0; bibliographic links and original suggestions only",
+      "reviewStatus": "Published abstract inspected; full text appraisal pending"
+    },
+    {
+      "id": "arrow-4",
+      "authors": "Fay, Geraldine",
+      "year": 2025,
+      "title": "Using Podcasts to guide Continuous Assessment",
+      "doi": "c7hj-j780",
+      "source": "https://doi.org/10.21427/c7hj-j780",
+      "institution": "TU Dublin",
+      "discipline": "Social care",
+      "practiceType": "Assessment guidance",
+      "mappings": [
+        {
+          "framework": "UDL 3.0",
+          "status": "Proposed lens relevance; criterion mapping pending"
+        }
+      ],
+      "adaptation": "Provide an audio walkthrough alongside accessible written assessment instructions.",
+      "licence": "CC BY-NC-SA 4.0; bibliographic links and original suggestions only",
+      "reviewStatus": "Published abstract inspected; full text appraisal pending"
+    },
+    {
+      "id": "arrow-5",
+      "authors": "Öçlü, Burak",
+      "year": 2025,
+      "title": "Breaking the Silence",
+      "doi": "hgwa-je71",
+      "source": "https://doi.org/10.21427/hgwa-je71",
+      "institution": "TU Dublin",
+      "discipline": "Social sciences",
+      "practiceType": "Alternative participation",
+      "mappings": [
+        {
+          "framework": "UDL 3.0",
+          "status": "Proposed lens relevance; criterion mapping pending"
+        },
+        {
+          "framework": "LifeComp",
+          "status": "Proposed lens relevance; criterion mapping pending"
+        }
+      ],
+      "adaptation": "Offer written contributions alongside spoken discussion.",
+      "licence": "CC BY-NC-SA 4.0; bibliographic links and original suggestions only",
+      "reviewStatus": "Published abstract inspected; full text appraisal pending"
+    },
+    {
+      "id": "arrow-6",
+      "authors": "Campbell, Tara",
+      "year": 2026,
+      "title": "Rethinking Assessment Design",
+      "doi": "bmhw-vy03",
+      "source": "https://doi.org/10.21427/bmhw-vy03",
+      "institution": "TU Dublin",
+      "discipline": "Marketing",
+      "practiceType": "Visual collaboration",
+      "mappings": [
+        {
+          "framework": "UDL 3.0",
+          "status": "Proposed lens relevance; criterion mapping pending"
+        },
+        {
+          "framework": "DigComp 3.0",
+          "status": "Proposed lens relevance; criterion mapping pending"
+        },
+        {
+          "framework": "EntreComp",
+          "status": "Proposed lens relevance; criterion mapping pending"
+        }
+      ],
+      "adaptation": "Use a staged visual project with accessible alternatives and feedback checkpoints.",
+      "licence": "CC BY-NC-SA 4.0; bibliographic links and original suggestions only",
+      "reviewStatus": "Published abstract inspected; full text appraisal pending"
+    },
+    {
+      "id": "arrow-7",
+      "authors": "Lynch, Louise",
+      "year": 2025,
+      "title": "Numbas for Formative Assessment",
+      "doi": "zpyd-4s10",
+      "source": "https://doi.org/10.21427/zpyd-4s10",
+      "institution": "TU Dublin",
+      "discipline": "Engineering",
+      "practiceType": "Formative assessment",
+      "mappings": [
+        {
+          "framework": "DigComp 3.0",
+          "status": "Proposed lens relevance; criterion mapping pending"
+        }
+      ],
+      "adaptation": "Provide individualised practice problems with timely feedback.",
+      "licence": "CC BY-NC-SA 4.0; bibliographic links and original suggestions only",
+      "reviewStatus": "Published abstract inspected; full text appraisal pending"
+    },
+    {
+      "id": "arrow-8",
+      "authors": "Luby, Alice",
+      "year": 2025,
+      "title": "Assess as you Progress",
+      "doi": "wy7y-c688",
+      "source": "https://doi.org/10.21427/wy7y-c688",
+      "institution": "TU Dublin",
+      "discipline": "Numerate disciplines",
+      "practiceType": "Continuous assessment",
+      "mappings": [
+        {
+          "framework": "LifeComp",
+          "status": "Proposed lens relevance; criterion mapping pending"
+        }
+      ],
+      "adaptation": "Use short spaced checks with feedback and review accessibility of timing.",
+      "licence": "CC BY-NC-SA 4.0; bibliographic links and original suggestions only",
+      "reviewStatus": "Published abstract inspected; full text appraisal pending"
+    }
+  ],
+  "collections": [
+    {
+      "id": "collection-1",
+      "title": "HEA ESD Spotlight Series 2025",
+      "publisher": "HEA",
+      "practice": "Sustainability education",
+      "discoveryLens": "GreenComp",
+      "url": "https://pressbooks.oer.ie/hea-esd-spotlight-series-case-studies-compendium/",
+      "licenceNote": "CC BY 4.0 at collection level; exceptions apply",
+      "status": "Discovery register — individual appraisal pending"
+    },
+    {
+      "id": "collection-2",
+      "title": "Universal Design for Curriculum Design (2017)",
+      "publisher": "UCD",
+      "practice": "Inclusive curriculum",
+      "discoveryLens": "UDL 3.0",
+      "url": "https://www.ahead.ie/digital-badge-resources",
+      "licenceNote": "Pending individual verification",
+      "status": "Discovery register — individual appraisal pending"
+    },
+    {
+      "id": "collection-3",
+      "title": "Inclusive Assessment and Feedback (2019)",
+      "publisher": "UCD / IADT",
+      "practice": "Inclusive assessment and feedback",
+      "discoveryLens": "UDL 3.0",
+      "url": "https://www.ahead.ie/digital-badge-resources",
+      "licenceNote": "Pending individual verification",
+      "status": "Discovery register — individual appraisal pending"
+    },
+    {
+      "id": "collection-4",
+      "title": "Inclusive Teaching & Learning in Engineering, Architecture and Affiliated Disciplines (2021)",
+      "publisher": "UCD",
+      "practice": "Inclusive technical education",
+      "discoveryLens": "UDL 3.0",
+      "url": "https://www.ahead.ie/digital-badge-resources",
+      "licenceNote": "Resource hub; exact publication link pending",
+      "status": "Discovery register — individual appraisal pending"
+    },
+    {
+      "id": "collection-5",
+      "title": "Learning from UDL Leaders (2023)",
+      "publisher": "UCD",
+      "practice": "Inclusive teaching and curriculum",
+      "discoveryLens": "UDL 3.0",
+      "url": "https://www.ucd.ie/universityforall/t4media/UCD_Case_Studies_digital.pdf",
+      "licenceNote": "Pending individual verification",
+      "status": "Discovery register — individual appraisal pending"
+    },
+    {
+      "id": "collection-6",
+      "title": "You Can UDL It!",
+      "publisher": "DkIT",
+      "practice": "Inclusive teaching",
+      "discoveryLens": "UDL 3.0",
+      "url": "https://hub.teachingandlearning.ie/resource/you-can-udl-it-applying-universal-design-for-learning-contents-introduction-at-dkit/",
+      "licenceNote": "Reported CC BY-NC; verify edition",
+      "status": "Discovery register — individual appraisal pending"
+    },
+    {
+      "id": "collection-7",
+      "title": "Inclusive by Design",
+      "publisher": "IADT",
+      "practice": "Inclusive module design",
+      "discoveryLens": "UDL 3.0",
+      "url": "https://iadt.ie/about/teaching-learning/universal-design-champions/",
+      "licenceNote": "Pending individual verification",
+      "status": "Discovery register — individual appraisal pending"
+    },
+    {
+      "id": "collection-8",
+      "title": "Assessment Choice and Student Voice with UDL",
+      "publisher": "AHEAD",
+      "practice": "Learner partnership and inclusive assessment",
+      "discoveryLens": "UDL 3.0",
+      "url": "https://www.ahead.ie/journal/Assessment-Choice-and-Student-Voice-with-UDL",
+      "licenceNote": "Pending individual verification",
+      "status": "Discovery register — individual appraisal pending"
+    },
+    {
+      "id": "collection-9",
+      "title": "ALTITUDE National Charter",
+      "publisher": "National collaboration",
+      "practice": "Institutional universal design",
+      "discoveryLens": "UDL 3.0",
+      "url": "https://eprints.teachingandlearning.ie/id/eprint/6712/",
+      "licenceNote": "Policy resource, not individual case study",
+      "status": "Discovery register — individual appraisal pending"
+    },
+    {
+      "id": "collection-10",
+      "title": "UDL Centre of Excellence case study",
+      "publisher": "ATU",
+      "practice": "Programme and institutional enhancement",
+      "discoveryLens": "UDL 3.0",
+      "url": "https://eprints.teachingandlearning.ie/id/eprint/6759/",
+      "licenceNote": "Pending individual verification",
+      "status": "Discovery register — individual appraisal pending"
+    },
+    {
+      "id": "collection-11",
+      "title": "Teaching and learning case study collections",
+      "publisher": "TU Dublin ARROW",
+      "practice": "Digital education, assessment and feedback",
+      "discoveryLens": "Cross-framework",
+      "url": "https://arrow.tudublin.ie/teaching/",
+      "licenceNote": "Repository discovery; verify each item",
+      "status": "Discovery register — individual appraisal pending"
+    },
+    {
+      "id": "collection-12",
+      "title": "Enhancing Programme Approaches to Assessment and Feedback",
+      "publisher": "National Forum",
+      "practice": "Programme assessment and feedback",
+      "discoveryLens": "Cross-framework",
+      "url": "https://hub.teachingandlearning.ie/resource/enhancing-programme-approaches-to-assessment-and-feedback-in-irish-higher-education-case-studies-commentaries-and-tools/",
+      "licenceNote": "Reported CC BY; verify edition",
+      "status": "Discovery register — individual appraisal pending"
+    }
+  ]
+}
