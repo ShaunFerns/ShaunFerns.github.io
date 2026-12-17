@@ -103,7 +103,7 @@ window.PROFESSIONAL_JOURNEYS = {
         "SDG Literacy",
         "Community of Practice"
       ],
-      "period": "2020–2021",
+      "period": "2020–2022",
       "description": "Early contributor to a university-wide sustainability education community, its identity, WordPress platform and two interactive open educational resources. A 2022 co-authored roundtable confirms the CoP's establishment in 2020.",
       "link": "institutional-transformation.html#sdg-literacy",
       "evidence": [
