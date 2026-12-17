@@ -20,3 +20,6 @@ body:has(.lionsa-banner[data-tool="delta-readiness"]){--lionsa-dark:#881337;--li
 
 /* Compact purpose statement */
 .lionsa-intro{box-sizing:border-box;max-width:1280px;width:calc(100% - 32px);margin:8px auto 16px!important;padding:8px 22px!important;font:400 15px/1.5 system-ui,sans-serif!important;color:#243b42!important;background:transparent!important;text-align:left!important} @media print{.lionsa-intro{font-size:10pt!important;margin:4px 0!important;padding:0!important;width:100%}}
+
+/* Shared shell width: independent of tool-specific box sizing */
+body .lionsa-banner,body .lionsa-intro{box-sizing:border-box!important;width:calc(100% - 32px)!important;max-width:1280px!important;min-width:0!important;margin-left:auto!important;margin-right:auto!important;flex-shrink:0!important}body .lionsa-banner{padding:14px 22px!important}body .lionsa-banner *{box-sizing:border-box} @media print{body .lionsa-banner,body .lionsa-intro{width:100%!important;max-width:none!important}}
