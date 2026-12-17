@@ -652,6 +652,24 @@ window.PORTFOLIO_CONFIG = {
         "UKAT-P3"
       ],
       "Select relevant outputs; publication counts alone do not establish impact."
+    ],
+    [
+      "E015",
+      "SDG Literacy Community of Practice (2020–2021)",
+      "institutional-transformation.html#sdg-literacy",
+      [
+        "B3",
+        "B4",
+        "D1",
+        "D4",
+        "K2",
+        "PSF-V4",
+        "PSF-V5",
+        "PSF-K4",
+        "PSF-A1",
+        "PSF-A5"
+      ],
+      "Retain WordPress archive/design files, original lesson source files and correspondence or colleague corroboration; distinguish collective reach from personal contribution."
     ]
   ],
   "evidenceEvaluations": {
@@ -2472,6 +2490,113 @@ window.PORTFOLIO_CONFIG = {
           "outcome": ""
         }
       }
+    },
+    "E015": {
+      "family": "sdg-literacy",
+      "source": "TU Dublin SDG Literacy website, two interactive lesson pages and 2022 Polytechnic Summit roundtable (DOI 10.21427/RJN2-E451); personal role described in portfolio.",
+      "date": "2026-12-17",
+      "items": {
+        "B3": {
+          "score": 2,
+          "rationale": "Collaborative establishment of a cross-disciplinary community and resource development with colleagues.",
+          "limitation": "Public sources confirm the initiative, resources and co-authorship; the specific development role is self-reported and educational outcomes are not independently evaluated.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": "Two public interactive resources and an established community; individual influence remains to be corroborated."
+        },
+        "B4": {
+          "score": 2,
+          "rationale": "Early contribution to community identity and enabling infrastructure; individual strategic influence not established.",
+          "limitation": "Public sources confirm the initiative, resources and co-authorship; the specific development role is self-reported and educational outcomes are not independently evaluated.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": "Two public interactive resources and an established community; individual influence remains to be corroborated."
+        },
+        "D1": {
+          "score": 2,
+          "rationale": "Developed two interactive educational resources from colleagues’ preliminary material.",
+          "limitation": "Public sources confirm the initiative, resources and co-authorship; the specific development role is self-reported and educational outcomes are not independently evaluated.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": "Two public interactive resources and an established community; individual influence remains to be corroborated."
+        },
+        "D4": {
+          "score": 2,
+          "rationale": "Developed original WordPress platform and interactive open educational resources.",
+          "limitation": "Public sources confirm the initiative, resources and co-authorship; the specific development role is self-reported and educational outcomes are not independently evaluated.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": "Two public interactive resources and an established community; individual influence remains to be corroborated."
+        },
+        "K2": {
+          "score": 3,
+          "rationale": "Co-authored a 2022 reflective roundtable podcast reporting experiences of the CoP.",
+          "limitation": "Public sources confirm the initiative, resources and co-authorship; the specific development role is self-reported and educational outcomes are not independently evaluated.",
+          "corroborated": true,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": "Co-authored 2022 Polytechnic Summit roundtable podcast."
+        },
+        "PSF-V4": {
+          "score": 2,
+          "rationale": "Sustainability education responds to a wider societal and higher education context.",
+          "limitation": "Public sources confirm the initiative, resources and co-authorship; the specific development role is self-reported and educational outcomes are not independently evaluated.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": "Two public interactive resources and an established community; individual influence remains to be corroborated."
+        },
+        "PSF-V5": {
+          "score": 2,
+          "rationale": "Collaboration across disciplines through CoP establishment and resource development.",
+          "limitation": "Public sources confirm the initiative, resources and co-authorship; the specific development role is self-reported and educational outcomes are not independently evaluated.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": "Two public interactive resources and an established community; individual influence remains to be corroborated."
+        },
+        "PSF-K4": {
+          "score": 2,
+          "rationale": "WordPress and interactive learning resources demonstrate applied use of digital learning technologies.",
+          "limitation": "Public sources confirm the initiative, resources and co-authorship; the specific development role is self-reported and educational outcomes are not independently evaluated.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": "Two public interactive resources and an established community; individual influence remains to be corroborated."
+        },
+        "PSF-A1": {
+          "score": 2,
+          "rationale": "Developed interactive learning materials from preliminary subject content.",
+          "limitation": "Public sources confirm the initiative, resources and co-authorship; the specific development role is self-reported and educational outcomes are not independently evaluated.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": "Two public interactive resources and an established community; individual influence remains to be corroborated."
+        },
+        "PSF-A5": {
+          "score": 2,
+          "rationale": "Participation in cross-disciplinary professional learning and subsequent reflective scholarly dissemination.",
+          "limitation": "Public sources confirm the initiative, resources and co-authorship; the specific development role is self-reported and educational outcomes are not independently evaluated.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": "Two public interactive resources and an established community; individual influence remains to be corroborated."
+        }
+      }
     }
   },
   "scoring": {
@@ -2530,6 +2655,24 @@ window.PORTFOLIO_CONFIG = {
       [
         "National Forum · Technology Tools resource",
         "https://hub.teachingandlearning.ie/resource/technology-tools-for-teaching-in-higher-education-the-practical-handbook-series/"
+      ]
+    ],
+    "E015": [
+      [
+        "TU Dublin SDG Literacy Community of Practice",
+        "https://www.tudublin.ie/explore/about-the-university/sustainability/sustainability-education/sdgliteracy/"
+      ],
+      [
+        "SDG 1 interactive resource",
+        "https://www.tudublin.ie/explore/about-the-university/sustainability/sustainability-education/sustainability-toolkit/interactive-lessons-1/"
+      ],
+      [
+        "SDG 12 interactive resource",
+        "https://www.tudublin.ie/explore/about-the-university/sustainability/sustainability-education/sustainability-toolkit/interactive-lessons-2/"
+      ],
+      [
+        "2022 Polytechnic Summit roundtable",
+        "https://doi.org/10.21427/RJN2-E451"
       ]
     ]
   },
