@@ -1,5 +1,5 @@
 window.PORTFOLIO_CONFIG = {
-  "version": "0.8.2",
+  "version": "0.8.3",
   "frameworks": [
     {
       "id": "nprf-2026",
@@ -2816,9 +2816,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "National coordination across trades and reusable learning resource development.",
           "limitation": "National coordination and resource development reported; recover event programmes, resources and evidence of adoption.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Sector / international influence",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "S4.2": {
@@ -2826,9 +2826,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "National coordination across trades and reusable learning resource development.",
           "limitation": "National coordination and resource development reported; recover event programmes, resources and evidence of adoption.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Sector / international influence",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "S4.3": {
@@ -2836,9 +2836,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "National coordination across trades and reusable learning resource development.",
           "limitation": "National coordination and resource development reported; recover event programmes, resources and evidence of adoption.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Sector / international influence",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "T4.3": {
@@ -2846,9 +2846,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "National coordination across trades and reusable learning resource development.",
           "limitation": "National coordination and resource development reported; recover event programmes, resources and evidence of adoption.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Sector / international influence",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         }
       }
@@ -2863,9 +2863,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "MoFIT2, BUILD UP Skills Ireland and QualiBuild; development of a train-the-trainer pedagogical module for construction educators.",
           "limitation": "Recover project deliverables, funding records and trainer feedback; distinguish contribution from project-wide outcomes.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Sector / international influence",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "T4.1": {
@@ -2873,9 +2873,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "MoFIT2, BUILD UP Skills Ireland and QualiBuild; development of a train-the-trainer pedagogical module for construction educators.",
           "limitation": "Recover project deliverables, funding records and trainer feedback; distinguish contribution from project-wide outcomes.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Sector / international influence",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "T3.6": {
@@ -2883,9 +2883,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "MoFIT2, BUILD UP Skills Ireland and QualiBuild; development of a train-the-trainer pedagogical module for construction educators.",
           "limitation": "Recover project deliverables, funding records and trainer feedback; distinguish contribution from project-wide outcomes.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Sector / international influence",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "P2.3": {
@@ -2893,9 +2893,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "MoFIT2, BUILD UP Skills Ireland and QualiBuild; development of a train-the-trainer pedagogical module for construction educators.",
           "limitation": "Recover project deliverables, funding records and trainer feedback; distinguish contribution from project-wide outcomes.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Sector / international influence",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         }
       }
@@ -2910,9 +2910,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "One-to-one support for programme validation, assessment redesign and Advance HE Fellowship preparation, including reflective practice and accessible resources.",
           "limitation": "Recover anonymised activity records and outcomes; no individual colleague statements published.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Influence on colleagues",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "P4.5": {
@@ -2920,9 +2920,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "One-to-one support for programme validation, assessment redesign and Advance HE Fellowship preparation, including reflective practice and accessible resources.",
           "limitation": "Recover anonymised activity records and outcomes; no individual colleague statements published.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Influence on colleagues",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "P3.4": {
@@ -2930,9 +2930,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "One-to-one support for programme validation, assessment redesign and Advance HE Fellowship preparation, including reflective practice and accessible resources.",
           "limitation": "Recover anonymised activity records and outcomes; no individual colleague statements published.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Influence on colleagues",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "T4.3": {
@@ -2940,9 +2940,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "One-to-one support for programme validation, assessment redesign and Advance HE Fellowship preparation, including reflective practice and accessible resources.",
           "limitation": "Recover anonymised activity records and outcomes; no individual colleague statements published.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Influence on colleagues",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "S3.2": {
@@ -2950,9 +2950,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "One-to-one support for programme validation, assessment redesign and Advance HE Fellowship preparation, including reflective practice and accessible resources.",
           "limitation": "Recover anonymised activity records and outcomes; no individual colleague statements published.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Influence on colleagues",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         }
       }
@@ -2967,9 +2967,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Associate researcher role with Ontario Tech Educational Informatics Lab; support for practitioner writing through international handbook collaboration.",
           "limitation": "Recover role confirmation, editorial credits and evidence of sustained practitioner development.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Sector / international influence",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "S4.3": {
@@ -2977,9 +2977,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Associate researcher role with Ontario Tech Educational Informatics Lab; support for practitioner writing through international handbook collaboration.",
           "limitation": "Recover role confirmation, editorial credits and evidence of sustained practitioner development.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Sector / international influence",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "S3.2": {
@@ -2987,9 +2987,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Associate researcher role with Ontario Tech Educational Informatics Lab; support for practitioner writing through international handbook collaboration.",
           "limitation": "Recover role confirmation, editorial credits and evidence of sustained practitioner development.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Sector / international influence",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "P4.1": {
@@ -2997,9 +2997,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Associate researcher role with Ontario Tech Educational Informatics Lab; support for practitioner writing through international handbook collaboration.",
           "limitation": "Recover role confirmation, editorial credits and evidence of sustained practitioner development.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Sector / international influence",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         }
       }
@@ -3014,9 +3014,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case.",
           "limitation": "Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Institutional strategic practice",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "P4.3": {
@@ -3024,9 +3024,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case.",
           "limitation": "Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Institutional strategic practice",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "T4.2": {
@@ -3034,9 +3034,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case.",
           "limitation": "Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Institutional strategic practice",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "T4.3": {
@@ -3044,9 +3044,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case.",
           "limitation": "Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Institutional strategic practice",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "S3.4": {
@@ -3054,9 +3054,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case.",
           "limitation": "Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Institutional strategic practice",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         }
       }
@@ -3071,9 +3071,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "SL1 application reports over 64,000 publication downloads and use at Ontario Tech, Purdue, Glasgow and Durham College.",
           "limitation": "Historical aggregate downloads are reach, not impact; recover dated analytics, peer-reviewed outputs and specific adoption evidence.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Sector / international influence",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "S4.1": {
@@ -3081,9 +3081,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "SL1 application reports over 64,000 publication downloads and use at Ontario Tech, Purdue, Glasgow and Durham College.",
           "limitation": "Historical aggregate downloads are reach, not impact; recover dated analytics, peer-reviewed outputs and specific adoption evidence.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Sector / international influence",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "S4.2": {
@@ -3091,9 +3091,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "SL1 application reports over 64,000 publication downloads and use at Ontario Tech, Purdue, Glasgow and Durham College.",
           "limitation": "Historical aggregate downloads are reach, not impact; recover dated analytics, peer-reviewed outputs and specific adoption evidence.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Sector / international influence",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         }
       }
@@ -3108,9 +3108,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Student-nominated National Teaching Hero Award (2021), Senior Fellowship (2025), postgraduate educational study and ongoing professional learning.",
           "limitation": "Recover award and qualification records; verify equivalence of postgraduate study to specific NPRF qualification examples.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Direct educational practice",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "P2.1": {
@@ -3118,9 +3118,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Student-nominated National Teaching Hero Award (2021), Senior Fellowship (2025), postgraduate educational study and ongoing professional learning.",
           "limitation": "Recover award and qualification records; verify equivalence of postgraduate study to specific NPRF qualification examples.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Direct educational practice",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "P3.3": {
@@ -3128,9 +3128,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Student-nominated National Teaching Hero Award (2021), Senior Fellowship (2025), postgraduate educational study and ongoing professional learning.",
           "limitation": "Recover award and qualification records; verify equivalence of postgraduate study to specific NPRF qualification examples.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Direct educational practice",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "S2.1": {
@@ -3138,9 +3138,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Student-nominated National Teaching Hero Award (2021), Senior Fellowship (2025), postgraduate educational study and ongoing professional learning.",
           "limitation": "Recover award and qualification records; verify equivalence of postgraduate study to specific NPRF qualification examples.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Direct educational practice",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         }
       }
@@ -3155,9 +3155,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Invited contribution to SOLAS strategic discussion on apprenticeship curriculum and assessment, staff capability and sectoral implementation.",
           "limitation": "CV-reported consultation; recover invitation, contribution and evidence of resulting policy influence.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Sector / international influence",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "P4.2": {
@@ -3165,9 +3165,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Invited contribution to SOLAS strategic discussion on apprenticeship curriculum and assessment, staff capability and sectoral implementation.",
           "limitation": "CV-reported consultation; recover invitation, contribution and evidence of resulting policy influence.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Sector / international influence",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "P4.3": {
@@ -3175,9 +3175,9 @@ window.PORTFOLIO_CONFIG = {
           "rationale": "Invited contribution to SOLAS strategic discussion on apprenticeship curriculum and assessment, staff capability and sectoral implementation.",
           "limitation": "CV-reported consultation; recover invitation, contribution and evidence of resulting policy influence.",
           "corroborated": false,
-          "scope": "Not established",
+          "scope": "Sector / international influence",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         }
       }
@@ -3298,7 +3298,60 @@ window.PORTFOLIO_CONFIG = {
     "UKAT-P1": "Show how student feedback shapes advising design and provision.",
     "UKAT-P2": "Evidence sensitive and equitable practice in advising, not just general teaching.",
     "UKAT-P3": "Document advising-specific scholarship, CPD, reflection and resulting practice changes.",
-    "UKAT-P4": "Show quality processes, completed evaluations and implementation of improvements."
+    "UKAT-P4": "Show quality processes, completed evaluations and implementation of improvements.",
+    "S1.1": "Recover dated MA and CPD records linking educational theory to teaching.",
+    "S1.2": "Attach scholarly rationale and original teaching materials.",
+    "S1.3": "Recover anonymised mid-module feedback and changes made.",
+    "S1.4": "Use early blended learning and ungrading project records.",
+    "S2.1": "Compile longitudinal CPD log from SL1 and SFHEA.",
+    "S2.2": "Recover ungrading evaluation and completed intervention findings; SPADE remains ongoing.",
+    "S2.3": "Show successive feedback cycles and changes.",
+    "S2.4": "Recover OER22, handbook and SDG dissemination records.",
+    "S3.1": "Attach selected publications and editorial credits; distinguish overlapping outputs.",
+    "S3.2": "Use mentoring and practitioner publishing records; anonymised outcomes only.",
+    "S3.3": "Attach UEM evaluation methods and evidence of resulting changes across programmes.",
+    "S3.4": "Use UEM project timeline, approved policies and implementation evidence.",
+    "S4.1": "Prioritise Learner Assembly, ungrading and international collaboration papers; verify peer review, contribution and citations. Separate 64,000+ aggregate downloads from scholarly impact.",
+    "S4.2": "Combine CHERPP editorial credits, NDLR national coordination and external handbook adoption; establish sustained personal leadership.",
+    "S4.3": "Recover NDLR and CHERPP governance, SDG CoP founding records and UEM structures; show continuity and use by others.",
+    "P1.1": "Recover historical CPD goals and career plans.",
+    "P1.2": "Attach qualification and CPD records.",
+    "P1.3": "Recover reflective narratives from SFHEA without colleague statements.",
+    "P1.4": "Link MA and CPD learning to implemented teaching changes.",
+    "P2.1": "Use international collaborations and comparative practice reflections.",
+    "P2.2": "Verify MA pedagogical qualification equivalence.",
+    "P2.3": "Recover UDL and QualiBuild workshop materials.",
+    "P2.4": "Recover anonymised peer/student feedback and resulting changes.",
+    "P3.1": "Use 25+ UEM workshops and reported 2,200+ staff reach; verify attendance basis and outcomes.",
+    "P3.2": "Extract own critical reflection from SFHEA and SL1.",
+    "P3.3": "Verify MA Digital Media in Education transcript and equivalence.",
+    "P3.4": "Recover anonymised mentoring activity and career development outcomes.",
+    "P4.1": "Prioritise national NDLR coordination, QualiBuild train-the-trainer and international workshops; verify facilitation role and outcomes.",
+    "P4.2": "Recover SOLAS consultation and European project policy outputs; establish influence on professional development beyond consultation.",
+    "P4.3": "Attach UEM Academic Council approvals, RAPs, free electives and Banner business case contribution; trace implementation.",
+    "P4.4": "Use SL1 mentoring narrative and anonymised examples of sustained reflective practice; no colleague statements.",
+    "P4.5": "Recover UDL peer triads, Fellowship mentoring and reflective practice advocacy; show recognition or adoption by others.",
+    "T1.1": "Recover original module outlines and alignment decisions.",
+    "T1.2": "Attach authentic assessment briefs.",
+    "T1.3": "Recover CDM missions and inclusive learning resources.",
+    "T1.4": "Recover anonymised feedback examples.",
+    "T1.5": "Use assessment co-design and learner partnership records.",
+    "T1.6": "Attach OER, tutorials and SDG lesson resources.",
+    "T2.1": "Document inclusive teaching and advising outcomes.",
+    "T2.2": "Recover co-designed assessment criteria and feedback.",
+    "T2.3": "Link scholarship to specific teaching decisions.",
+    "T2.4": "Recover authored module descriptors.",
+    "T2.5": "Attach validation and programme review records.",
+    "T3.1": "Use CoCREATE, IMPACT, NorthStar and UEM curriculum records.",
+    "T3.2": "Use Learner Assembly and OER22 student partnership evidence.",
+    "T3.3": "Recover ungrading and co-designed rubrics; show standards consistency.",
+    "T3.4": "Locate explicit academic integrity teaching and assessment artefacts.",
+    "T3.5": "Use RAPs, free electives, pathway protection and quality records.",
+    "T3.6": "Recover national funding awards and project outcomes.",
+    "T4.1": "Prioritise SOLAS invitation and European vocational project deliverables; demonstrate national/international curriculum influence.",
+    "T4.2": "Use UEM final report, RAPs and BA Arts implementation; distinguish policy approval from actual change.",
+    "T4.3": "Use UEM workshops, NDLR and mentoring records; document changes in colleagues’ practice without individual statements.",
+    "T4.4": "Search CoCREATE, IMPACT, CHERPP and SATLE proposal records for specific support to peers, funding decisions and delivery; do not assume success."
   },
   "restrictedPrompts": [
     {
