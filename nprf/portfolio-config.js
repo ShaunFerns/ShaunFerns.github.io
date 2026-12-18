@@ -1,5 +1,5 @@
 window.PORTFOLIO_CONFIG = {
-  "version": "0.8.4",
+  "version": "0.8.7",
   "frameworks": [
     {
       "id": "nprf-2026",
@@ -988,6 +988,23 @@ window.PORTFOLIO_CONFIG = {
         "P4.3"
       ],
       "Invited contribution to SOLAS strategic discussion on apprenticeship curriculum and assessment, staff capability and sectoral implementation. CV-reported consultation; recover invitation, contribution and evidence of resulting policy influence."
+    ],
+    [
+      "E024",
+      "BA Arts official launch and academic advising leadership",
+      "https://www.tudublin.ie/explore/news/innovative-arts-degree-launched-at-tu-dublin-by-minister-james-lawless.php",
+      [
+        "P4.3",
+        "T4.2",
+        "T4.3",
+        "PSF-A1",
+        "PSF-A4",
+        "PSF-V5",
+        "UKAT-C3",
+        "UKAT-I2",
+        "UKAT-P1"
+      ],
+      "Official ministerial launch on 10 December 2026 recognised the programme's flexible curriculum and dedicated academic advising. Shaun reports acknowledgement of his contribution during the event. Retain the launch recording or programme for direct corroboration of that acknowledgement."
     ]
   ],
   "evidenceEvaluations": {
@@ -3181,6 +3198,103 @@ window.PORTFOLIO_CONFIG = {
           "outcome": ""
         }
       }
+    },
+    "E024": {
+      "family": "ba-arts",
+      "source": "TU Dublin official launch announcement; personal account of acknowledgement at event.",
+      "date": "2026-12-18",
+      "items": {
+        "P4.3": {
+          "score": 3,
+          "rationale": "Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
+          "limitation": "Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
+        },
+        "T4.2": {
+          "score": 3,
+          "rationale": "Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
+          "limitation": "Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
+        },
+        "T4.3": {
+          "score": 3,
+          "rationale": "Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
+          "limitation": "Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
+        },
+        "PSF-A1": {
+          "score": 3,
+          "rationale": "Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
+          "limitation": "Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
+        },
+        "PSF-A4": {
+          "score": 3,
+          "rationale": "Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
+          "limitation": "Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
+        },
+        "PSF-V5": {
+          "score": 3,
+          "rationale": "Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
+          "limitation": "Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
+        },
+        "UKAT-C3": {
+          "score": 3,
+          "rationale": "Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
+          "limitation": "Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
+        },
+        "UKAT-I2": {
+          "score": 3,
+          "rationale": "Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
+          "limitation": "Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
+        },
+        "UKAT-P1": {
+          "score": 3,
+          "rationale": "Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
+          "limitation": "Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
+        }
+      }
     }
   },
   "scoring": {
@@ -3257,6 +3371,16 @@ window.PORTFOLIO_CONFIG = {
       [
         "2022 Polytechnic Summit roundtable",
         "https://doi.org/10.21427/RJN2-E451"
+      ]
+    ],
+    "E024": [
+      [
+        "TU Dublin official launch announcement",
+        "https://www.tudublin.ie/explore/news/innovative-arts-degree-launched-at-tu-dublin-by-minister-james-lawless.php"
+      ],
+      [
+        "Academic advising portfolio",
+        "https://shaunferns.github.io/academic-advising.html#arts-launch"
       ]
     ]
   },
