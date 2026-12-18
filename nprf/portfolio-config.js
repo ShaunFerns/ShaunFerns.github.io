@@ -1,10 +1,10 @@
 window.PORTFOLIO_CONFIG = {
-  "version": "0.8.3",
+  "version": "0.8.4",
   "frameworks": [
     {
       "id": "nprf-2026",
       "name": "NPRF · December 2026 draft",
-      "status": "HEA draft indicative practices; local evidence-strength assessment, not recognition",
+      "status": "HEA framework practices; local evidence-strength assessment, not recognition",
       "source": "https://doi.org/10.82110/vt2n-9484",
       "levels": [
         "Initial evidence",
@@ -4979,7 +4979,7 @@ window.PORTFOLIO_CONFIG = {
       ]
     },
     "nprf-2026": {
-      "review": "Consider continuity, duration, widening scope, personal contribution, corroborated influence and limitations across the journey. The radar provides provisional criterion-level evidence; it does not determine holistic recognition or confer Leading status.",
+      "review": "Consider continuity, duration, widening scope, personal contribution, corroborated influence and limitations across the journey. The radar provides criterion-level evidence; it does not determine holistic recognition or confer Leading status.",
       "cards": [
         [
           "Knowing",
