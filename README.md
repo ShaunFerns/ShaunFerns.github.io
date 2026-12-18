@@ -4,6 +4,10 @@
 
 This repository hosts a personal academic portfolio focused on learner-centred education, strategic educational leadership, curriculum development, academic advising, digital innovation and knowledge exchange within and beyond higher education. It is a curated account of academic practice and scholarship, rather than a comprehensive CV or publication database.
 
+## Lionsa: Curriculum Intelligence & Enhancement
+
+[Lionsa](https://shaunferns.github.io/lionsa/) is a suite of ten browser-based academic decision-support tools for curriculum design, assessment, learning pathways, inclusion and enhancement. Educators can try the built-in fictional programme before entering their own data. [Read the public user guide](lionsa/README.md) or [explore the academic rationale](https://shaunferns.github.io/lionsa/about/).
+
 ## Website structure
 
 | Page | Focus |
