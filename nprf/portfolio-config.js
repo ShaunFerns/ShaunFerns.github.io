@@ -1,5 +1,5 @@
 window.PORTFOLIO_CONFIG = {
-  "version": "0.9.1",
+  "version": "0.9.2",
   "frameworks": [
     {
       "id": "nprf-2026",
@@ -572,7 +572,7 @@ window.PORTFOLIO_CONFIG = {
   "evidence": [
     [
       "E01",
-      "University Education Model",
+      "University Education Model and flexible pathways",
       "institutional-transformation.html#uem",
       [
         "PSF-V2",
@@ -603,31 +603,16 @@ window.PORTFOLIO_CONFIG = {
         "T3.5",
         "T3.6",
         "T4.2",
-        "T4.3"
-      ],
-      "Review reports, implementation evidence and personal contribution; distinguish team achievements from institutional outcomes."
-    ],
-    [
-      "E02",
-      "Flexible learning pathways and curriculum scholarship",
-      "publications.html#sf-025",
-      [
-        "PSF-V3",
-        "PSF-V4",
-        "PSF-K5",
-        "PSF-A1",
-        "UKAT-I2",
-        "UKAT-C3",
-        "UKAT-P3",
+        "T4.3",
         "S3.1",
         "S4.1",
-        "T3.1"
+        "T4.1"
       ],
-      "Identify the specific publication and its subsequent use."
+      "Review reports, implementation evidence and personal contribution; distinguish team achievements from institutional outcomes. Flexible learning pathways and curriculum scholarship: Identify the specific publication and its subsequent use. UEM staff development and strategic curriculum change: SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case. Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes. National policy dialogue on flexible pathways: Contributed a personal reflection to ministerial correspondence on flexible pathways and learner choice, informed by institutional implementation experience. Retain correspondence privately; policy influence or endorsement not established."
     ],
     [
       "E03",
-      "Academic advising and BA Arts",
+      "BA Arts academic advising: design, implementation and enhancement",
       "academic-advising.html#approach",
       [
         "PSF-V1",
@@ -654,9 +639,21 @@ window.PORTFOLIO_CONFIG = {
         "T2.1",
         "T3.2",
         "T3.5",
-        "T4.2"
+        "T4.2",
+        "P4.3",
+        "T4.3",
+        "S3.3",
+        "PSF-K3",
+        "PSF-K5",
+        "PSF-A5",
+        "T1.6",
+        "PSF-K4",
+        "S3.1",
+        "PSF-V3",
+        "P3.4",
+        "P4.4"
       ],
-      "Document advising design, student feedback and pathway outcomes."
+      "Document advising design, student feedback and pathway outcomes. BA Arts official launch and academic advising leadership: Official ministerial launch on 10 December 2026 recognised the programme's flexible curriculum and dedicated academic advising. Shaun reports acknowledgement of his contribution during the event. Retain the launch recording or programme for direct corroboration of that acknowledgement. BA Arts semester evaluation: Produced semester evaluation reports to inform the continuing development of academic advising and flexible pathways. Retain dated reports and document resulting programme changes. Student-facing evaluation report and film: Developed a student-facing report and short film communicating semester evaluation findings in accessible formats. Verify distribution and student engagement; do not infer improved outcomes. Academic advising scholarly paper submission: Submitted a scholarly paper on academic advising in December 2026. Retain submission confirmation and manuscript; acceptance and publication not claimed. Academic adviser mentoring and development: Supported colleagues through professional dialogue and mentoring around academic advising practice. Retain anonymised activity records and evidence of changes to practice."
     ],
     [
       "E04",
@@ -682,7 +679,7 @@ window.PORTFOLIO_CONFIG = {
     ],
     [
       "E05",
-      "CAST curriculum intelligence",
+      "Curriculum intelligence: CAST to Lionsa",
       "educational-technology.html#cast",
       [
         "PSF-V3",
@@ -695,9 +692,14 @@ window.PORTFOLIO_CONFIG = {
         "S2.2",
         "S3.3",
         "T2.5",
-        "T3.1"
+        "T3.1",
+        "S3.4",
+        "S2.4",
+        "S4.2",
+        "T4.2",
+        "PSF-V5"
       ],
-      "Gather review examples, usability evidence and programme-team feedback."
+      "Gather review examples, usability evidence and programme-team feedback. Lionsa curriculum intelligence and educational design suite: Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators. Document independent adoption and resulting educational changes; availability alone does not establish impact."
     ],
     [
       "E06",
@@ -721,11 +723,11 @@ window.PORTFOLIO_CONFIG = {
         "S4.3",
         "S3.2"
       ],
-      "Originated and led the international Practical Handbook Series, co-created initially by 16 educators across three institutions and subsequently involving over 60 contributors. The 2025 SL1 application reports over 64,000 downloads and use at Ontario Tech, Purdue, Glasgow and Durham College. Public launch and Glasgow staff-development resources document external uptake."
+      "Originated and led the international Practical Handbook Series, co-created initially by 16 educators across three institutions and subsequently involving over 60 contributors. The 2025 SL1 application reports over 64,000 downloads and use at Ontario Tech, Purdue, Glasgow and Durham College. Public launch and Glasgow staff-development resources document external uptake. ResearchGate annual reports record five citations of international active learning collaboration and one of the Active Learning Handbook."
     ],
     [
       "E07",
-      "Teaching and learning practice",
+      "Teaching practice, inclusive assessment and ungrading",
       "teaching-practice.html#design",
       [
         "PSF-V1",
@@ -753,9 +755,13 @@ window.PORTFOLIO_CONFIG = {
         "T2.3",
         "S1.3",
         "S2.3",
-        "T2.2"
+        "T2.2",
+        "S3.1",
+        "S4.1",
+        "T4.2",
+        "PSF-V3"
       ],
-      "Select concrete teaching and assessment examples and evidence of learner outcomes."
+      "Select concrete teaching and assessment examples and evidence of learner outcomes. Ungrading scholarship and cross-disciplinary influence: The 2021 pedagogy of care paper received 26 ResearchGate citation records across 2022–2026 (1, 8, 7, 6, 4 respectively). Citing literature spans engineering, geoscience, biology, medicine, dentistry, political economy and language education. The 2025 SL1 application reports nearly 10% improvement in progression and adoption by three additional academics."
     ],
     [
       "E08",
@@ -779,7 +785,7 @@ window.PORTFOLIO_CONFIG = {
         "P2.3",
         "P3.4"
       ],
-      "Identify examples of learner influence on decisions and resulting changes."
+      "Identify examples of learner influence on decisions and resulting changes. ResearchGate annual reports record one UDL peer learning citation and two OPV citations."
     ],
     [
       "E09",
@@ -811,7 +817,7 @@ window.PORTFOLIO_CONFIG = {
     ],
     [
       "E11",
-      "Professional journey and recognition",
+      "Professional learning and recognition",
       "profile.html",
       [
         "PSF-V5",
@@ -820,9 +826,10 @@ window.PORTFOLIO_CONFIG = {
         "P1.2",
         "P2.2",
         "P3.3",
-        "S2.1"
+        "S2.1",
+        "P2.1"
       ],
-      "Add appropriate evidence of professional learning and recognition; no automatic equivalence between frameworks."
+      "Add appropriate evidence of professional learning and recognition; no automatic equivalence between frameworks. National Teaching Hero Award and professional learning: Student-nominated National Teaching Hero Award (2021), Senior Fellowship (2025), postgraduate educational study and ongoing professional learning. Recover award and qualification records; verify equivalence of postgraduate study to specific NPRF qualification examples."
     ],
     [
       "E12",
@@ -894,7 +901,7 @@ window.PORTFOLIO_CONFIG = {
         "T1.6",
         "T4.2"
       ],
-      "Retain WordPress archive/design files, original lesson source files and correspondence or colleague corroboration; distinguish collective reach from personal contribution."
+      "Retain WordPress archive/design files, original lesson source files and correspondence or colleague corroboration; distinguish collective reach from personal contribution. ResearchGate annual reports record one citation of the SDG community of practice publication."
     ],
     [
       "E016",
@@ -946,31 +953,6 @@ window.PORTFOLIO_CONFIG = {
       "Associate researcher role with Ontario Tech Educational Informatics Lab; support for practitioner writing through international handbook collaboration. Recover role confirmation, editorial credits and evidence of sustained practitioner development."
     ],
     [
-      "E020",
-      "UEM staff development and strategic curriculum change",
-      "",
-      [
-        "P3.1",
-        "P4.3",
-        "T4.2",
-        "T4.3",
-        "S3.4"
-      ],
-      "SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case. Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes."
-    ],
-    [
-      "E022",
-      "National Teaching Hero Award and professional learning",
-      "",
-      [
-        "P1.2",
-        "P2.1",
-        "P3.3",
-        "S2.1"
-      ],
-      "Student-nominated National Teaching Hero Award (2021), Senior Fellowship (2025), postgraduate educational study and ongoing professional learning. Recover award and qualification records; verify equivalence of postgraduate study to specific NPRF qualification examples."
-    ],
-    [
       "E023",
       "National apprenticeship curriculum consultation",
       "",
@@ -980,76 +962,6 @@ window.PORTFOLIO_CONFIG = {
         "P4.3"
       ],
       "Invited contribution to SOLAS strategic discussion on apprenticeship curriculum and assessment, staff capability and sectoral implementation. CV-reported consultation; recover invitation, contribution and evidence of resulting policy influence."
-    ],
-    [
-      "E024",
-      "BA Arts official launch and academic advising leadership",
-      "https://www.tudublin.ie/explore/news/innovative-arts-degree-launched-at-tu-dublin-by-minister-james-lawless.php",
-      [
-        "P4.3",
-        "T4.2",
-        "T4.3",
-        "PSF-A1",
-        "PSF-A4",
-        "PSF-V5",
-        "UKAT-C3",
-        "UKAT-I2",
-        "UKAT-P1"
-      ],
-      "Official ministerial launch on 10 December 2026 recognised the programme's flexible curriculum and dedicated academic advising. Shaun reports acknowledgement of his contribution during the event. Retain the launch recording or programme for direct corroboration of that acknowledgement."
-    ],
-    [
-      "E025",
-      "BA Arts semester evaluation",
-      "academic-advising.html#semester-evaluation",
-      [
-        "S3.3",
-        "T3.5",
-        "PSF-K3",
-        "PSF-K5",
-        "PSF-A5",
-        "UKAT-P4"
-      ],
-      "Produced semester evaluation reports to inform the continuing development of academic advising and flexible pathways. Retain dated reports and document resulting programme changes."
-    ],
-    [
-      "E026",
-      "Student-facing evaluation report and film",
-      "academic-advising.html#student-communication",
-      [
-        "T1.6",
-        "T3.5",
-        "PSF-V1",
-        "PSF-K4",
-        "PSF-A4"
-      ],
-      "Developed a student-facing report and short film communicating semester evaluation findings in accessible formats. Verify distribution and student engagement; do not infer improved outcomes."
-    ],
-    [
-      "E027",
-      "Academic advising scholarly paper submission",
-      "academic-advising.html#advising-scholarship",
-      [
-        "S3.1",
-        "PSF-V3",
-        "PSF-A5",
-        "UKAT-P4"
-      ],
-      "Submitted a scholarly paper on academic advising in December 2026. Retain submission confirmation and manuscript; acceptance and publication not claimed."
-    ],
-    [
-      "E028",
-      "Academic adviser mentoring and development",
-      "academic-advising.html#adviser-development",
-      [
-        "P3.4",
-        "P4.4",
-        "T4.3",
-        "PSF-V5",
-        "PSF-A5",
-        "UKAT-P4"
-      ],
-      "Supported colleagues through professional dialogue and mentoring around academic advising practice. Retain anonymised activity records and evidence of changes to practice."
     ],
     [
       "E029",
@@ -1062,33 +974,6 @@ window.PORTFOLIO_CONFIG = {
         "PSF-V5"
       ],
       "Advised colleagues on pedagogical design, generative AI integration and feasibility of a proposed bioscience learning game, supporting preparation of a funding proposal. Retain proposal contribution and subsequent funding decision; development and funding success not claimed."
-    ],
-    [
-      "E030",
-      "Lionsa curriculum intelligence and educational design suite",
-      "https://shaunferns.github.io/lionsa/",
-      [
-        "S3.4",
-        "S2.4",
-        "S4.2",
-        "T4.2",
-        "PSF-K4",
-        "PSF-K5",
-        "PSF-V3",
-        "PSF-V5"
-      ],
-      "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators. Document independent adoption and resulting educational changes; availability alone does not establish impact."
-    ],
-    [
-      "E031",
-      "National policy dialogue on flexible pathways",
-      "",
-      [
-        "P4.3",
-        "T4.1",
-        "PSF-V4"
-      ],
-      "Contributed a personal reflection to ministerial correspondence on flexible pathways and learner choice, informed by institutional implementation experience. Retain correspondence privately; policy influence or endorsement not established."
     ],
     [
       "E032",
@@ -1106,39 +991,12 @@ window.PORTFOLIO_CONFIG = {
         "PSF-V5"
       ],
       "Completed six National Forum digital badges and facilitated professional development in UDL, online teaching and reflective practice. The 2025 SL1 application reports reach of over 240 staff nationally. Learning informed UEM socialisation design."
-    ],
-    [
-      "E033",
-      "Ungrading scholarship and cross-disciplinary influence",
-      "https://www.researchgate.net/profile/Shaun-Ferns",
-      [
-        "S3.1",
-        "S4.1",
-        "T4.2",
-        "PSF-V3",
-        "PSF-K3",
-        "PSF-A3"
-      ],
-      "The 2021 pedagogy of care paper received 26 ResearchGate citation records across 2022–2026 (1, 8, 7, 6, 4 respectively). Citing literature spans engineering, geoscience, biology, medicine, dentistry, political economy and language education. The 2025 SL1 application reports nearly 10% improvement in progression and adoption by three additional academics."
-    ],
-    [
-      "E034",
-      "Scholarly reach of active learning, UDL and sustainability resources",
-      "https://www.researchgate.net/profile/Shaun-Ferns",
-      [
-        "S3.1",
-        "S4.1",
-        "S4.2",
-        "PSF-V3",
-        "PSF-V5"
-      ],
-      "ResearchGate annual reports document citations of international active learning collaboration, UDL peer learning, SDG community of practice, OPV and the Active Learning Handbook. These connect scholarship to sustained educational resource development."
     ]
   ],
   "evidenceEvaluations": {
     "E01": {
       "family": "uem",
-      "source": "Institutional transformation: UEM and learner partnership; co-authored final report.",
+      "source": "Institutional transformation: UEM and learner partnership; co-authored final report.; Publications #sf-025: Flexible Learning Pathways Essential (2022).; SL1 application and/or December 2026 RPL portfolio; self-reported summary, original held privately.; December 2026 professional activity account; supporting artefacts to be retained.",
       "date": "2026-12-14",
       "items": {
         "PSF-V2": {
@@ -1153,8 +1011,8 @@ window.PORTFOLIO_CONFIG = {
         },
         "PSF-V3": {
           "score": 3,
-          "rationale": "Institutional model co-development and implementation review documented.",
-          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "rationale": "Institutional model co-development and implementation review documented. Supporting strand: Published flexible pathways discussion paper.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification. Publication record and summary; not full-text or implementation evaluation.",
           "corroborated": false,
           "scope": "Institutional strategic practice",
           "impact": "Documented activity or output",
@@ -1163,8 +1021,8 @@ window.PORTFOLIO_CONFIG = {
         },
         "PSF-V4": {
           "score": 3,
-          "rationale": "University-wide strategy, governance and systems shape decisions.",
-          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "rationale": "University-wide strategy, governance and systems shape decisions. Supporting strand: Connects curricular flexibility with institutional arrangements. Supporting strand: Contributed a personal reflection to ministerial correspondence on flexible pathways and learner choice, informed by institutional implementation experience.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification. Publication record and summary; not full-text or implementation evaluation. Retain correspondence privately; policy influence or endorsement not established.",
           "corroborated": false,
           "scope": "Institutional strategic practice",
           "impact": "Documented activity or output",
@@ -1193,8 +1051,8 @@ window.PORTFOLIO_CONFIG = {
         },
         "PSF-K5": {
           "score": 3,
-          "rationale": "Curriculum support, validation and academic governance work.",
-          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "rationale": "Curriculum support, validation and academic governance work. Supporting strand: Addresses curriculum structures and requirements.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification. Publication record and summary; not full-text or implementation evaluation.",
           "corroborated": false,
           "scope": "Institutional strategic practice",
           "impact": "Documented activity or output",
@@ -1203,8 +1061,8 @@ window.PORTFOLIO_CONFIG = {
         },
         "PSF-A1": {
           "score": 3,
-          "rationale": "Education model and curriculum guidance inform programme design.",
-          "limitation": "Team achievement; attribution and implementation outcomes require verification.",
+          "rationale": "Education model and curriculum guidance inform programme design. Supporting strand: Proposes flexible curriculum design.",
+          "limitation": "Team achievement; attribution and implementation outcomes require verification. Publication record and summary; not full-text or implementation evaluation.",
           "corroborated": false,
           "scope": "Institutional strategic practice",
           "impact": "Documented activity or output",
@@ -1233,8 +1091,8 @@ window.PORTFOLIO_CONFIG = {
         },
         "UKAT-C3": {
           "score": 2,
-          "rationale": "Institutional discussion paper addresses academic and holistic advising.",
-          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "rationale": "Institutional discussion paper addresses academic and holistic advising. Supporting strand: Flexible pathway design informs the context for academic advising.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery. Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
           "corroborated": false,
           "scope": "Institutional strategic practice",
           "impact": "Documented activity or output",
@@ -1273,8 +1131,8 @@ window.PORTFOLIO_CONFIG = {
         },
         "UKAT-I2": {
           "score": 3,
-          "rationale": "Flexible pathways and curriculum design documented.",
-          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "rationale": "Flexible pathways and curriculum design documented. Supporting strand: Published work on flexible learning pathways directly informs knowledge of curricular options.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery. Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
           "corroborated": false,
           "scope": "Institutional strategic practice",
           "impact": "Documented activity or output",
@@ -1313,8 +1171,8 @@ window.PORTFOLIO_CONFIG = {
         },
         "UKAT-P3": {
           "score": 2,
-          "rationale": "Advising discussion paper and professional collaboration contribute to development.",
-          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery.",
+          "rationale": "Advising discussion paper and professional collaboration contribute to development. Supporting strand: Published educational discussion informs advising-related curriculum design.",
+          "limitation": "UEM public description and published advising discussion paper; strategic proposals and team achievements are not proof of effective advising delivery. Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
           "corroborated": false,
           "scope": "Institutional strategic practice",
           "impact": "Documented activity or output",
@@ -1343,8 +1201,8 @@ window.PORTFOLIO_CONFIG = {
         },
         "S3.4": {
           "score": 3,
-          "rationale": "Sustained UEM curriculum innovation and institutional policy implementation.",
-          "limitation": "Approved policy, implementation record and individual attribution.",
+          "rationale": "Sustained UEM curriculum innovation and institutional policy implementation. Supporting strand: SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case.",
+          "limitation": "Approved policy, implementation record and individual attribution. Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes.",
           "corroborated": false,
           "scope": "Not established",
           "impact": "Documented activity or output",
@@ -1353,8 +1211,8 @@ window.PORTFOLIO_CONFIG = {
         },
         "P4.3": {
           "score": 3,
-          "rationale": "Co-development of university education model and implementation guidance evidences institutional strategy influence.",
-          "limitation": "Academic Council records, attribution and sustained implementation outcomes.",
+          "rationale": "Co-development of university education model and implementation guidance evidences institutional strategy influence. Supporting strand: SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case. Supporting strand: Contributed a personal reflection to ministerial correspondence on flexible pathways and learner choice, informed by institutional implementation experience.",
+          "limitation": "Academic Council records, attribution and sustained implementation outcomes. Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes. Retain correspondence privately; policy influence or endorsement not established.",
           "corroborated": false,
           "scope": "Not established",
           "impact": "Documented activity or output",
@@ -1403,8 +1261,8 @@ window.PORTFOLIO_CONFIG = {
         },
         "T4.2": {
           "score": 3,
-          "rationale": "University-wide education model provides a credible institutional advancement case.",
-          "limitation": "Sustained adoption and attributable impact beyond policy approval.",
+          "rationale": "University-wide education model provides a credible institutional advancement case. Supporting strand: SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case.",
+          "limitation": "Sustained adoption and attributable impact beyond policy approval. Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes.",
           "corroborated": false,
           "scope": "Not established",
           "impact": "Documented activity or output",
@@ -1413,87 +1271,10 @@ window.PORTFOLIO_CONFIG = {
         },
         "T4.3": {
           "score": 3,
-          "rationale": "Programme-team support and curriculum change guidance indicate leadership of colleagues.",
-          "limitation": "Mentoring records and colleague corroboration.",
+          "rationale": "Programme-team support and curriculum change guidance indicate leadership of colleagues. Supporting strand: SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case.",
+          "limitation": "Mentoring records and colleague corroboration. Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes.",
           "corroborated": false,
           "scope": "Not established",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        }
-      }
-    },
-    "E02": {
-      "family": "uem",
-      "source": "Publications #sf-025: Flexible Learning Pathways Essential (2022).",
-      "date": "2026-12-14",
-      "items": {
-        "PSF-V3": {
-          "score": 2,
-          "rationale": "Published flexible pathways discussion paper.",
-          "limitation": "Publication record and summary; not full-text or implementation evaluation.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "PSF-V4": {
-          "score": 3,
-          "rationale": "Connects curricular flexibility with institutional arrangements.",
-          "limitation": "Publication record and summary; not full-text or implementation evaluation.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "PSF-K5": {
-          "score": 2,
-          "rationale": "Addresses curriculum structures and requirements.",
-          "limitation": "Publication record and summary; not full-text or implementation evaluation.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "PSF-A1": {
-          "score": 2,
-          "rationale": "Proposes flexible curriculum design.",
-          "limitation": "Publication record and summary; not full-text or implementation evaluation.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "UKAT-I2": {
-          "score": 3,
-          "rationale": "Published work on flexible learning pathways directly informs knowledge of curricular options.",
-          "limitation": "Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "UKAT-C3": {
-          "score": 2,
-          "rationale": "Flexible pathway design informs the context for academic advising.",
-          "limitation": "Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "UKAT-P3": {
-          "score": 2,
-          "rationale": "Published educational discussion informs advising-related curriculum design.",
-          "limitation": "Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
           "impact": "Documented activity or output",
           "confidence": "Public portfolio description",
           "outcome": ""
@@ -1517,18 +1298,38 @@ window.PORTFOLIO_CONFIG = {
           "impact": "Documented activity or output",
           "confidence": "Public portfolio description",
           "outcome": ""
+        },
+        "P3.1": {
+          "score": 3,
+          "rationale": "SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case.",
+          "limitation": "Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        },
+        "T4.1": {
+          "score": 2,
+          "rationale": "Contributed a personal reflection to ministerial correspondence on flexible pathways and learner choice, informed by institutional implementation experience.",
+          "limitation": "Retain correspondence privately; policy influence or endorsement not established.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         }
       }
     },
     "E03": {
       "family": "ba-arts",
-      "source": "Academic advising #approach: BA Arts and advising lead.",
+      "source": "Academic advising #approach: BA Arts and advising lead.; TU Dublin official launch announcement; personal account of acknowledgement at event.; December 2026 professional activity account; supporting artefacts to be retained.; December 2026 professional activity account; supporting artefacts to be retained.; December 2026 professional activity account; supporting artefacts to be retained.; December 2026 professional activity account; supporting artefacts to be retained.",
       "date": "2026-12-14",
       "items": {
         "PSF-V1": {
-          "score": 2,
-          "rationale": "Personalised academic advising attends to individual interests.",
-          "limitation": "Student outcomes and equitable access need evaluation.",
+          "score": 3,
+          "rationale": "Developed a student-facing report and short film communicating semester evaluation findings in accessible formats.",
+          "limitation": "Verify distribution and student engagement; do not infer improved outcomes.",
           "corroborated": false,
           "scope": "Programme leadership",
           "impact": "Documented activity or output",
@@ -1546,14 +1347,14 @@ window.PORTFOLIO_CONFIG = {
           "outcome": ""
         },
         "PSF-V5": {
-          "score": 2,
-          "rationale": "Advising connects learners and programme colleagues.",
-          "limitation": "Student outcomes and equitable access need evaluation.",
+          "score": 3,
+          "rationale": "Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role. Supporting strand: Supported colleagues through professional dialogue and mentoring around academic advising practice.",
+          "limitation": "Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence. Retain anonymised activity records and evidence of changes to practice.",
           "corroborated": false,
           "scope": "Programme leadership",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
+          "confidence": "Documented source",
+          "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
         },
         "PSF-K2": {
           "score": 2,
@@ -1567,8 +1368,8 @@ window.PORTFOLIO_CONFIG = {
         },
         "PSF-A1": {
           "score": 3,
-          "rationale": "General education design within BA Arts.",
-          "limitation": "Student outcomes and equitable access need evaluation.",
+          "rationale": "General education design within BA Arts. Supporting strand: Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
+          "limitation": "Student outcomes and equitable access need evaluation. Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
           "corroborated": false,
           "scope": "Programme leadership",
           "impact": "Documented activity or output",
@@ -1577,8 +1378,8 @@ window.PORTFOLIO_CONFIG = {
         },
         "PSF-A4": {
           "score": 3,
-          "rationale": "Academic Advising Lead implements personalised pathway support.",
-          "limitation": "Student outcomes and equitable access need evaluation.",
+          "rationale": "Academic Advising Lead implements personalised pathway support. Supporting strand: Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role. Supporting strand: Developed a student-facing report and short film communicating semester evaluation findings in accessible formats.",
+          "limitation": "Student outcomes and equitable access need evaluation. Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence. Verify distribution and student engagement; do not infer improved outcomes.",
           "corroborated": false,
           "scope": "Direct educational practice",
           "impact": "Documented activity or output",
@@ -1597,8 +1398,8 @@ window.PORTFOLIO_CONFIG = {
         },
         "UKAT-C3": {
           "score": 3,
-          "rationale": "Structured exploration, informed choice and continuing support are documented approaches.",
-          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "rationale": "Structured exploration, informed choice and continuing support are documented approaches. Supporting strand: Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed. Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
           "corroborated": false,
           "scope": "Programme leadership",
           "impact": "Documented activity or output",
@@ -1637,8 +1438,8 @@ window.PORTFOLIO_CONFIG = {
         },
         "UKAT-I2": {
           "score": 3,
-          "rationale": "General education design and subject/pathway choices are core responsibilities.",
-          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "rationale": "General education design and subject/pathway choices are core responsibilities. Supporting strand: Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed. Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
           "corroborated": false,
           "scope": "Programme leadership",
           "impact": "Documented activity or output",
@@ -1687,8 +1488,8 @@ window.PORTFOLIO_CONFIG = {
         },
         "UKAT-P1": {
           "score": 3,
-          "rationale": "Learner interests and individual pathway needs inform advising.",
-          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "rationale": "Learner interests and individual pathway needs inform advising. Supporting strand: Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
+          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed. Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
           "corroborated": false,
           "scope": "Programme leadership",
           "impact": "Documented activity or output",
@@ -1706,9 +1507,9 @@ window.PORTFOLIO_CONFIG = {
           "outcome": ""
         },
         "UKAT-P4": {
-          "score": 2,
-          "rationale": "Continuing development of advising through reflection and feedback described.",
-          "limitation": "Public description of BA Arts and advising role; interaction quality, procedures and learner outcomes not independently reviewed.",
+          "score": 3,
+          "rationale": "Produced semester evaluation reports to inform the continuing development of academic advising and flexible pathways. Supporting strand: Submitted a scholarly paper on academic advising in December 2026. Supporting strand: Supported colleagues through professional dialogue and mentoring around academic advising practice.",
+          "limitation": "Retain dated reports and document resulting programme changes. Retain submission confirmation and manuscript; acceptance and publication not claimed. Retain anonymised activity records and evidence of changes to practice.",
           "corroborated": false,
           "scope": "Programme leadership",
           "impact": "Documented activity or output",
@@ -1737,10 +1538,140 @@ window.PORTFOLIO_CONFIG = {
         },
         "T3.5": {
           "score": 3,
-          "rationale": "Pathway protection and programme rules support equitable choice and curriculum standards.",
-          "limitation": "Programme rules, quality records and student outcomes.",
+          "rationale": "Pathway protection and programme rules support equitable choice and curriculum standards. Supporting strand: Produced semester evaluation reports to inform the continuing development of academic advising and flexible pathways. Supporting strand: Developed a student-facing report and short film communicating semester evaluation findings in accessible formats.",
+          "limitation": "Programme rules, quality records and student outcomes. Retain dated reports and document resulting programme changes. Verify distribution and student engagement; do not infer improved outcomes.",
           "corroborated": false,
           "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "P4.3": {
+          "score": 3,
+          "rationale": "Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
+          "limitation": "Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
+        },
+        "T4.2": {
+          "score": 3,
+          "rationale": "Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
+          "limitation": "Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
+        },
+        "T4.3": {
+          "score": 3,
+          "rationale": "Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role. Supporting strand: Supported colleagues through professional dialogue and mentoring around academic advising practice.",
+          "limitation": "Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence. Retain anonymised activity records and evidence of changes to practice.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
+        },
+        "S3.3": {
+          "score": 3,
+          "rationale": "Produced semester evaluation reports to inform the continuing development of academic advising and flexible pathways.",
+          "limitation": "Retain dated reports and document resulting programme changes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-K3": {
+          "score": 3,
+          "rationale": "Produced semester evaluation reports to inform the continuing development of academic advising and flexible pathways.",
+          "limitation": "Retain dated reports and document resulting programme changes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-K5": {
+          "score": 3,
+          "rationale": "Produced semester evaluation reports to inform the continuing development of academic advising and flexible pathways.",
+          "limitation": "Retain dated reports and document resulting programme changes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-A5": {
+          "score": 3,
+          "rationale": "Produced semester evaluation reports to inform the continuing development of academic advising and flexible pathways. Supporting strand: Submitted a scholarly paper on academic advising in December 2026. Supporting strand: Supported colleagues through professional dialogue and mentoring around academic advising practice.",
+          "limitation": "Retain dated reports and document resulting programme changes. Retain submission confirmation and manuscript; acceptance and publication not claimed. Retain anonymised activity records and evidence of changes to practice.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T1.6": {
+          "score": 3,
+          "rationale": "Developed a student-facing report and short film communicating semester evaluation findings in accessible formats.",
+          "limitation": "Verify distribution and student engagement; do not infer improved outcomes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-K4": {
+          "score": 3,
+          "rationale": "Developed a student-facing report and short film communicating semester evaluation findings in accessible formats.",
+          "limitation": "Verify distribution and student engagement; do not infer improved outcomes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S3.1": {
+          "score": 2,
+          "rationale": "Submitted a scholarly paper on academic advising in December 2026.",
+          "limitation": "Retain submission confirmation and manuscript; acceptance and publication not claimed.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-V3": {
+          "score": 2,
+          "rationale": "Submitted a scholarly paper on academic advising in December 2026.",
+          "limitation": "Retain submission confirmation and manuscript; acceptance and publication not claimed.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "P3.4": {
+          "score": 3,
+          "rationale": "Supported colleagues through professional dialogue and mentoring around academic advising practice.",
+          "limitation": "Retain anonymised activity records and evidence of changes to practice.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "P4.4": {
+          "score": 3,
+          "rationale": "Supported colleagues through professional dialogue and mentoring around academic advising practice.",
+          "limitation": "Retain anonymised activity records and evidence of changes to practice.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
           "impact": "Documented activity or output",
           "confidence": "Public portfolio description",
           "outcome": ""
@@ -1876,13 +1807,13 @@ window.PORTFOLIO_CONFIG = {
     },
     "E05": {
       "family": "cast",
-      "source": "Educational technology #cast: curriculum intelligence and applied reports.",
+      "source": "Educational technology #cast: curriculum intelligence and applied reports.; December 2026 professional activity account; supporting artefacts to be retained.",
       "date": "2026-12-14",
       "items": {
         "PSF-V3": {
           "score": 3,
-          "rationale": "Structured evidence-informed curriculum review reports.",
-          "limitation": "Independent validation, use and improvements require corroboration.",
+          "rationale": "Structured evidence-informed curriculum review reports. Supporting strand: Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
+          "limitation": "Independent validation, use and improvements require corroboration. Document independent adoption and resulting educational changes; availability alone does not establish impact.",
           "corroborated": false,
           "scope": "Programme leadership",
           "impact": "Documented activity or output",
@@ -1901,8 +1832,8 @@ window.PORTFOLIO_CONFIG = {
         },
         "PSF-K4": {
           "score": 3,
-          "rationale": "Digital curriculum intelligence supports programme-team judgement.",
-          "limitation": "Independent validation, use and improvements require corroboration.",
+          "rationale": "Digital curriculum intelligence supports programme-team judgement. Supporting strand: Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
+          "limitation": "Independent validation, use and improvements require corroboration. Document independent adoption and resulting educational changes; availability alone does not establish impact.",
           "corroborated": false,
           "scope": "Programme leadership",
           "impact": "Documented activity or output",
@@ -1911,8 +1842,8 @@ window.PORTFOLIO_CONFIG = {
         },
         "PSF-K5": {
           "score": 3,
-          "rationale": "Alignment and coherence analysis support programme enhancement.",
-          "limitation": "Independent validation, use and improvements require corroboration.",
+          "rationale": "Alignment and coherence analysis support programme enhancement. Supporting strand: Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
+          "limitation": "Independent validation, use and improvements require corroboration. Document independent adoption and resulting educational changes; availability alone does not establish impact.",
           "corroborated": false,
           "scope": "Programme leadership",
           "impact": "Documented activity or output",
@@ -1965,6 +1896,56 @@ window.PORTFOLIO_CONFIG = {
           "limitation": "Evidence of implemented improvements across contexts.",
           "corroborated": false,
           "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S3.4": {
+          "score": 3,
+          "rationale": "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
+          "limitation": "Document independent adoption and resulting educational changes; availability alone does not establish impact.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S2.4": {
+          "score": 3,
+          "rationale": "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
+          "limitation": "Document independent adoption and resulting educational changes; availability alone does not establish impact.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S4.2": {
+          "score": 3,
+          "rationale": "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
+          "limitation": "Document independent adoption and resulting educational changes; availability alone does not establish impact.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T4.2": {
+          "score": 3,
+          "rationale": "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
+          "limitation": "Document independent adoption and resulting educational changes; availability alone does not establish impact.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-V5": {
+          "score": 3,
+          "rationale": "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
+          "limitation": "Document independent adoption and resulting educational changes; availability alone does not establish impact.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
           "impact": "Documented activity or output",
           "confidence": "Public portfolio description",
           "outcome": ""
@@ -2100,7 +2081,7 @@ window.PORTFOLIO_CONFIG = {
     },
     "E07": {
       "family": "teaching",
-      "source": "Teaching practice #design and #experience; teaching and scholarship #educational-practice.",
+      "source": "Teaching practice #design and #experience; teaching and scholarship #educational-practice.; 2025 SFHEA and SL1 applications; ResearchGate annual citation exports dated 18 December 2026 where applicable.",
       "date": "2026-12-14",
       "items": {
         "PSF-V1": {
@@ -2144,13 +2125,13 @@ window.PORTFOLIO_CONFIG = {
           "outcome": ""
         },
         "PSF-K3": {
-          "score": 2,
-          "rationale": "Student reflection and mid-module feedback inform practice.",
-          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "score": 3,
+          "rationale": "The 2021 pedagogy of care paper received 26 ResearchGate citation records across 2022–2026 (1, 8, 7, 6, 4 respectively). Citing literature spans engineering, geoscience, biology, medicine, dentistry, political economy and language education. The 2025 SL1 application reports nearly 10% improvement in progression and adoption by three additional academics.",
+          "limitation": "Check original evaluation and deduplicate citing versions; citations demonstrate scholarly engagement, not necessarily adoption.",
           "corroborated": false,
-          "scope": "Direct educational practice",
+          "scope": "Sector / international influence",
           "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
+          "confidence": "Documented source",
           "outcome": ""
         },
         "PSF-K4": {
@@ -2185,8 +2166,8 @@ window.PORTFOLIO_CONFIG = {
         },
         "PSF-A3": {
           "score": 3,
-          "rationale": "Assessment co-design, audio feedback and mid-module feedback documented.",
-          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed.",
+          "rationale": "Assessment co-design, audio feedback and mid-module feedback documented. Supporting strand: The 2021 pedagogy of care paper received 26 ResearchGate citation records across 2022–2026 (1, 8, 7, 6, 4 respectively). Citing literature spans engineering, geoscience, biology, medicine, dentistry, political economy and language education. The 2025 SL1 application reports nearly 10% improvement in progression and adoption by three additional academics.",
+          "limitation": "Selected learner reflections illustrative; original assessment artefacts and representative outcomes needed. Check original evaluation and deduplicate citing versions; citations demonstrate scholarly engagement, not necessarily adoption.",
           "corroborated": false,
           "scope": "Direct educational practice",
           "impact": "Documented activity or output",
@@ -2341,6 +2322,46 @@ window.PORTFOLIO_CONFIG = {
           "scope": "Not established",
           "impact": "Documented activity or output",
           "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S3.1": {
+          "score": 3,
+          "rationale": "The 2021 pedagogy of care paper received 26 ResearchGate citation records across 2022–2026 (1, 8, 7, 6, 4 respectively). Citing literature spans engineering, geoscience, biology, medicine, dentistry, political economy and language education. The 2025 SL1 application reports nearly 10% improvement in progression and adoption by three additional academics.",
+          "limitation": "Check original evaluation and deduplicate citing versions; citations demonstrate scholarly engagement, not necessarily adoption.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        },
+        "S4.1": {
+          "score": 3,
+          "rationale": "The 2021 pedagogy of care paper received 26 ResearchGate citation records across 2022–2026 (1, 8, 7, 6, 4 respectively). Citing literature spans engineering, geoscience, biology, medicine, dentistry, political economy and language education. The 2025 SL1 application reports nearly 10% improvement in progression and adoption by three additional academics.",
+          "limitation": "Check original evaluation and deduplicate citing versions; citations demonstrate scholarly engagement, not necessarily adoption.",
+          "corroborated": true,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        },
+        "T4.2": {
+          "score": 3,
+          "rationale": "The 2021 pedagogy of care paper received 26 ResearchGate citation records across 2022–2026 (1, 8, 7, 6, 4 respectively). Citing literature spans engineering, geoscience, biology, medicine, dentistry, political economy and language education. The 2025 SL1 application reports nearly 10% improvement in progression and adoption by three additional academics.",
+          "limitation": "Check original evaluation and deduplicate citing versions; citations demonstrate scholarly engagement, not necessarily adoption.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        },
+        "PSF-V3": {
+          "score": 3,
+          "rationale": "The 2021 pedagogy of care paper received 26 ResearchGate citation records across 2022–2026 (1, 8, 7, 6, 4 respectively). Citing literature spans engineering, geoscience, biology, medicine, dentistry, political economy and language education. The 2025 SL1 application reports nearly 10% improvement in progression and adoption by three additional academics.",
+          "limitation": "Check original evaluation and deduplicate citing versions; citations demonstrate scholarly engagement, not necessarily adoption.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
           "outcome": ""
         }
       }
@@ -2578,7 +2599,7 @@ window.PORTFOLIO_CONFIG = {
     },
     "E11": {
       "family": "professional",
-      "source": "Professional journey and teaching scholarship: SFHEA and teaching across disciplines.",
+      "source": "Professional journey and teaching scholarship: SFHEA and teaching across disciplines.; SL1 application and/or December 2026 RPL portfolio; self-reported summary, original held privately.",
       "date": "2026-12-14",
       "items": {
         "PSF-V5": {
@@ -2603,8 +2624,8 @@ window.PORTFOLIO_CONFIG = {
         },
         "P1.2": {
           "score": 3,
-          "rationale": "Professional learning and existing recognition indicate sustained pedagogical development.",
-          "limitation": "CPD log and qualification records.",
+          "rationale": "Professional learning and existing recognition indicate sustained pedagogical development. Supporting strand: Student-nominated National Teaching Hero Award (2021), Senior Fellowship (2025), postgraduate educational study and ongoing professional learning.",
+          "limitation": "CPD log and qualification records. Recover award and qualification records; verify equivalence of postgraduate study to specific NPRF qualification examples.",
           "corroborated": false,
           "scope": "Not established",
           "impact": "Documented activity or output",
@@ -2613,12 +2634,32 @@ window.PORTFOLIO_CONFIG = {
         },
         "S2.1": {
           "score": 3,
-          "rationale": "Professional learning and teaching across disciplines support sustained CPD.",
-          "limitation": "Dated CPD record and application to practice.",
+          "rationale": "Professional learning and teaching across disciplines support sustained CPD. Supporting strand: Student-nominated National Teaching Hero Award (2021), Senior Fellowship (2025), postgraduate educational study and ongoing professional learning.",
+          "limitation": "Dated CPD record and application to practice. Recover award and qualification records; verify equivalence of postgraduate study to specific NPRF qualification examples.",
           "corroborated": false,
           "scope": "Not established",
           "impact": "Documented activity or output",
           "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "P2.1": {
+          "score": 3,
+          "rationale": "Student-nominated National Teaching Hero Award (2021), Senior Fellowship (2025), postgraduate educational study and ongoing professional learning.",
+          "limitation": "Recover award and qualification records; verify equivalence of postgraduate study to specific NPRF qualification examples.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        },
+        "P3.3": {
+          "score": 2,
+          "rationale": "Student-nominated National Teaching Hero Award (2021), Senior Fellowship (2025), postgraduate educational study and ongoing professional learning.",
+          "limitation": "Recover award and qualification records; verify equivalence of postgraduate study to specific NPRF qualification examples.",
+          "corroborated": false,
+          "scope": "Direct educational practice",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
           "outcome": ""
         }
       }
@@ -3159,110 +3200,6 @@ window.PORTFOLIO_CONFIG = {
         }
       }
     },
-    "E020": {
-      "family": "uem",
-      "source": "SL1 application and/or December 2026 RPL portfolio; self-reported summary, original held privately.",
-      "date": "2026-12-18",
-      "items": {
-        "P3.1": {
-          "score": 3,
-          "rationale": "SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case.",
-          "limitation": "Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        },
-        "P4.3": {
-          "score": 3,
-          "rationale": "SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case.",
-          "limitation": "Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        },
-        "T4.2": {
-          "score": 3,
-          "rationale": "SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case.",
-          "limitation": "Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        },
-        "T4.3": {
-          "score": 3,
-          "rationale": "SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case.",
-          "limitation": "Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        },
-        "S3.4": {
-          "score": 3,
-          "rationale": "SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case.",
-          "limitation": "Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        }
-      }
-    },
-    "E022": {
-      "family": "professional-development",
-      "source": "SL1 application and/or December 2026 RPL portfolio; self-reported summary, original held privately.",
-      "date": "2026-12-18",
-      "items": {
-        "P1.2": {
-          "score": 3,
-          "rationale": "Student-nominated National Teaching Hero Award (2021), Senior Fellowship (2025), postgraduate educational study and ongoing professional learning.",
-          "limitation": "Recover award and qualification records; verify equivalence of postgraduate study to specific NPRF qualification examples.",
-          "corroborated": false,
-          "scope": "Direct educational practice",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        },
-        "P2.1": {
-          "score": 3,
-          "rationale": "Student-nominated National Teaching Hero Award (2021), Senior Fellowship (2025), postgraduate educational study and ongoing professional learning.",
-          "limitation": "Recover award and qualification records; verify equivalence of postgraduate study to specific NPRF qualification examples.",
-          "corroborated": false,
-          "scope": "Direct educational practice",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        },
-        "P3.3": {
-          "score": 2,
-          "rationale": "Student-nominated National Teaching Hero Award (2021), Senior Fellowship (2025), postgraduate educational study and ongoing professional learning.",
-          "limitation": "Recover award and qualification records; verify equivalence of postgraduate study to specific NPRF qualification examples.",
-          "corroborated": false,
-          "scope": "Direct educational practice",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        },
-        "S2.1": {
-          "score": 3,
-          "rationale": "Student-nominated National Teaching Hero Award (2021), Senior Fellowship (2025), postgraduate educational study and ongoing professional learning.",
-          "limitation": "Recover award and qualification records; verify equivalence of postgraduate study to specific NPRF qualification examples.",
-          "corroborated": false,
-          "scope": "Direct educational practice",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        }
-      }
-    },
     "E023": {
       "family": "apprenticeship",
       "source": "September 2026 professional CV; self-reported summary.",
@@ -3296,341 +3233,6 @@ window.PORTFOLIO_CONFIG = {
           "scope": "Sector / international influence",
           "impact": "Documented activity or output",
           "confidence": "Documented source",
-          "outcome": ""
-        }
-      }
-    },
-    "E024": {
-      "family": "ba-arts",
-      "source": "TU Dublin official launch announcement; personal account of acknowledgement at event.",
-      "date": "2026-12-18",
-      "items": {
-        "P4.3": {
-          "score": 3,
-          "rationale": "Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
-          "limitation": "Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
-        },
-        "T4.2": {
-          "score": 3,
-          "rationale": "Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
-          "limitation": "Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
-        },
-        "T4.3": {
-          "score": 3,
-          "rationale": "Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
-          "limitation": "Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
-        },
-        "PSF-A1": {
-          "score": 3,
-          "rationale": "Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
-          "limitation": "Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
-        },
-        "PSF-A4": {
-          "score": 3,
-          "rationale": "Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
-          "limitation": "Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
-        },
-        "PSF-V5": {
-          "score": 3,
-          "rationale": "Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
-          "limitation": "Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
-        },
-        "UKAT-C3": {
-          "score": 3,
-          "rationale": "Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
-          "limitation": "Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
-        },
-        "UKAT-I2": {
-          "score": 3,
-          "rationale": "Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
-          "limitation": "Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
-        },
-        "UKAT-P1": {
-          "score": 3,
-          "rationale": "Programme implementation and launch demonstrate the institutional enactment of flexible curriculum and personalised advising, with a documented Academic Advising Lead role.",
-          "limitation": "Official news confirms programme launch and advising model; individual verbal acknowledgement and sustained educational outcomes require separate evidence.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
-        }
-      }
-    },
-    "E025": {
-      "family": "ba-arts",
-      "source": "December 2026 professional activity account; supporting artefacts to be retained.",
-      "date": "2026-12-18",
-      "items": {
-        "S3.3": {
-          "score": 3,
-          "rationale": "Produced semester evaluation reports to inform the continuing development of academic advising and flexible pathways.",
-          "limitation": "Retain dated reports and document resulting programme changes.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "T3.5": {
-          "score": 3,
-          "rationale": "Produced semester evaluation reports to inform the continuing development of academic advising and flexible pathways.",
-          "limitation": "Retain dated reports and document resulting programme changes.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "PSF-K3": {
-          "score": 3,
-          "rationale": "Produced semester evaluation reports to inform the continuing development of academic advising and flexible pathways.",
-          "limitation": "Retain dated reports and document resulting programme changes.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "PSF-K5": {
-          "score": 3,
-          "rationale": "Produced semester evaluation reports to inform the continuing development of academic advising and flexible pathways.",
-          "limitation": "Retain dated reports and document resulting programme changes.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "PSF-A5": {
-          "score": 3,
-          "rationale": "Produced semester evaluation reports to inform the continuing development of academic advising and flexible pathways.",
-          "limitation": "Retain dated reports and document resulting programme changes.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "UKAT-P4": {
-          "score": 3,
-          "rationale": "Produced semester evaluation reports to inform the continuing development of academic advising and flexible pathways.",
-          "limitation": "Retain dated reports and document resulting programme changes.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        }
-      }
-    },
-    "E026": {
-      "family": "ba-arts",
-      "source": "December 2026 professional activity account; supporting artefacts to be retained.",
-      "date": "2026-12-18",
-      "items": {
-        "T1.6": {
-          "score": 3,
-          "rationale": "Developed a student-facing report and short film communicating semester evaluation findings in accessible formats.",
-          "limitation": "Verify distribution and student engagement; do not infer improved outcomes.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "T3.5": {
-          "score": 3,
-          "rationale": "Developed a student-facing report and short film communicating semester evaluation findings in accessible formats.",
-          "limitation": "Verify distribution and student engagement; do not infer improved outcomes.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "PSF-V1": {
-          "score": 3,
-          "rationale": "Developed a student-facing report and short film communicating semester evaluation findings in accessible formats.",
-          "limitation": "Verify distribution and student engagement; do not infer improved outcomes.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "PSF-K4": {
-          "score": 3,
-          "rationale": "Developed a student-facing report and short film communicating semester evaluation findings in accessible formats.",
-          "limitation": "Verify distribution and student engagement; do not infer improved outcomes.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "PSF-A4": {
-          "score": 3,
-          "rationale": "Developed a student-facing report and short film communicating semester evaluation findings in accessible formats.",
-          "limitation": "Verify distribution and student engagement; do not infer improved outcomes.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        }
-      }
-    },
-    "E027": {
-      "family": "advising-scholarship",
-      "source": "December 2026 professional activity account; supporting artefacts to be retained.",
-      "date": "2026-12-18",
-      "items": {
-        "S3.1": {
-          "score": 2,
-          "rationale": "Submitted a scholarly paper on academic advising in December 2026.",
-          "limitation": "Retain submission confirmation and manuscript; acceptance and publication not claimed.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "PSF-V3": {
-          "score": 2,
-          "rationale": "Submitted a scholarly paper on academic advising in December 2026.",
-          "limitation": "Retain submission confirmation and manuscript; acceptance and publication not claimed.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "PSF-A5": {
-          "score": 2,
-          "rationale": "Submitted a scholarly paper on academic advising in December 2026.",
-          "limitation": "Retain submission confirmation and manuscript; acceptance and publication not claimed.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "UKAT-P4": {
-          "score": 2,
-          "rationale": "Submitted a scholarly paper on academic advising in December 2026.",
-          "limitation": "Retain submission confirmation and manuscript; acceptance and publication not claimed.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        }
-      }
-    },
-    "E028": {
-      "family": "ba-arts",
-      "source": "December 2026 professional activity account; supporting artefacts to be retained.",
-      "date": "2026-12-18",
-      "items": {
-        "P3.4": {
-          "score": 3,
-          "rationale": "Supported colleagues through professional dialogue and mentoring around academic advising practice.",
-          "limitation": "Retain anonymised activity records and evidence of changes to practice.",
-          "corroborated": false,
-          "scope": "Influence on colleagues",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "P4.4": {
-          "score": 3,
-          "rationale": "Supported colleagues through professional dialogue and mentoring around academic advising practice.",
-          "limitation": "Retain anonymised activity records and evidence of changes to practice.",
-          "corroborated": false,
-          "scope": "Influence on colleagues",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "T4.3": {
-          "score": 3,
-          "rationale": "Supported colleagues through professional dialogue and mentoring around academic advising practice.",
-          "limitation": "Retain anonymised activity records and evidence of changes to practice.",
-          "corroborated": false,
-          "scope": "Influence on colleagues",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "PSF-V5": {
-          "score": 3,
-          "rationale": "Supported colleagues through professional dialogue and mentoring around academic advising practice.",
-          "limitation": "Retain anonymised activity records and evidence of changes to practice.",
-          "corroborated": false,
-          "scope": "Influence on colleagues",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "PSF-A5": {
-          "score": 3,
-          "rationale": "Supported colleagues through professional dialogue and mentoring around academic advising practice.",
-          "limitation": "Retain anonymised activity records and evidence of changes to practice.",
-          "corroborated": false,
-          "scope": "Influence on colleagues",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "UKAT-P4": {
-          "score": 3,
-          "rationale": "Supported colleagues through professional dialogue and mentoring around academic advising practice.",
-          "limitation": "Retain anonymised activity records and evidence of changes to practice.",
-          "corroborated": false,
-          "scope": "Influence on colleagues",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
           "outcome": ""
         }
       }
@@ -3676,130 +3278,6 @@ window.PORTFOLIO_CONFIG = {
           "limitation": "Retain proposal contribution and subsequent funding decision; development and funding success not claimed.",
           "corroborated": false,
           "scope": "Influence on colleagues",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        }
-      }
-    },
-    "E030": {
-      "family": "curriculum-intelligence",
-      "source": "December 2026 professional activity account; supporting artefacts to be retained.",
-      "date": "2026-12-18",
-      "items": {
-        "S3.4": {
-          "score": 3,
-          "rationale": "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
-          "limitation": "Document independent adoption and resulting educational changes; availability alone does not establish impact.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "S2.4": {
-          "score": 3,
-          "rationale": "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
-          "limitation": "Document independent adoption and resulting educational changes; availability alone does not establish impact.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "S4.2": {
-          "score": 3,
-          "rationale": "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
-          "limitation": "Document independent adoption and resulting educational changes; availability alone does not establish impact.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "T4.2": {
-          "score": 3,
-          "rationale": "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
-          "limitation": "Document independent adoption and resulting educational changes; availability alone does not establish impact.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "PSF-K4": {
-          "score": 3,
-          "rationale": "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
-          "limitation": "Document independent adoption and resulting educational changes; availability alone does not establish impact.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "PSF-K5": {
-          "score": 3,
-          "rationale": "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
-          "limitation": "Document independent adoption and resulting educational changes; availability alone does not establish impact.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "PSF-V3": {
-          "score": 3,
-          "rationale": "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
-          "limitation": "Document independent adoption and resulting educational changes; availability alone does not establish impact.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "PSF-V5": {
-          "score": 3,
-          "rationale": "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
-          "limitation": "Document independent adoption and resulting educational changes; availability alone does not establish impact.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        }
-      }
-    },
-    "E031": {
-      "family": "uem",
-      "source": "December 2026 professional activity account; supporting artefacts to be retained.",
-      "date": "2026-12-18",
-      "items": {
-        "P4.3": {
-          "score": 2,
-          "rationale": "Contributed a personal reflection to ministerial correspondence on flexible pathways and learner choice, informed by institutional implementation experience.",
-          "limitation": "Retain correspondence privately; policy influence or endorsement not established.",
-          "corroborated": false,
-          "scope": "Sector / international influence",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "T4.1": {
-          "score": 2,
-          "rationale": "Contributed a personal reflection to ministerial correspondence on flexible pathways and learner choice, informed by institutional implementation experience.",
-          "limitation": "Retain correspondence privately; policy influence or endorsement not established.",
-          "corroborated": false,
-          "scope": "Sector / international influence",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "PSF-V4": {
-          "score": 2,
-          "rationale": "Contributed a personal reflection to ministerial correspondence on flexible pathways and learner choice, informed by institutional implementation experience.",
-          "limitation": "Retain correspondence privately; policy influence or endorsement not established.",
-          "corroborated": false,
-          "scope": "Sector / international influence",
           "impact": "Documented activity or output",
           "confidence": "Public portfolio description",
           "outcome": ""
@@ -3902,130 +3380,6 @@ window.PORTFOLIO_CONFIG = {
           "outcome": ""
         }
       }
-    },
-    "E033": {
-      "family": "inclusive-practice",
-      "source": "2025 SFHEA and SL1 applications; ResearchGate annual citation exports dated 18 December 2026 where applicable.",
-      "date": "2026-12-18",
-      "items": {
-        "S3.1": {
-          "score": 3,
-          "rationale": "The 2021 pedagogy of care paper received 26 ResearchGate citation records across 2022–2026 (1, 8, 7, 6, 4 respectively). Citing literature spans engineering, geoscience, biology, medicine, dentistry, political economy and language education. The 2025 SL1 application reports nearly 10% improvement in progression and adoption by three additional academics.",
-          "limitation": "Check original evaluation and deduplicate citing versions; citations demonstrate scholarly engagement, not necessarily adoption.",
-          "corroborated": false,
-          "scope": "Sector / international influence",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        },
-        "S4.1": {
-          "score": 3,
-          "rationale": "The 2021 pedagogy of care paper received 26 ResearchGate citation records across 2022–2026 (1, 8, 7, 6, 4 respectively). Citing literature spans engineering, geoscience, biology, medicine, dentistry, political economy and language education. The 2025 SL1 application reports nearly 10% improvement in progression and adoption by three additional academics.",
-          "limitation": "Check original evaluation and deduplicate citing versions; citations demonstrate scholarly engagement, not necessarily adoption.",
-          "corroborated": true,
-          "scope": "Sector / international influence",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        },
-        "T4.2": {
-          "score": 3,
-          "rationale": "The 2021 pedagogy of care paper received 26 ResearchGate citation records across 2022–2026 (1, 8, 7, 6, 4 respectively). Citing literature spans engineering, geoscience, biology, medicine, dentistry, political economy and language education. The 2025 SL1 application reports nearly 10% improvement in progression and adoption by three additional academics.",
-          "limitation": "Check original evaluation and deduplicate citing versions; citations demonstrate scholarly engagement, not necessarily adoption.",
-          "corroborated": false,
-          "scope": "Sector / international influence",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        },
-        "PSF-V3": {
-          "score": 3,
-          "rationale": "The 2021 pedagogy of care paper received 26 ResearchGate citation records across 2022–2026 (1, 8, 7, 6, 4 respectively). Citing literature spans engineering, geoscience, biology, medicine, dentistry, political economy and language education. The 2025 SL1 application reports nearly 10% improvement in progression and adoption by three additional academics.",
-          "limitation": "Check original evaluation and deduplicate citing versions; citations demonstrate scholarly engagement, not necessarily adoption.",
-          "corroborated": false,
-          "scope": "Sector / international influence",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        },
-        "PSF-K3": {
-          "score": 3,
-          "rationale": "The 2021 pedagogy of care paper received 26 ResearchGate citation records across 2022–2026 (1, 8, 7, 6, 4 respectively). Citing literature spans engineering, geoscience, biology, medicine, dentistry, political economy and language education. The 2025 SL1 application reports nearly 10% improvement in progression and adoption by three additional academics.",
-          "limitation": "Check original evaluation and deduplicate citing versions; citations demonstrate scholarly engagement, not necessarily adoption.",
-          "corroborated": false,
-          "scope": "Sector / international influence",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        },
-        "PSF-A3": {
-          "score": 3,
-          "rationale": "The 2021 pedagogy of care paper received 26 ResearchGate citation records across 2022–2026 (1, 8, 7, 6, 4 respectively). Citing literature spans engineering, geoscience, biology, medicine, dentistry, political economy and language education. The 2025 SL1 application reports nearly 10% improvement in progression and adoption by three additional academics.",
-          "limitation": "Check original evaluation and deduplicate citing versions; citations demonstrate scholarly engagement, not necessarily adoption.",
-          "corroborated": false,
-          "scope": "Sector / international influence",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        }
-      }
-    },
-    "E034": {
-      "family": "handbook",
-      "source": "2025 SFHEA and SL1 applications; ResearchGate annual citation exports dated 18 December 2026 where applicable.",
-      "date": "2026-12-18",
-      "items": {
-        "S3.1": {
-          "score": 3,
-          "rationale": "ResearchGate annual reports document citations of international active learning collaboration, UDL peer learning, SDG community of practice, OPV and the Active Learning Handbook. These connect scholarship to sustained educational resource development.",
-          "limitation": "Verify citing contexts and distinguish external adoption from citation.",
-          "corroborated": false,
-          "scope": "Sector / international influence",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        },
-        "S4.1": {
-          "score": 3,
-          "rationale": "ResearchGate annual reports document citations of international active learning collaboration, UDL peer learning, SDG community of practice, OPV and the Active Learning Handbook. These connect scholarship to sustained educational resource development.",
-          "limitation": "Verify citing contexts and distinguish external adoption from citation.",
-          "corroborated": true,
-          "scope": "Sector / international influence",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        },
-        "S4.2": {
-          "score": 3,
-          "rationale": "ResearchGate annual reports document citations of international active learning collaboration, UDL peer learning, SDG community of practice, OPV and the Active Learning Handbook. These connect scholarship to sustained educational resource development.",
-          "limitation": "Verify citing contexts and distinguish external adoption from citation.",
-          "corroborated": false,
-          "scope": "Sector / international influence",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        },
-        "PSF-V3": {
-          "score": 3,
-          "rationale": "ResearchGate annual reports document citations of international active learning collaboration, UDL peer learning, SDG community of practice, OPV and the Active Learning Handbook. These connect scholarship to sustained educational resource development.",
-          "limitation": "Verify citing contexts and distinguish external adoption from citation.",
-          "corroborated": false,
-          "scope": "Sector / international influence",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        },
-        "PSF-V5": {
-          "score": 3,
-          "rationale": "ResearchGate annual reports document citations of international active learning collaboration, UDL peer learning, SDG community of practice, OPV and the Active Learning Handbook. These connect scholarship to sustained educational resource development.",
-          "limitation": "Verify citing contexts and distinguish external adoption from citation.",
-          "corroborated": false,
-          "scope": "Sector / international influence",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        }
-      }
     }
   },
   "scoring": {
@@ -4092,6 +3446,10 @@ window.PORTFOLIO_CONFIG = {
       [
         "Sustainability and open educational practice — associated scholarship",
         "https://shaunferns.github.io/publications.html#theme-sustainability"
+      ],
+      [
+        "ResearchGate publication profile",
+        "https://www.researchgate.net/profile/Shaun-Ferns"
       ]
     ],
     "E015": [
@@ -4114,92 +3472,16 @@ window.PORTFOLIO_CONFIG = {
       [
         "Sustainability and open educational practice — associated scholarship",
         "https://shaunferns.github.io/publications.html#theme-sustainability"
-      ]
-    ],
-    "E024": [
-      [
-        "TU Dublin official launch announcement",
-        "https://www.tudublin.ie/explore/news/innovative-arts-degree-launched-at-tu-dublin-by-minister-james-lawless.php"
       ],
       [
-        "Academic advising portfolio",
-        "https://shaunferns.github.io/academic-advising.html#arts-launch"
-      ],
-      [
-        "Flexible curriculum and learner choice — associated scholarship",
-        "https://shaunferns.github.io/publications.html#theme-flex"
-      ],
-      [
-        "Academic advising and learner agency — associated scholarship",
-        "https://shaunferns.github.io/publications.html#theme-advising"
-      ]
-    ],
-    "E025": [
-      [
-        "BA Arts semester evaluation",
-        "https://shaunferns.github.io/academic-advising.html#semester-evaluation"
-      ],
-      [
-        "Academic advising and learner agency — associated scholarship",
-        "https://shaunferns.github.io/publications.html#theme-advising"
-      ],
-      [
-        "Inclusive education and student partnership — associated scholarship",
-        "https://shaunferns.github.io/publications.html#theme-inclusion"
-      ]
-    ],
-    "E026": [
-      [
-        "Student-facing evaluation report and film",
-        "https://shaunferns.github.io/academic-advising.html#student-communication"
-      ],
-      [
-        "Academic advising and learner agency — associated scholarship",
-        "https://shaunferns.github.io/publications.html#theme-advising"
-      ],
-      [
-        "Inclusive education and student partnership — associated scholarship",
-        "https://shaunferns.github.io/publications.html#theme-inclusion"
-      ]
-    ],
-    "E027": [
-      [
-        "Academic advising scholarly paper submission",
-        "https://shaunferns.github.io/academic-advising.html#advising-scholarship"
-      ],
-      [
-        "Academic advising and learner agency — associated scholarship",
-        "https://shaunferns.github.io/publications.html#theme-advising"
-      ]
-    ],
-    "E028": [
-      [
-        "Academic adviser mentoring and development",
-        "https://shaunferns.github.io/academic-advising.html#adviser-development"
-      ],
-      [
-        "Academic advising and learner agency — associated scholarship",
-        "https://shaunferns.github.io/publications.html#theme-advising"
-      ],
-      [
-        "Developing the practice of others — associated scholarship",
-        "https://shaunferns.github.io/publications.html#theme-development"
+        "ResearchGate publication profile",
+        "https://www.researchgate.net/profile/Shaun-Ferns"
       ]
     ],
     "E029": [
       [
         "AI-supported bioscience learning game consultation",
         "https://shaunferns.github.io/educational-technology.html#bio-ai"
-      ],
-      [
-        "Educational innovation and digital pedagogy — associated scholarship",
-        "https://shaunferns.github.io/publications.html#theme-digital"
-      ]
-    ],
-    "E030": [
-      [
-        "Lionsa curriculum intelligence and educational design suite",
-        "https://shaunferns.github.io/lionsa/"
       ],
       [
         "Educational innovation and digital pedagogy — associated scholarship",
@@ -4216,33 +3498,27 @@ window.PORTFOLIO_CONFIG = {
         "https://shaunferns.github.io/publications.html#theme-development"
       ]
     ],
-    "E033": [
-      [
-        "Ungrading scholarship and cross-disciplinary influence",
-        "https://www.researchgate.net/profile/Shaun-Ferns"
-      ],
-      [
-        "Inclusive education and student partnership — associated scholarship",
-        "https://shaunferns.github.io/publications.html#theme-inclusion"
-      ]
-    ],
-    "E034": [
-      [
-        "Scholarly reach of active learning, UDL and sustainability resources",
-        "https://www.researchgate.net/profile/Shaun-Ferns"
-      ],
-      [
-        "Sustainability and open educational practice — associated scholarship",
-        "https://shaunferns.github.io/publications.html#theme-sustainability"
-      ]
-    ],
     "E01": [
       [
         "Flexible curriculum and learner choice — associated scholarship",
         "https://shaunferns.github.io/publications.html#theme-flex"
-      ]
-    ],
-    "E02": [
+      ],
+      [
+        "Flexible curriculum and learner choice — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-flex"
+      ],
+      [
+        "Flexible learning pathways and curriculum scholarship",
+        "publications.html#sf-025"
+      ],
+      [
+        "Flexible curriculum and learner choice — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-flex"
+      ],
+      [
+        "Developing the practice of others — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-development"
+      ],
       [
         "Flexible curriculum and learner choice — associated scholarship",
         "https://shaunferns.github.io/publications.html#theme-flex"
@@ -4256,25 +3532,85 @@ window.PORTFOLIO_CONFIG = {
       [
         "Academic advising and learner agency — associated scholarship",
         "https://shaunferns.github.io/publications.html#theme-advising"
-      ]
-    ],
-    "E13": [
+      ],
       [
-        "Flexible curriculum and learner choice — associated scholarship",
-        "https://shaunferns.github.io/publications.html#theme-flex"
-      ]
-    ],
-    "E020": [
+        "TU Dublin official launch announcement",
+        "https://www.tudublin.ie/explore/news/innovative-arts-degree-launched-at-tu-dublin-by-minister-james-lawless.php"
+      ],
+      [
+        "Academic advising portfolio",
+        "https://shaunferns.github.io/academic-advising.html#arts-launch"
+      ],
       [
         "Flexible curriculum and learner choice — associated scholarship",
         "https://shaunferns.github.io/publications.html#theme-flex"
       ],
       [
+        "Academic advising and learner agency — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-advising"
+      ],
+      [
+        "BA Arts semester evaluation",
+        "https://shaunferns.github.io/academic-advising.html#semester-evaluation"
+      ],
+      [
+        "Academic advising and learner agency — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-advising"
+      ],
+      [
+        "Inclusive education and student partnership — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-inclusion"
+      ],
+      [
+        "BA Arts semester evaluation",
+        "academic-advising.html#semester-evaluation"
+      ],
+      [
+        "Student-facing evaluation report and film",
+        "https://shaunferns.github.io/academic-advising.html#student-communication"
+      ],
+      [
+        "Academic advising and learner agency — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-advising"
+      ],
+      [
+        "Inclusive education and student partnership — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-inclusion"
+      ],
+      [
+        "Student-facing evaluation report and film",
+        "academic-advising.html#student-communication"
+      ],
+      [
+        "Academic advising scholarly paper submission",
+        "https://shaunferns.github.io/academic-advising.html#advising-scholarship"
+      ],
+      [
+        "Academic advising and learner agency — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-advising"
+      ],
+      [
+        "Academic advising scholarly paper submission",
+        "academic-advising.html#advising-scholarship"
+      ],
+      [
+        "Academic adviser mentoring and development",
+        "https://shaunferns.github.io/academic-advising.html#adviser-development"
+      ],
+      [
+        "Academic advising and learner agency — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-advising"
+      ],
+      [
         "Developing the practice of others — associated scholarship",
         "https://shaunferns.github.io/publications.html#theme-development"
+      ],
+      [
+        "Academic adviser mentoring and development",
+        "academic-advising.html#adviser-development"
       ]
     ],
-    "E031": [
+    "E13": [
       [
         "Flexible curriculum and learner choice — associated scholarship",
         "https://shaunferns.github.io/publications.html#theme-flex"
@@ -4290,6 +3626,18 @@ window.PORTFOLIO_CONFIG = {
       [
         "Educational innovation and digital pedagogy — associated scholarship",
         "https://shaunferns.github.io/publications.html#theme-digital"
+      ],
+      [
+        "Lionsa curriculum intelligence and educational design suite",
+        "https://shaunferns.github.io/lionsa/"
+      ],
+      [
+        "Educational innovation and digital pedagogy — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-digital"
+      ],
+      [
+        "Lionsa curriculum intelligence and educational design suite",
+        "https://shaunferns.github.io/lionsa/"
       ]
     ],
     "E09": [
@@ -4338,12 +3686,28 @@ window.PORTFOLIO_CONFIG = {
       [
         "Inclusive education and student partnership — associated scholarship",
         "https://shaunferns.github.io/publications.html#theme-inclusion"
+      ],
+      [
+        "Ungrading scholarship and cross-disciplinary influence",
+        "https://www.researchgate.net/profile/Shaun-Ferns"
+      ],
+      [
+        "Inclusive education and student partnership — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-inclusion"
+      ],
+      [
+        "Ungrading scholarship and cross-disciplinary influence",
+        "https://www.researchgate.net/profile/Shaun-Ferns"
       ]
     ],
     "E08": [
       [
         "Inclusive education and student partnership — associated scholarship",
         "https://shaunferns.github.io/publications.html#theme-inclusion"
+      ],
+      [
+        "ResearchGate publication profile",
+        "https://www.researchgate.net/profile/Shaun-Ferns"
       ]
     ]
   },
