@@ -6,3 +6,18 @@ ul.notice{padding-left:30px}
 
 /* Modh Edition 3 — source-driven profile and print comparisons */
 [hidden]{display:none!important}.modh-evidence{border-top:4px solid var(--teal)}.modh-widebar{grid-template-columns:minmax(125px,175px) minmax(40px,1fr) 56px}.modh-heat{min-width:780px}.modh-heat td.candidate{background:#dcefeb;color:#17554f;font-weight:650}.modh-cues{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}.cue-group{min-width:0;background:#f4f8f8;border:1px solid var(--line);border-radius:8px;padding:12px}.cue-group details{border-top:1px solid var(--line);padding:8px 0;overflow-wrap:anywhere}.cue-group details p{font-size:.87rem;white-space:pre-wrap;margin:8px 0}.modh-source{white-space:pre-wrap;overflow-wrap:anywhere}.modh-ack{background:#f4f8f8;border:1px solid var(--line);border-radius:8px;padding:12px;margin:12px 0}.modh-ack label{padding:4px 0}.modh-radars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.modh-radars>div{border:1px solid var(--line);border-radius:8px;padding:8px;text-align:center}.modh-radars h3{margin:0;font-size:.9rem}.modh-radars svg{width:100%;height:auto}.modh-evidence>.layout{grid-template-columns:repeat(2,minmax(0,1fr))}#shared{display:flex;flex-wrap:wrap;gap:12px;align-items:end}#shared label{flex:1 1 300px}#shared p{flex:1 1 260px;margin:0}#main>div#app>h1{font-size:1.55rem}header.lionsa-legacy-nav nav button{color:var(--ink)}header.lionsa-legacy-nav nav button[aria-current=page]{background:var(--teal);color:white}@media(max-width:850px){.modh-evidence>.layout,.modh-cues{grid-template-columns:1fr}}@media print{body{print-color-adjust:exact;-webkit-print-color-adjust:exact}.modh-evidence>.layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.modh-radars{grid-template-columns:repeat(4,minmax(0,1fr))}.modh-radars svg{max-height:140px}.modh-heat{min-width:0;font-size:8pt}.modh-heat th,.modh-heat td{padding:3px}.modh-heat button,.modh-evidence button,.review-guide,.modh-ack{display:none!important}.review-sidebar{max-height:none;overflow:visible}.modh-cues{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Edition 3.1: each review section and its guidance share a single aligned row. */
+.modh-review-layout,.modh-paired-form{display:block;min-width:0}
+.modh-review-heading{margin-bottom:18px}
+.modh-review-pair{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:18px;align-items:start;margin-bottom:18px}
+.modh-review-pair>fieldset{min-width:0;margin:0;background:white;padding:18px;border:1px solid var(--line);border-radius:12px}
+.modh-paired-guidance{box-sizing:border-box;min-width:0;align-self:start;margin:0;padding:16px 18px;background:color-mix(in srgb,var(--lionsa-accent,#087b78) 7%,white);border:1px solid var(--line);border-left:4px solid var(--lionsa-accent,#087b78);border-radius:10px}
+.modh-paired-guidance h3{margin:0 0 7px;font-size:1rem}
+.modh-paired-guidance p{margin:0;font-size:.92rem;line-height:1.55;overflow-wrap:anywhere}
+.modh-review-pair [data-help="context"] .field:has(select[data-path="learnerMix"]){grid-column:1/-1}
+.modh-review-comparison{margin-top:24px}
+.modh-review-comparison .modh-radars{grid-template-columns:repeat(4,minmax(0,1fr))}
+.modh-review-comparison .modh-radars svg{max-height:210px}
+@media(max-width:850px){.modh-review-pair{grid-template-columns:minmax(0,1fr);gap:8px}.modh-review-comparison .modh-radars{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{.modh-review-pair{display:block;break-inside:avoid}.modh-paired-guidance{display:none!important}.modh-review-comparison .modh-radars{grid-template-columns:repeat(4,minmax(0,1fr))}.modh-review-comparison .modh-radars svg{max-height:140px}}
