@@ -1,5 +1,5 @@
 window.PORTFOLIO_CONFIG = {
-  "version": "0.8.7",
+  "version": "0.8.8",
   "frameworks": [
     {
       "id": "nprf-2026",
@@ -1005,6 +1005,98 @@ window.PORTFOLIO_CONFIG = {
         "UKAT-P1"
       ],
       "Official ministerial launch on 10 December 2026 recognised the programme's flexible curriculum and dedicated academic advising. Shaun reports acknowledgement of his contribution during the event. Retain the launch recording or programme for direct corroboration of that acknowledgement."
+    ],
+    [
+      "E025",
+      "BA Arts semester evaluation",
+      "academic-advising.html#semester-evaluation",
+      [
+        "S3.3",
+        "T3.5",
+        "PSF-K3",
+        "PSF-K5",
+        "PSF-A5",
+        "UKAT-P4"
+      ],
+      "Produced semester evaluation reports to inform the continuing development of academic advising and flexible pathways. Retain dated reports and document resulting programme changes."
+    ],
+    [
+      "E026",
+      "Student-facing evaluation report and film",
+      "academic-advising.html#student-communication",
+      [
+        "T1.6",
+        "T3.5",
+        "PSF-V1",
+        "PSF-K4",
+        "PSF-A4"
+      ],
+      "Developed a student-facing report and short film communicating semester evaluation findings in accessible formats. Verify distribution and student engagement; do not infer improved outcomes."
+    ],
+    [
+      "E027",
+      "Academic advising scholarly paper submission",
+      "academic-advising.html#advising-scholarship",
+      [
+        "S3.1",
+        "PSF-V3",
+        "PSF-A5",
+        "UKAT-P4"
+      ],
+      "Submitted a scholarly paper on academic advising in December 2026. Retain submission confirmation and manuscript; acceptance and publication not claimed."
+    ],
+    [
+      "E028",
+      "Academic adviser mentoring and development",
+      "academic-advising.html#adviser-development",
+      [
+        "P3.4",
+        "P4.4",
+        "T4.3",
+        "PSF-V5",
+        "PSF-A5",
+        "UKAT-P4"
+      ],
+      "Supported colleagues through professional dialogue and mentoring around academic advising practice. Retain anonymised activity records and evidence of changes to practice."
+    ],
+    [
+      "E029",
+      "AI-supported bioscience learning game consultation",
+      "educational-technology.html#bio-ai",
+      [
+        "S3.2",
+        "T4.4",
+        "PSF-K4",
+        "PSF-V5"
+      ],
+      "Advised colleagues on pedagogical design, generative AI integration and feasibility of a proposed bioscience learning game, supporting preparation of a funding proposal. Retain proposal contribution and subsequent funding decision; development and funding success not claimed."
+    ],
+    [
+      "E030",
+      "Lionsa curriculum intelligence and educational design suite",
+      "https://shaunferns.github.io/lionsa/",
+      [
+        "S3.4",
+        "S2.4",
+        "S4.2",
+        "T4.2",
+        "PSF-K4",
+        "PSF-K5",
+        "PSF-V3",
+        "PSF-V5"
+      ],
+      "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators. Document independent adoption and resulting educational changes; availability alone does not establish impact."
+    ],
+    [
+      "E031",
+      "National policy dialogue on flexible pathways",
+      "",
+      [
+        "P4.3",
+        "T4.1",
+        "PSF-V4"
+      ],
+      "Contributed a personal reflection to ministerial correspondence on flexible pathways and learner choice, informed by institutional implementation experience. Retain correspondence privately; policy influence or endorsement not established."
     ]
   ],
   "evidenceEvaluations": {
@@ -3295,6 +3387,415 @@ window.PORTFOLIO_CONFIG = {
           "outcome": "First cohort commenced September 2026; official launch 10 December 2026."
         }
       }
+    },
+    "E025": {
+      "family": "ba-arts",
+      "source": "December 2026 professional activity account; supporting artefacts to be retained.",
+      "date": "2026-12-18",
+      "items": {
+        "S3.3": {
+          "score": 3,
+          "rationale": "Produced semester evaluation reports to inform the continuing development of academic advising and flexible pathways.",
+          "limitation": "Retain dated reports and document resulting programme changes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T3.5": {
+          "score": 3,
+          "rationale": "Produced semester evaluation reports to inform the continuing development of academic advising and flexible pathways.",
+          "limitation": "Retain dated reports and document resulting programme changes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-K3": {
+          "score": 3,
+          "rationale": "Produced semester evaluation reports to inform the continuing development of academic advising and flexible pathways.",
+          "limitation": "Retain dated reports and document resulting programme changes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-K5": {
+          "score": 3,
+          "rationale": "Produced semester evaluation reports to inform the continuing development of academic advising and flexible pathways.",
+          "limitation": "Retain dated reports and document resulting programme changes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-A5": {
+          "score": 3,
+          "rationale": "Produced semester evaluation reports to inform the continuing development of academic advising and flexible pathways.",
+          "limitation": "Retain dated reports and document resulting programme changes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "UKAT-P4": {
+          "score": 3,
+          "rationale": "Produced semester evaluation reports to inform the continuing development of academic advising and flexible pathways.",
+          "limitation": "Retain dated reports and document resulting programme changes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E026": {
+      "family": "ba-arts",
+      "source": "December 2026 professional activity account; supporting artefacts to be retained.",
+      "date": "2026-12-18",
+      "items": {
+        "T1.6": {
+          "score": 3,
+          "rationale": "Developed a student-facing report and short film communicating semester evaluation findings in accessible formats.",
+          "limitation": "Verify distribution and student engagement; do not infer improved outcomes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T3.5": {
+          "score": 3,
+          "rationale": "Developed a student-facing report and short film communicating semester evaluation findings in accessible formats.",
+          "limitation": "Verify distribution and student engagement; do not infer improved outcomes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-V1": {
+          "score": 3,
+          "rationale": "Developed a student-facing report and short film communicating semester evaluation findings in accessible formats.",
+          "limitation": "Verify distribution and student engagement; do not infer improved outcomes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-K4": {
+          "score": 3,
+          "rationale": "Developed a student-facing report and short film communicating semester evaluation findings in accessible formats.",
+          "limitation": "Verify distribution and student engagement; do not infer improved outcomes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-A4": {
+          "score": 3,
+          "rationale": "Developed a student-facing report and short film communicating semester evaluation findings in accessible formats.",
+          "limitation": "Verify distribution and student engagement; do not infer improved outcomes.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E027": {
+      "family": "advising-scholarship",
+      "source": "December 2026 professional activity account; supporting artefacts to be retained.",
+      "date": "2026-12-18",
+      "items": {
+        "S3.1": {
+          "score": 2,
+          "rationale": "Submitted a scholarly paper on academic advising in December 2026.",
+          "limitation": "Retain submission confirmation and manuscript; acceptance and publication not claimed.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-V3": {
+          "score": 2,
+          "rationale": "Submitted a scholarly paper on academic advising in December 2026.",
+          "limitation": "Retain submission confirmation and manuscript; acceptance and publication not claimed.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-A5": {
+          "score": 2,
+          "rationale": "Submitted a scholarly paper on academic advising in December 2026.",
+          "limitation": "Retain submission confirmation and manuscript; acceptance and publication not claimed.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "UKAT-P4": {
+          "score": 2,
+          "rationale": "Submitted a scholarly paper on academic advising in December 2026.",
+          "limitation": "Retain submission confirmation and manuscript; acceptance and publication not claimed.",
+          "corroborated": false,
+          "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E028": {
+      "family": "ba-arts",
+      "source": "December 2026 professional activity account; supporting artefacts to be retained.",
+      "date": "2026-12-18",
+      "items": {
+        "P3.4": {
+          "score": 3,
+          "rationale": "Supported colleagues through professional dialogue and mentoring around academic advising practice.",
+          "limitation": "Retain anonymised activity records and evidence of changes to practice.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "P4.4": {
+          "score": 3,
+          "rationale": "Supported colleagues through professional dialogue and mentoring around academic advising practice.",
+          "limitation": "Retain anonymised activity records and evidence of changes to practice.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T4.3": {
+          "score": 3,
+          "rationale": "Supported colleagues through professional dialogue and mentoring around academic advising practice.",
+          "limitation": "Retain anonymised activity records and evidence of changes to practice.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-V5": {
+          "score": 3,
+          "rationale": "Supported colleagues through professional dialogue and mentoring around academic advising practice.",
+          "limitation": "Retain anonymised activity records and evidence of changes to practice.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-A5": {
+          "score": 3,
+          "rationale": "Supported colleagues through professional dialogue and mentoring around academic advising practice.",
+          "limitation": "Retain anonymised activity records and evidence of changes to practice.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "UKAT-P4": {
+          "score": 3,
+          "rationale": "Supported colleagues through professional dialogue and mentoring around academic advising practice.",
+          "limitation": "Retain anonymised activity records and evidence of changes to practice.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E029": {
+      "family": "bio-ai",
+      "source": "December 2026 professional activity account; supporting artefacts to be retained.",
+      "date": "2026-12-18",
+      "items": {
+        "S3.2": {
+          "score": 2,
+          "rationale": "Advised colleagues on pedagogical design, generative AI integration and feasibility of a proposed bioscience learning game, supporting preparation of a funding proposal.",
+          "limitation": "Retain proposal contribution and subsequent funding decision; development and funding success not claimed.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T4.4": {
+          "score": 2,
+          "rationale": "Advised colleagues on pedagogical design, generative AI integration and feasibility of a proposed bioscience learning game, supporting preparation of a funding proposal.",
+          "limitation": "Retain proposal contribution and subsequent funding decision; development and funding success not claimed.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-K4": {
+          "score": 2,
+          "rationale": "Advised colleagues on pedagogical design, generative AI integration and feasibility of a proposed bioscience learning game, supporting preparation of a funding proposal.",
+          "limitation": "Retain proposal contribution and subsequent funding decision; development and funding success not claimed.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-V5": {
+          "score": 2,
+          "rationale": "Advised colleagues on pedagogical design, generative AI integration and feasibility of a proposed bioscience learning game, supporting preparation of a funding proposal.",
+          "limitation": "Retain proposal contribution and subsequent funding decision; development and funding success not claimed.",
+          "corroborated": false,
+          "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E030": {
+      "family": "curriculum-intelligence",
+      "source": "December 2026 professional activity account; supporting artefacts to be retained.",
+      "date": "2026-12-18",
+      "items": {
+        "S3.4": {
+          "score": 3,
+          "rationale": "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
+          "limitation": "Document independent adoption and resulting educational changes; availability alone does not establish impact.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S2.4": {
+          "score": 3,
+          "rationale": "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
+          "limitation": "Document independent adoption and resulting educational changes; availability alone does not establish impact.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S4.2": {
+          "score": 3,
+          "rationale": "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
+          "limitation": "Document independent adoption and resulting educational changes; availability alone does not establish impact.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T4.2": {
+          "score": 3,
+          "rationale": "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
+          "limitation": "Document independent adoption and resulting educational changes; availability alone does not establish impact.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-K4": {
+          "score": 3,
+          "rationale": "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
+          "limitation": "Document independent adoption and resulting educational changes; availability alone does not establish impact.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-K5": {
+          "score": 3,
+          "rationale": "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
+          "limitation": "Document independent adoption and resulting educational changes; availability alone does not establish impact.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-V3": {
+          "score": 3,
+          "rationale": "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
+          "limitation": "Document independent adoption and resulting educational changes; availability alone does not establish impact.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-V5": {
+          "score": 3,
+          "rationale": "Developed and made available a research-informed browser-based suite of curriculum intelligence and educational design tools for educators.",
+          "limitation": "Document independent adoption and resulting educational changes; availability alone does not establish impact.",
+          "corroborated": false,
+          "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E031": {
+      "family": "uem",
+      "source": "December 2026 professional activity account; supporting artefacts to be retained.",
+      "date": "2026-12-18",
+      "items": {
+        "P4.3": {
+          "score": 2,
+          "rationale": "Contributed a personal reflection to ministerial correspondence on flexible pathways and learner choice, informed by institutional implementation experience.",
+          "limitation": "Retain correspondence privately; policy influence or endorsement not established.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T4.1": {
+          "score": 2,
+          "rationale": "Contributed a personal reflection to ministerial correspondence on flexible pathways and learner choice, informed by institutional implementation experience.",
+          "limitation": "Retain correspondence privately; policy influence or endorsement not established.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "PSF-V4": {
+          "score": 2,
+          "rationale": "Contributed a personal reflection to ministerial correspondence on flexible pathways and learner choice, informed by institutional implementation experience.",
+          "limitation": "Retain correspondence privately; policy influence or endorsement not established.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
     }
   },
   "scoring": {
@@ -3381,6 +3882,42 @@ window.PORTFOLIO_CONFIG = {
       [
         "Academic advising portfolio",
         "https://shaunferns.github.io/academic-advising.html#arts-launch"
+      ]
+    ],
+    "E025": [
+      [
+        "BA Arts semester evaluation",
+        "https://shaunferns.github.io/academic-advising.html#semester-evaluation"
+      ]
+    ],
+    "E026": [
+      [
+        "Student-facing evaluation report and film",
+        "https://shaunferns.github.io/academic-advising.html#student-communication"
+      ]
+    ],
+    "E027": [
+      [
+        "Academic advising scholarly paper submission",
+        "https://shaunferns.github.io/academic-advising.html#advising-scholarship"
+      ]
+    ],
+    "E028": [
+      [
+        "Academic adviser mentoring and development",
+        "https://shaunferns.github.io/academic-advising.html#adviser-development"
+      ]
+    ],
+    "E029": [
+      [
+        "AI-supported bioscience learning game consultation",
+        "https://shaunferns.github.io/educational-technology.html#bio-ai"
+      ]
+    ],
+    "E030": [
+      [
+        "Lionsa curriculum intelligence and educational design suite",
+        "https://shaunferns.github.io/lionsa/"
       ]
     ]
   },
