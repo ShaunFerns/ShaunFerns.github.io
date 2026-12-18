@@ -1,5 +1,5 @@
 window.PORTFOLIO_CONFIG = {
-  "version": "0.8.9",
+  "version": "0.9.0",
   "frameworks": [
     {
       "id": "nprf-2026",
@@ -4119,6 +4119,14 @@ window.PORTFOLIO_CONFIG = {
       [
         "National Forum · Technology Tools resource",
         "https://hub.teachingandlearning.ie/resource/technology-tools-for-teaching-in-higher-education-the-practical-handbook-series/"
+      ],
+      [
+        "Developing the practice of others — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-development"
+      ],
+      [
+        "Sustainability and open educational practice — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-sustainability"
       ]
     ],
     "E015": [
@@ -4137,6 +4145,10 @@ window.PORTFOLIO_CONFIG = {
       [
         "2022 Polytechnic Summit roundtable",
         "https://doi.org/10.21427/RJN2-E451"
+      ],
+      [
+        "Sustainability and open educational practice — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-sustainability"
       ]
     ],
     "E024": [
@@ -4147,60 +4159,226 @@ window.PORTFOLIO_CONFIG = {
       [
         "Academic advising portfolio",
         "https://shaunferns.github.io/academic-advising.html#arts-launch"
+      ],
+      [
+        "Flexible curriculum and learner choice — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-flex"
+      ],
+      [
+        "Academic advising and learner agency — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-advising"
       ]
     ],
     "E025": [
       [
         "BA Arts semester evaluation",
         "https://shaunferns.github.io/academic-advising.html#semester-evaluation"
+      ],
+      [
+        "Academic advising and learner agency — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-advising"
+      ],
+      [
+        "Inclusive education and student partnership — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-inclusion"
       ]
     ],
     "E026": [
       [
         "Student-facing evaluation report and film",
         "https://shaunferns.github.io/academic-advising.html#student-communication"
+      ],
+      [
+        "Academic advising and learner agency — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-advising"
+      ],
+      [
+        "Inclusive education and student partnership — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-inclusion"
       ]
     ],
     "E027": [
       [
         "Academic advising scholarly paper submission",
         "https://shaunferns.github.io/academic-advising.html#advising-scholarship"
+      ],
+      [
+        "Academic advising and learner agency — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-advising"
       ]
     ],
     "E028": [
       [
         "Academic adviser mentoring and development",
         "https://shaunferns.github.io/academic-advising.html#adviser-development"
+      ],
+      [
+        "Academic advising and learner agency — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-advising"
+      ],
+      [
+        "Developing the practice of others — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-development"
       ]
     ],
     "E029": [
       [
         "AI-supported bioscience learning game consultation",
         "https://shaunferns.github.io/educational-technology.html#bio-ai"
+      ],
+      [
+        "Educational innovation and digital pedagogy — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-digital"
       ]
     ],
     "E030": [
       [
         "Lionsa curriculum intelligence and educational design suite",
         "https://shaunferns.github.io/lionsa/"
+      ],
+      [
+        "Educational innovation and digital pedagogy — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-digital"
       ]
     ],
     "E032": [
       [
         "National Forum professional development and facilitation",
         "https://shaunferns.github.io/teaching-scholarship.html#national-forum"
+      ],
+      [
+        "Developing the practice of others — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-development"
       ]
     ],
     "E033": [
       [
         "Ungrading scholarship and cross-disciplinary influence",
         "https://www.researchgate.net/profile/Shaun-Ferns"
+      ],
+      [
+        "Inclusive education and student partnership — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-inclusion"
       ]
     ],
     "E034": [
       [
         "Scholarly reach of active learning, UDL and sustainability resources",
         "https://www.researchgate.net/profile/Shaun-Ferns"
+      ],
+      [
+        "Sustainability and open educational practice — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-sustainability"
+      ]
+    ],
+    "E01": [
+      [
+        "Flexible curriculum and learner choice — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-flex"
+      ]
+    ],
+    "E02": [
+      [
+        "Flexible curriculum and learner choice — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-flex"
+      ]
+    ],
+    "E03": [
+      [
+        "Flexible curriculum and learner choice — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-flex"
+      ],
+      [
+        "Academic advising and learner agency — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-advising"
+      ]
+    ],
+    "E13": [
+      [
+        "Flexible curriculum and learner choice — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-flex"
+      ]
+    ],
+    "E020": [
+      [
+        "Flexible curriculum and learner choice — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-flex"
+      ],
+      [
+        "Developing the practice of others — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-development"
+      ]
+    ],
+    "E031": [
+      [
+        "Flexible curriculum and learner choice — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-flex"
+      ]
+    ],
+    "E04": [
+      [
+        "Academic advising and learner agency — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-advising"
+      ]
+    ],
+    "E05": [
+      [
+        "Educational innovation and digital pedagogy — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-digital"
+      ]
+    ],
+    "E09": [
+      [
+        "Educational innovation and digital pedagogy — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-digital"
+      ]
+    ],
+    "E12": [
+      [
+        "Educational innovation and digital pedagogy — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-digital"
+      ]
+    ],
+    "E11": [
+      [
+        "Developing the practice of others — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-development"
+      ]
+    ],
+    "E016": [
+      [
+        "Developing the practice of others — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-development"
+      ]
+    ],
+    "E017": [
+      [
+        "Developing the practice of others — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-development"
+      ]
+    ],
+    "E018": [
+      [
+        "Developing the practice of others — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-development"
+      ]
+    ],
+    "E019": [
+      [
+        "Developing the practice of others — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-development"
+      ]
+    ],
+    "E07": [
+      [
+        "Inclusive education and student partnership — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-inclusion"
+      ]
+    ],
+    "E08": [
+      [
+        "Inclusive education and student partnership — associated scholarship",
+        "https://shaunferns.github.io/publications.html#theme-inclusion"
       ]
     ]
   },
