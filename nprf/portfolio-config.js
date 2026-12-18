@@ -1,5 +1,5 @@
 window.PORTFOLIO_CONFIG = {
-  "version": "0.9.0",
+  "version": "0.9.1",
   "frameworks": [
     {
       "id": "nprf-2026",
@@ -701,7 +701,7 @@ window.PORTFOLIO_CONFIG = {
     ],
     [
       "E06",
-      "Active Learning Strategies handbook",
+      "CHERPP Practical Handbook Series",
       "teaching-scholarship.html#handbook",
       [
         "PSF-V3",
@@ -716,9 +716,12 @@ window.PORTFOLIO_CONFIG = {
         "S4.2",
         "P3.1",
         "T4.2",
-        "P4.1"
+        "P4.1",
+        "S4.1",
+        "S4.3",
+        "S3.2"
       ],
-      "Verify dated download statistics, additional documented adoption, individual leadership contribution, sustained influence and outcomes. Seek permission for restricted corroboration separately."
+      "Originated and led the international Practical Handbook Series, co-created initially by 16 educators across three institutions and subsequently involving over 60 contributors. The 2025 SL1 application reports over 64,000 downloads and use at Ontario Tech, Purdue, Glasgow and Durham College. Public launch and Glasgow staff-development resources document external uptake."
     ],
     [
       "E07",
@@ -954,17 +957,6 @@ window.PORTFOLIO_CONFIG = {
         "S3.4"
       ],
       "SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case. Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes."
-    ],
-    [
-      "E021",
-      "Scholarly dissemination and international uptake",
-      "",
-      [
-        "S3.1",
-        "S4.1",
-        "S4.2"
-      ],
-      "SL1 application reports over 64,000 publication downloads and use at Ontario Tech, Purdue, Glasgow and Durham College. Historical aggregate downloads are reach, not impact; recover dated analytics, peer-reviewed outputs and specific adoption evidence."
     ],
     [
       "E022",
@@ -1981,7 +1973,7 @@ window.PORTFOLIO_CONFIG = {
     },
     "E06": {
       "family": "handbook",
-      "source": "Public publication records, Durham College launch announcement, Glasgow staff guide, eCampusOntario repository and National Forum resource (linked below).",
+      "source": "Public publication records, Durham College launch announcement, Glasgow staff guide, eCampusOntario repository and National Forum resource (linked below). SFHEA and SL1 applications (2025), historical reach figures.",
       "date": "2026-12-14",
       "items": {
         "PSF-V3": {
@@ -2077,12 +2069,12 @@ window.PORTFOLIO_CONFIG = {
         "S4.2": {
           "score": 3,
           "rationale": "Cross-institutional handbook collaboration and external uptake support scholarly leadership case.",
-          "limitation": "Verify leadership attribution and sustained influence.",
-          "corroborated": false,
-          "scope": "Not established",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
+          "limitation": "Confirm dated series analytics and sustained changes in educational practice.",
+          "corroborated": true,
+          "scope": "Sector / international influence",
+          "impact": "Wider or sustained influence",
+          "confidence": "External corroboration",
+          "outcome": "Public Durham College launch and Glasgow staff-development guide document international collaboration and external uptake."
         },
         "P4.1": {
           "score": 2,
@@ -2092,6 +2084,16 @@ window.PORTFOLIO_CONFIG = {
           "scope": "Not established",
           "impact": "Documented activity or output",
           "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S4.1": {
+          "score": 2,
+          "rationale": "SL1 application reports over 64,000 publication downloads and use at Ontario Tech, Purdue, Glasgow and Durham College.",
+          "limitation": "Historical aggregate downloads are reach, not impact; recover dated analytics, peer-reviewed outputs and specific adoption evidence.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
           "outcome": ""
         }
       }
@@ -3208,43 +3210,6 @@ window.PORTFOLIO_CONFIG = {
           "limitation": "Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes.",
           "corroborated": false,
           "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        }
-      }
-    },
-    "E021": {
-      "family": "publications",
-      "source": "SL1 application and/or December 2026 RPL portfolio; self-reported summary, original held privately.",
-      "date": "2026-12-18",
-      "items": {
-        "S3.1": {
-          "score": 3,
-          "rationale": "SL1 application reports over 64,000 publication downloads and use at Ontario Tech, Purdue, Glasgow and Durham College.",
-          "limitation": "Historical aggregate downloads are reach, not impact; recover dated analytics, peer-reviewed outputs and specific adoption evidence.",
-          "corroborated": false,
-          "scope": "Sector / international influence",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        },
-        "S4.1": {
-          "score": 2,
-          "rationale": "SL1 application reports over 64,000 publication downloads and use at Ontario Tech, Purdue, Glasgow and Durham College.",
-          "limitation": "Historical aggregate downloads are reach, not impact; recover dated analytics, peer-reviewed outputs and specific adoption evidence.",
-          "corroborated": false,
-          "scope": "Sector / international influence",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": ""
-        },
-        "S4.2": {
-          "score": 3,
-          "rationale": "SL1 application reports over 64,000 publication downloads and use at Ontario Tech, Purdue, Glasgow and Durham College.",
-          "limitation": "Historical aggregate downloads are reach, not impact; recover dated analytics, peer-reviewed outputs and specific adoption evidence.",
-          "corroborated": false,
-          "scope": "Sector / international influence",
           "impact": "Documented activity or output",
           "confidence": "Documented source",
           "outcome": ""
