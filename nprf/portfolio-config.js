@@ -1,100 +1,301 @@
 window.PORTFOLIO_CONFIG = {
-  "version": "0.6.0",
+  "version": "0.8.0",
   "frameworks": [
     {
-      "id": "nprf-prototype",
-      "name": "NPRF working model",
-      "status": "Provisional portfolio interpretation, not official assessment criteria",
-      "source": "https://research.iadt.ie/en/activities/national-professional-recognition-framework-for-teaching-and-lear/",
-      "discussion": "https://hub.teachingandlearning.ie/recognising-excellence-in-teaching-and-learning-in-irish-higher-education/",
+      "id": "nprf-2026",
+      "name": "NPRF · December 2026 draft",
+      "status": "HEA draft indicative practices; local evidence-strength assessment, not recognition",
+      "source": "https://doi.org/10.82110/vt2n-9484",
       "levels": [
-        "Emerging",
-        "Developing*",
-        "Advancing*",
-        "Leading"
+        "Initial evidence",
+        "Applied evidence",
+        "Substantial evidence",
+        "Corroborated impact"
       ],
       "pillars": [
         {
           "id": "K",
-          "name": "Knowing",
-          "color": "#326a91",
-          "description": "Scholarly and evidence-informed practice",
+          "name": "Scholarship (Knowing)",
+          "color": "#008eb5",
           "indicators": [
             [
-              "K1",
-              "Pedagogical knowledge",
-              "Explain how educational theory informs decisions and practice."
+              "S1.1",
+              "L1 Engage in CPD to develop knowledge of educational theories and teaching practices relevant to the discipline.",
+              "Engage in CPD to develop knowledge of educational theories and teaching practices relevant to the discipline."
             ],
             [
-              "K2",
-              "Scholarship and research",
-              "Develop and share scholarship that informs educational practice."
+              "S1.2",
+              "L1 Draw on the evidence base to inform practice.",
+              "Draw on the evidence base to inform practice."
             ],
             [
-              "K3",
-              "Evidence and evaluation",
-              "Use relevant evidence to evaluate educational change and outcomes."
+              "S1.3",
+              "L1 Recognise the value of peer and/or student feedback and use it to inform practice.",
+              "Recognise the value of peer and/or student feedback and use it to inform practice."
             ],
             [
-              "K4",
-              "Curriculum and systems knowledge",
-              "Apply curriculum and institutional knowledge to educational decisions."
+              "S1.4",
+              "L1 Identify opportunities to engage in teaching innovation as a site of scholarship.",
+              "Identify opportunities to engage in teaching innovation as a site of scholarship."
+            ],
+            [
+              "S2.1",
+              "L2 Engage, over a sustained period, in relevant CPD to enhance teaching practice.",
+              "Engage, over a sustained period, in relevant CPD to enhance teaching practice."
+            ],
+            [
+              "S2.2",
+              "L2 Use the scholarship of teaching and learning to articulate a teaching challenge/s and design and evaluate intervention/enhancement.",
+              "Use the scholarship of teaching and learning to articulate a teaching challenge/s and design and evaluate intervention/enhancement."
+            ],
+            [
+              "S2.3",
+              "L2 Translate ongoing peer and/or student feedback to inform and enhance teaching practice.",
+              "Translate ongoing peer and/or student feedback to inform and enhance teaching practice."
+            ],
+            [
+              "S2.4",
+              "L2 Share your teaching innovation practice, including an enhancement initiative/s, among disciplinary and professional communities and colleagues.",
+              "Share your teaching innovation practice, including an enhancement initiative/s, among disciplinary and professional communities and colleagues."
+            ],
+            [
+              "S3.1",
+              "L3 Produce and disseminate scholarly informed teaching materials (e.g. case studies, peer-reviewed publications, etc.).",
+              "Produce and disseminate scholarly informed teaching materials (e.g. case studies, peer-reviewed publications, etc.)."
+            ],
+            [
+              "S3.2",
+              "L3 Mentor colleagues in scholarly practice and/or the scholarship of teaching and learning.",
+              "Mentor colleagues in scholarly practice and/or the scholarship of teaching and learning."
+            ],
+            [
+              "S3.3",
+              "L3 Embed systematic evaluation and analysis of evidence to drive enhancement of teaching and learning across multiple contexts.",
+              "Embed systematic evaluation and analysis of evidence to drive enhancement of teaching and learning across multiple contexts."
+            ],
+            [
+              "S3.4",
+              "L3 Coordinate and sustain engagement in teaching innovation projects that influence institutional teaching and learning practice and/or policy.",
+              "Coordinate and sustain engagement in teaching innovation projects that influence institutional teaching and learning practice and/or policy."
+            ],
+            [
+              "S4.1",
+              "L4 Shape and extend teaching and learning knowledge through peer-reviewed publication in high quality and recognised outlets.",
+              "Shape and extend teaching and learning knowledge through peer-reviewed publication in high quality and recognised outlets."
+            ],
+            [
+              "S4.2",
+              "L4 Lead the development of scholarly practice at institutional and/or national level.",
+              "Lead the development of scholarly practice at institutional and/or national level."
+            ],
+            [
+              "S4.3",
+              "L4 Establish institutional structures and supports to enable scholarly informed teaching and learning cultures.",
+              "Establish institutional structures and supports to enable scholarly informed teaching and learning cultures."
             ]
           ]
         },
         {
           "id": "B",
-          "name": "Being",
-          "color": "#9a702c",
-          "description": "Professional identity and development",
+          "name": "Development (Being)",
+          "color": "#00594e",
           "indicators": [
             [
-              "B1",
-              "Values and learner-centredness",
-              "Demonstrate inclusive, ethical and learner-centred professional values."
+              "P1.1",
+              "L1 Identify preliminary CPD goals, career pathways and engagement in CPD related to teaching, learning, assessment and feedback, clearly aligned with career goals.",
+              "Identify preliminary CPD goals, career pathways and engagement in CPD related to teaching, learning, assessment and feedback, clearly aligned with career goals."
             ],
             [
-              "B2",
-              "Reflection and development",
-              "Critically reflect on practice and pursue professional learning."
+              "P1.2",
+              "L1 Commence foundational CPD in teaching, learning, assessment and feedback (structured/unstructured/formal/informal).",
+              "Commence foundational CPD in teaching, learning, assessment and feedback (structured/unstructured/formal/informal)."
             ],
             [
-              "B3",
-              "Collaboration and partnership",
-              "Work with learners, colleagues and communities as partners."
+              "P1.3",
+              "L1 Reflect on practice to further enhance teaching and exploration of strategies to progress career pathway.",
+              "Reflect on practice to further enhance teaching and exploration of strategies to progress career pathway."
             ],
             [
-              "B4",
-              "Leadership and influence",
-              "Demonstrate responsible influence on colleagues and educational practice."
+              "P1.4",
+              "L1 Implement key learnings from CPD activity into practice.",
+              "Implement key learnings from CPD activity into practice."
+            ],
+            [
+              "P2.1",
+              "L2 Examine and reflect on national and international teaching, learning, assessment and feedback practice.",
+              "Examine and reflect on national and international teaching, learning, assessment and feedback practice."
+            ],
+            [
+              "P2.2",
+              "L2 Complete Postgraduate Certificate, or equivalent, in teaching, learning, assessment and feedback.",
+              "Complete Postgraduate Certificate, or equivalent, in teaching, learning, assessment and feedback."
+            ],
+            [
+              "P2.3",
+              "L2 Contribute to institutional CPD at school/department level.",
+              "Contribute to institutional CPD at school/department level."
+            ],
+            [
+              "P2.4",
+              "L2 Review and reflect on practice through peer observation and/or student feedback.",
+              "Review and reflect on practice through peer observation and/or student feedback."
+            ],
+            [
+              "P3.1",
+              "L3 Facilitate institutional school/department workshops on teaching, learning, assessment and feedback, and develop and enhance practice through participation in, or the provision of, formal CPD initiatives aligned to institutional/national strategic priorities.",
+              "Facilitate institutional school/department workshops on teaching, learning, assessment and feedback, and develop and enhance practice through participation in, or the provision of, formal CPD initiatives aligned to institutional/national strategic priorities."
+            ],
+            [
+              "P3.2",
+              "L3 Increase your critical awareness of one’s own practice and assumptions through deep reflection of self, peer and student feedback.",
+              "Increase your critical awareness of one’s own practice and assumptions through deep reflection of self, peer and student feedback."
+            ],
+            [
+              "P3.3",
+              "L3 Complete Postgraduate Diploma or equivalent qualification in CPD in teaching, learning, assessment and feedback.",
+              "Complete Postgraduate Diploma or equivalent qualification in CPD in teaching, learning, assessment and feedback."
+            ],
+            [
+              "P3.4",
+              "L3 Mentor colleagues’ engagement in CPD to support their career goals.",
+              "Mentor colleagues’ engagement in CPD to support their career goals."
+            ],
+            [
+              "P4.1",
+              "L4 Develop, lead and facilitate staff development offerings with teams/networks at national/international level.",
+              "Develop, lead and facilitate staff development offerings with teams/networks at national/international level."
+            ],
+            [
+              "P4.2",
+              "L4 Influence and inform national and international professional development policy and practice.",
+              "Influence and inform national and international professional development policy and practice."
+            ],
+            [
+              "P4.3",
+              "L4 Influence the development of teaching, learning, assessment and feedback policy and strategy at institutional/national/international level.",
+              "Influence the development of teaching, learning, assessment and feedback policy and strategy at institutional/national/international level."
+            ],
+            [
+              "P4.4",
+              "L4 Mentor others in the development of consistent reflective practice as a critical component of professional development.",
+              "Mentor others in the development of consistent reflective practice as a critical component of professional development."
+            ],
+            [
+              "P4.5",
+              "L4 Advocate for the recognition of reflective practice within your institution, discipline in national and international contexts.",
+              "Advocate for the recognition of reflective practice within your institution, discipline in national and international contexts."
             ]
           ]
         },
         {
           "id": "D",
-          "name": "Doing",
-          "color": "#28634d",
-          "description": "Teaching, assessment and curriculum design",
+          "name": "Teaching (Doing)",
+          "color": "#d98d42",
           "indicators": [
             [
-              "D1",
-              "Teaching and learning design",
-              "Design and enact effective learning experiences."
+              "T1.1",
+              "L1 Liaise with colleagues to interpret module outlines in an appropriate and constructively aligned manner.",
+              "Liaise with colleagues to interpret module outlines in an appropriate and constructively aligned manner."
             ],
             [
-              "D2",
-              "Assessment and feedback",
-              "Design and evaluate assessment and feedback that support learning."
+              "T1.2",
+              "L1 Begin to design and implement assessment/for/as/of learning.",
+              "Begin to design and implement assessment/for/as/of learning."
             ],
             [
-              "D3",
-              "Curriculum and learner support",
-              "Enable coherent pathways, choice and learner participation."
+              "T1.3",
+              "L1 Apply engaging learning activities to support the achievement of learning outcomes in an inclusive manner.",
+              "Apply engaging learning activities to support the achievement of learning outcomes in an inclusive manner."
             ],
             [
-              "D4",
-              "Digital innovation and enhancement",
-              "Use and evaluate digital approaches to enhance educational practice."
+              "T1.4",
+              "L1 Inform student learning by providing ongoing feedback throughout their learning journey experience.",
+              "Inform student learning by providing ongoing feedback throughout their learning journey experience."
+            ],
+            [
+              "T1.5",
+              "L1 Engage with students/partners to inform their teaching, learning, assessment and feedback practice.",
+              "Engage with students/partners to inform their teaching, learning, assessment and feedback practice."
+            ],
+            [
+              "T1.6",
+              "L1 Use resources in a variety of modes, for example, Open Educational Resources (OER).",
+              "Use resources in a variety of modes, for example, Open Educational Resources (OER)."
+            ],
+            [
+              "T2.1",
+              "L2 Develop inclusive approaches to teaching, learning, assessment and feedback which engage and places the learner at the centre.",
+              "Develop inclusive approaches to teaching, learning, assessment and feedback which engage and places the learner at the centre."
+            ],
+            [
+              "T2.2",
+              "L2 Collaboratively design and implement appropriate assessment strategies, including timely feedback.",
+              "Collaboratively design and implement appropriate assessment strategies, including timely feedback."
+            ],
+            [
+              "T2.3",
+              "L2 Use an evidence-based approach to inform practice.",
+              "Use an evidence-based approach to inform practice."
+            ],
+            [
+              "T2.4",
+              "L2 Develop module descriptor(s), including the institutional approach to teaching, learning, assessment and feedback, to ensure relevance.",
+              "Develop module descriptor(s), including the institutional approach to teaching, learning, assessment and feedback, to ensure relevance."
+            ],
+            [
+              "T2.5",
+              "L2 Contribute to the review, design and quality enhancement of the curriculum, including the teaching, learning, assessment and feedback of programmes.",
+              "Contribute to the review, design and quality enhancement of the curriculum, including the teaching, learning, assessment and feedback of programmes."
+            ],
+            [
+              "T3.1",
+              "L3 Collaborate in curriculum design initiatives informed by national standards and frameworks and engagement with key stakeholders.",
+              "Collaborate in curriculum design initiatives informed by national standards and frameworks and engagement with key stakeholders."
+            ],
+            [
+              "T3.2",
+              "L3 Engage appropriate partners including students in curriculum design approaches.",
+              "Engage appropriate partners including students in curriculum design approaches."
+            ],
+            [
+              "T3.3",
+              "L3 Design innovative assessments and criteria for assessing student work collaboratively, to ensure consistent and standards-based assessment.",
+              "Design innovative assessments and criteria for assessing student work collaboratively, to ensure consistent and standards-based assessment."
+            ],
+            [
+              "T3.4",
+              "L3 Scaffold student development of academic integrity as part of professional practice.",
+              "Scaffold student development of academic integrity as part of professional practice."
+            ],
+            [
+              "T3.5",
+              "L3 Championing/advocating quality and standards of programmes ensuring an equitable and inclusive student experience.",
+              "Championing/advocating quality and standards of programmes ensuring an equitable and inclusive student experience."
+            ],
+            [
+              "T3.6",
+              "L3 Enhance teaching, learning, assessment and feedback practice through national funded projects.",
+              "Enhance teaching, learning, assessment and feedback practice through national funded projects."
+            ],
+            [
+              "T4.1",
+              "L4 Lead, advise and consult on transformational change in curriculum design within national and/or international contexts.",
+              "Lead, advise and consult on transformational change in curriculum design within national and/or international contexts."
+            ],
+            [
+              "T4.2",
+              "L4 Lead disciplinary, professional or institutional advancement of distinct teaching, learning and assessment approaches.",
+              "Lead disciplinary, professional or institutional advancement of distinct teaching, learning and assessment approaches."
+            ],
+            [
+              "T4.3",
+              "L4 Mentor and lead colleagues on relevant change initiatives in teaching, learning, assessment and feedback.",
+              "Mentor and lead colleagues on relevant change initiatives in teaching, learning, assessment and feedback."
+            ],
+            [
+              "T4.4",
+              "L4 Support peers in the development of their funding application for teaching, learning, assessment and feedback projects and initiatives and roll out of same.",
+              "Support peers in the development of their funding application for teaching, learning, assessment and feedback projects and initiatives and roll out of same."
             ]
           ]
         }
@@ -374,11 +575,6 @@ window.PORTFOLIO_CONFIG = {
       "University Education Model",
       "institutional-transformation.html#uem",
       [
-        "K3",
-        "K4",
-        "B3",
-        "B4",
-        "D3",
         "PSF-V2",
         "PSF-V3",
         "PSF-V4",
@@ -397,7 +593,17 @@ window.PORTFOLIO_CONFIG = {
         "UKAT-I7",
         "UKAT-P1",
         "UKAT-P3",
-        "UKAT-P4"
+        "UKAT-P4",
+        "S3.3",
+        "S3.4",
+        "P3.1",
+        "P4.3",
+        "T3.1",
+        "T3.2",
+        "T3.5",
+        "T3.6",
+        "T4.2",
+        "T4.3"
       ],
       "Review reports, implementation evidence and personal contribution; distinguish team achievements from institutional outcomes."
     ],
@@ -406,16 +612,16 @@ window.PORTFOLIO_CONFIG = {
       "Flexible learning pathways and curriculum scholarship",
       "publications.html#sf-025",
       [
-        "K2",
-        "K4",
-        "D3",
         "PSF-V3",
         "PSF-V4",
         "PSF-K5",
         "PSF-A1",
         "UKAT-I2",
         "UKAT-C3",
-        "UKAT-P3"
+        "UKAT-P3",
+        "S3.1",
+        "S4.1",
+        "T3.1"
       ],
       "Identify the specific publication and its subsequent use."
     ],
@@ -424,9 +630,6 @@ window.PORTFOLIO_CONFIG = {
       "Academic advising and BA Arts",
       "academic-advising.html#approach",
       [
-        "B1",
-        "B3",
-        "D3",
         "PSF-V1",
         "PSF-V2",
         "PSF-V5",
@@ -445,7 +648,13 @@ window.PORTFOLIO_CONFIG = {
         "UKAT-R6",
         "UKAT-P1",
         "UKAT-P2",
-        "UKAT-P4"
+        "UKAT-P4",
+        "S2.2",
+        "S2.3",
+        "T2.1",
+        "T3.2",
+        "T3.5",
+        "T4.2"
       ],
       "Document advising design, student feedback and pathway outcomes."
     ],
@@ -454,10 +663,6 @@ window.PORTFOLIO_CONFIG = {
       "Project SPADE",
       "academic-advising.html#spade",
       [
-        "K2",
-        "K3",
-        "B1",
-        "B3",
         "PSF-V1",
         "PSF-V3",
         "PSF-V5",
@@ -468,7 +673,10 @@ window.PORTFOLIO_CONFIG = {
         "UKAT-I7",
         "UKAT-P1",
         "UKAT-P3",
-        "UKAT-P4"
+        "UKAT-P4",
+        "S2.2",
+        "S3.3",
+        "T3.2"
       ],
       "Distinguish research design from findings; retain participant evidence privately."
     ],
@@ -477,17 +685,17 @@ window.PORTFOLIO_CONFIG = {
       "CAST curriculum intelligence",
       "educational-technology.html#cast",
       [
-        "K4",
-        "K3",
-        "D4",
-        "D3",
         "PSF-V3",
         "PSF-K3",
         "PSF-K4",
         "PSF-K5",
         "PSF-A1",
         "UKAT-I2",
-        "UKAT-I7"
+        "UKAT-I7",
+        "S2.2",
+        "S3.3",
+        "T2.5",
+        "T3.1"
       ],
       "Gather review examples, usability evidence and programme-team feedback."
     ],
@@ -496,19 +704,18 @@ window.PORTFOLIO_CONFIG = {
       "Active Learning Strategies handbook",
       "teaching-scholarship.html#handbook",
       [
-        "K1",
-        "K2",
-        "D1",
-        "B3",
-        "B4",
-        "D4",
         "PSF-V3",
         "PSF-V5",
         "PSF-K2",
         "PSF-K4",
         "PSF-A2",
         "PSF-A5",
-        "UKAT-P3"
+        "UKAT-P3",
+        "S2.4",
+        "S3.1",
+        "S4.2",
+        "P3.1",
+        "T4.2"
       ],
       "Verify dated download statistics, additional documented adoption, individual leadership contribution, sustained influence and outcomes. Seek permission for restricted corroboration separately."
     ],
@@ -517,10 +724,6 @@ window.PORTFOLIO_CONFIG = {
       "Teaching and learning practice",
       "teaching-practice.html#design",
       [
-        "K1",
-        "B1",
-        "D1",
-        "D2",
         "PSF-V1",
         "PSF-V2",
         "PSF-K1",
@@ -535,7 +738,15 @@ window.PORTFOLIO_CONFIG = {
         "UKAT-R1",
         "UKAT-R2",
         "UKAT-R3",
-        "UKAT-P2"
+        "UKAT-P2",
+        "S1.2",
+        "T1.1",
+        "T1.2",
+        "T1.3",
+        "T1.4",
+        "T1.6",
+        "T2.1",
+        "T2.3"
       ],
       "Select concrete teaching and assessment examples and evidence of learner outcomes."
     ],
@@ -544,9 +755,6 @@ window.PORTFOLIO_CONFIG = {
       "Learner partnership and inclusive practice",
       "teaching-scholarship.html#educational-practice",
       [
-        "B1",
-        "B3",
-        "D1",
         "PSF-V1",
         "PSF-V2",
         "PSF-V5",
@@ -556,7 +764,10 @@ window.PORTFOLIO_CONFIG = {
         "UKAT-C5",
         "UKAT-P1",
         "UKAT-P2",
-        "UKAT-P3"
+        "UKAT-P3",
+        "T1.5",
+        "T3.2",
+        "T2.1"
       ],
       "Identify examples of learner influence on decisions and resulting changes."
     ],
@@ -565,11 +776,10 @@ window.PORTFOLIO_CONFIG = {
       "Donegal Fiddle Music",
       "educational-technology.html#donegal-fiddle-music",
       [
-        "B3",
-        "D4",
-        "D1",
         "PSF-V4",
-        "PSF-K4"
+        "PSF-K4",
+        "T1.6",
+        "S2.4"
       ],
       "Explain educational design and community learning contribution; substantiate reach and outcomes."
     ],
@@ -578,14 +788,14 @@ window.PORTFOLIO_CONFIG = {
       "Doctoral research",
       "profile.html#phd-title",
       [
-        "K2",
-        "K3",
-        "B2",
         "PSF-V3",
         "PSF-V4",
         "PSF-K3",
         "PSF-A5",
-        "UKAT-P3"
+        "UKAT-P3",
+        "S1.1",
+        "P1.1",
+        "P2.1"
       ],
       "Distinguish ongoing research from completed findings and impact."
     ],
@@ -594,10 +804,12 @@ window.PORTFOLIO_CONFIG = {
       "Professional journey and recognition",
       "profile.html",
       [
-        "B2",
-        "B4",
         "PSF-V5",
-        "PSF-A5"
+        "PSF-A5",
+        "P1.1",
+        "P1.2",
+        "P2.2",
+        "P3.3"
       ],
       "Add appropriate evidence of professional learning and recognition; no automatic equivalence between frameworks."
     ],
@@ -606,16 +818,15 @@ window.PORTFOLIO_CONFIG = {
       "Digital learning and game design",
       "educational-technology.html#arts-story",
       [
-        "D1",
-        "D4",
-        "B1",
         "PSF-V2",
         "PSF-K4",
         "PSF-A1",
         "PSF-A4",
         "UKAT-I7",
         "UKAT-R5",
-        "UKAT-R6"
+        "UKAT-R6",
+        "T1.3",
+        "T1.6"
       ],
       "Distinguish a prototype from evaluated learner use."
     ],
@@ -624,9 +835,6 @@ window.PORTFOLIO_CONFIG = {
       "Educational leadership",
       "institutional-transformation.html#educational-leadership",
       [
-        "B4",
-        "B3",
-        "K4",
         "PSF-V4",
         "PSF-V5",
         "PSF-K2",
@@ -636,7 +844,12 @@ window.PORTFOLIO_CONFIG = {
         "UKAT-I1",
         "UKAT-I2",
         "UKAT-I3",
-        "UKAT-P4"
+        "UKAT-P4",
+        "P3.1",
+        "P4.3",
+        "T3.1",
+        "T4.2",
+        "T4.3"
       ],
       "Corroborate scope, responsibility and sustained educational change."
     ],
@@ -645,11 +858,12 @@ window.PORTFOLIO_CONFIG = {
       "Educational publications and scholarship",
       "publications.html",
       [
-        "K2",
-        "K1",
         "PSF-V3",
         "PSF-A5",
-        "UKAT-P3"
+        "UKAT-P3",
+        "S3.1",
+        "S4.1",
+        "S2.4"
       ],
       "Select relevant outputs; publication counts alone do not establish impact."
     ],
@@ -658,16 +872,16 @@ window.PORTFOLIO_CONFIG = {
       "SDG Literacy Community of Practice (2020–2022)",
       "institutional-transformation.html#sdg-literacy",
       [
-        "B3",
-        "B4",
-        "D1",
-        "D4",
-        "K2",
         "PSF-V4",
         "PSF-V5",
         "PSF-K4",
         "PSF-A1",
-        "PSF-A5"
+        "PSF-A5",
+        "S2.4",
+        "S3.1",
+        "P3.1",
+        "T1.6",
+        "T4.2"
       ],
       "Retain WordPress archive/design files, original lesson source files and correspondence or colleague corroboration; distinguish collective reach from personal contribution."
     ]
@@ -678,56 +892,6 @@ window.PORTFOLIO_CONFIG = {
       "source": "Institutional transformation: UEM and learner partnership; co-authored final report.",
       "date": "2026-12-14",
       "items": {
-        "K3": {
-          "score": 3,
-          "rationale": "Five-year implementation and examination of commitments documented in final report.",
-          "limitation": "Team contribution; original report and individual attribution not independently assessed.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "K4": {
-          "score": 3,
-          "rationale": "Co-developed education model and supported curriculum and institutional systems.",
-          "limitation": "Team contribution; original report and individual attribution not independently assessed.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "B3": {
-          "score": 3,
-          "rationale": "Co-development with colleagues and learners; Learner Assembly.",
-          "limitation": "Team contribution; original report and individual attribution not independently assessed.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "B4": {
-          "score": 3,
-          "rationale": "Programme-team support and institutional implementation work 2021–26.",
-          "limitation": "Team contribution; original report and individual attribution not independently assessed.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "D3": {
-          "score": 3,
-          "rationale": "Model integrates support, choice and experience with curriculum guidance.",
-          "limitation": "Team contribution; original report and individual attribution not independently assessed.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
         "PSF-V2": {
           "score": 3,
           "rationale": "Learner choice, support and access inform the education model.",
@@ -925,36 +1089,6 @@ window.PORTFOLIO_CONFIG = {
       "source": "Publications #sf-025: Flexible Learning Pathways Essential (2022).",
       "date": "2026-12-14",
       "items": {
-        "K2": {
-          "score": 2,
-          "rationale": "Named co-authored discussion paper disseminated through ARROW.",
-          "limitation": "Bibliographic record and summary; not full paper or learner outcomes.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "K4": {
-          "score": 3,
-          "rationale": "Flexible pathways work connects curriculum options with institutional requirements.",
-          "limitation": "Bibliographic record and summary; not full paper or learner outcomes.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "D3": {
-          "score": 2,
-          "rationale": "Discussion paper addresses flexible pathways; implementation not evidenced.",
-          "limitation": "Bibliographic record and summary; not full paper or learner outcomes.",
-          "corroborated": false,
-          "scope": "Institutional strategic practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
         "PSF-V3": {
           "score": 2,
           "rationale": "Published flexible pathways discussion paper.",
@@ -1032,36 +1166,6 @@ window.PORTFOLIO_CONFIG = {
       "source": "Academic advising #approach: BA Arts and advising lead.",
       "date": "2026-12-14",
       "items": {
-        "B1": {
-          "score": 2,
-          "rationale": "Personalised advising foregrounds learners' interests and informed choice.",
-          "limitation": "Student experiences, equity and pathway outcomes need evaluation.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "B3": {
-          "score": 2,
-          "rationale": "Advising connects aspirations and programme requirements.",
-          "limitation": "Student experiences, equity and pathway outcomes need evaluation.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "D3": {
-          "score": 3,
-          "rationale": "Led general education design and implements structured personalised pathway advising.",
-          "limitation": "Student experiences, equity and pathway outcomes need evaluation.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
         "PSF-V1": {
           "score": 2,
           "rationale": "Personalised academic advising attends to individual interests.",
@@ -1259,46 +1363,6 @@ window.PORTFOLIO_CONFIG = {
       "source": "Academic advising #spade: proposed student-partnered developmental evaluation.",
       "date": "2026-12-14",
       "items": {
-        "K2": {
-          "score": 2,
-          "rationale": "Defined research-informed developmental evaluation design.",
-          "limitation": "Research in development; no completed findings or partnership outcomes.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Intended outcome",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "K3": {
-          "score": 2,
-          "rationale": "Proposed triangulation of documents, perspectives and operational indicators.",
-          "limitation": "Research in development; no completed findings or partnership outcomes.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Intended outcome",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "B1": {
-          "score": 2,
-          "rationale": "Developmental focus avoids evaluating individuals.",
-          "limitation": "Research in development; no completed findings or partnership outcomes.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Intended outcome",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "B3": {
-          "score": 1,
-          "rationale": "Student-partner interpretation workshops are proposed.",
-          "limitation": "Research in development; no completed findings or partnership outcomes.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Intended outcome",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
         "PSF-V1": {
           "score": 2,
           "rationale": "Evaluation focuses on learner experience.",
@@ -1416,46 +1480,6 @@ window.PORTFOLIO_CONFIG = {
       "source": "Educational technology #cast: curriculum intelligence and applied reports.",
       "date": "2026-12-14",
       "items": {
-        "K4": {
-          "score": 3,
-          "rationale": "Structured analysis of outcomes, assessment and curriculum coherence applied to review reports.",
-          "limitation": "Independent validation, uptake and curriculum change not established.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "K3": {
-          "score": 2,
-          "rationale": "Evidence and visual summaries support programme review.",
-          "limitation": "Independent validation, uptake and curriculum change not established.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "D4": {
-          "score": 3,
-          "rationale": "Developed and applied curriculum intelligence and reporting tools.",
-          "limitation": "Independent validation, uptake and curriculum change not established.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "D3": {
-          "score": 2,
-          "rationale": "Analysis makes pathway and curriculum relationships visible.",
-          "limitation": "Independent validation, uptake and curriculum change not established.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
         "PSF-V3": {
           "score": 3,
           "rationale": "Structured evidence-informed curriculum review reports.",
@@ -1533,66 +1557,6 @@ window.PORTFOLIO_CONFIG = {
       "source": "Public publication records, Durham College launch announcement, Glasgow staff guide, eCampusOntario repository and National Forum resource (linked below).",
       "date": "2026-12-14",
       "items": {
-        "K1": {
-          "score": 3,
-          "rationale": "Two practical educational handbooks translate active learning and digital pedagogy into resources for educators; public editorial records identify Ferns.",
-          "limitation": "Review chapters against pedagogical criteria and document individual contribution.",
-          "corroborated": false,
-          "scope": "Sector / international influence",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "K2": {
-          "score": 4,
-          "rationale": "International open educational scholarship with a documented example of external uptake in professional guidance.",
-          "limitation": "The extent of individual leadership, duration and breadth of subsequent adoption, and direct learner outcomes remain unverified. Local Level 4 is criterion-specific, not an award or a D4 finding.",
-          "corroborated": true,
-          "scope": "Sector / international influence",
-          "impact": "Wider or sustained influence",
-          "confidence": "External corroboration",
-          "outcome": "Durham College documents a three-institution international collaboration and launch in January 2019; the University of Glasgow's public Jigsaw classroom staff-development guide cites a chapter and links to the handbook, identifying Ferns as editor. This is concrete external scholarly uptake and a collaborative educational resource outcome, not proof of improved learner attainment."
-        },
-        "B3": {
-          "score": 4,
-          "rationale": "International collaboration yielded an open educational resource subsequently cited and linked by an external university staff-development guide.",
-          "limitation": "The extent of individual leadership, duration and breadth of subsequent adoption, and direct learner outcomes remain unverified. Local Level 4 is criterion-specific, not an award or a D4 finding.",
-          "corroborated": true,
-          "scope": "Sector / international influence",
-          "impact": "Wider or sustained influence",
-          "confidence": "External corroboration",
-          "outcome": "Durham College documents a three-institution international collaboration and launch in January 2019; the University of Glasgow's public Jigsaw classroom staff-development guide cites a chapter and links to the handbook, identifying Ferns as editor. This is concrete external scholarly uptake and a collaborative educational resource outcome, not proof of improved learner attainment."
-        },
-        "B4": {
-          "score": 3,
-          "rationale": "Editorial roles and independent evidence of uptake in a Glasgow staff-development guide support educational influence beyond TU Dublin.",
-          "limitation": "Establish the extent and duration of individual leadership and changes in educators' practice; seek authorised corroboration.",
-          "corroborated": false,
-          "scope": "Sector / international influence",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "D1": {
-          "score": 3,
-          "rationale": "The active learning handbook provides practical strategies; a public external staff guide incorporates it as a resource.",
-          "limitation": "Direct implementation and learner outcomes attributable to the series are not established.",
-          "corroborated": false,
-          "scope": "Sector / international influence",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "D4": {
-          "score": 3,
-          "rationale": "The second volume is openly disseminated via Canadian and Irish educational resource platforms and provides practical technology tools for teaching.",
-          "limitation": "Document how educators used the tools and resulting changes in practice.",
-          "corroborated": false,
-          "scope": "Sector / international influence",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
         "PSF-V3": {
           "score": 3,
           "rationale": "Published active-learning and technology handbooks translate scholarship into practical resources.",
@@ -1670,46 +1634,6 @@ window.PORTFOLIO_CONFIG = {
       "source": "Teaching practice #design and #experience; teaching and scholarship #educational-practice.",
       "date": "2026-12-14",
       "items": {
-        "K1": {
-          "score": 2,
-          "rationale": "Missions, choice, reflection and active learning described in practice.",
-          "limitation": "Selected student reflections not representative; assessment artefacts and systematic outcome data needed.",
-          "corroborated": false,
-          "scope": "Direct educational practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "B1": {
-          "score": 3,
-          "rationale": "Authentic tasks, choice and reflective learning with illustrative learner comments.",
-          "limitation": "Selected student reflections not representative; assessment artefacts and systematic outcome data needed.",
-          "corroborated": false,
-          "scope": "Direct educational practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "D1": {
-          "score": 3,
-          "rationale": "Multiple teaching activities and learner reflections illustrate design and enactment across modules.",
-          "limitation": "Selected student reflections not representative; assessment artefacts and systematic outcome data needed.",
-          "corroborated": false,
-          "scope": "Direct educational practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "D2": {
-          "score": 3,
-          "rationale": "Co-developed project criteria, mid-module feedback and audio feedback described.",
-          "limitation": "Selected student reflections not representative; assessment artefacts and systematic outcome data needed.",
-          "corroborated": false,
-          "scope": "Direct educational practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
         "PSF-V1": {
           "score": 3,
           "rationale": "Authentic assessment, choice and reflective learning attend to learner differences.",
@@ -1867,36 +1791,6 @@ window.PORTFOLIO_CONFIG = {
       "source": "Teaching and scholarship #educational-practice: UDL, assessment co-design and peer learning.",
       "date": "2026-12-14",
       "items": {
-        "B1": {
-          "score": 3,
-          "rationale": "Inclusive practice includes UDL, authentic assessment and student partnership.",
-          "limitation": "Overlaps E07; independent accounts of learner/colleague influence and accessibility needed.",
-          "corroborated": false,
-          "scope": "Direct educational practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "B3": {
-          "score": 3,
-          "rationale": "Learner co-development of assessment and professional communities documented.",
-          "limitation": "Overlaps E07; independent accounts of learner/colleague influence and accessibility needed.",
-          "corroborated": false,
-          "scope": "Influence on colleagues",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "D1": {
-          "score": 3,
-          "rationale": "Authentic assessment, reflective practice and UDL across teaching contexts.",
-          "limitation": "Overlaps E07; independent accounts of learner/colleague influence and accessibility needed.",
-          "corroborated": false,
-          "scope": "Direct educational practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
         "PSF-V1": {
           "score": 3,
           "rationale": "UDL and inclusive pedagogies described across teaching contexts.",
@@ -2004,36 +1898,6 @@ window.PORTFOLIO_CONFIG = {
       "source": "Educational technology #donegal-fiddle-music: archive, connected resources, mapping, TG4 award.",
       "date": "2026-12-14",
       "items": {
-        "B3": {
-          "score": 2,
-          "rationale": "Community archive work connects contributors and community-led heritage.",
-          "limitation": "Award is collective, not an individual award or measurement of learning; outcomes not evaluated.",
-          "corroborated": false,
-          "scope": "Community practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "D4": {
-          "score": 3,
-          "rationale": "Longitudinal digital development, mapping and searchable profiles; collective recognition noted.",
-          "limitation": "Award is collective, not an individual award or measurement of learning; outcomes not evaluated.",
-          "corroborated": false,
-          "scope": "Community practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "D1": {
-          "score": 3,
-          "rationale": "Learner-directed exploration and multiple pathways through cultural resources implemented.",
-          "limitation": "Award is collective, not an individual award or measurement of learning; outcomes not evaluated.",
-          "corroborated": false,
-          "scope": "Community practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
         "PSF-V4": {
           "score": 1,
           "rationale": "Community knowledge exchange reflects wider educational context.",
@@ -2061,36 +1925,6 @@ window.PORTFOLIO_CONFIG = {
       "source": "Professional journey #phd-title: doctoral research focus.",
       "date": "2026-12-14",
       "items": {
-        "K2": {
-          "score": 1,
-          "rationale": "Doctoral research question and direction articulated.",
-          "limitation": "No thesis findings, methods or progression evidence assessed.",
-          "corroborated": false,
-          "scope": "Direct educational practice",
-          "impact": "Intended outcome",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "K3": {
-          "score": 1,
-          "rationale": "Research explores enactment and experience of learner-centredness.",
-          "limitation": "No thesis findings, methods or progression evidence assessed.",
-          "corroborated": false,
-          "scope": "Direct educational practice",
-          "impact": "Intended outcome",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "B2": {
-          "score": 2,
-          "rationale": "Ongoing doctoral study demonstrates professional learning commitment.",
-          "limitation": "No thesis findings, methods or progression evidence assessed.",
-          "corroborated": false,
-          "scope": "Direct educational practice",
-          "impact": "Intended outcome",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
         "PSF-V3": {
           "score": 1,
           "rationale": "Research question on learner-centred policy enactment.",
@@ -2148,26 +1982,6 @@ window.PORTFOLIO_CONFIG = {
       "source": "Professional journey and teaching scholarship: SFHEA and teaching across disciplines.",
       "date": "2026-12-14",
       "items": {
-        "B2": {
-          "score": 3,
-          "rationale": "Professional development across apprenticeship, engineering, digital media and educational development; SFHEA reported.",
-          "limitation": "Fellowship portfolio and reflective evidence not assessed; no automatic equivalence.",
-          "corroborated": false,
-          "scope": "Influence on colleagues",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "B4": {
-          "score": 2,
-          "rationale": "SFHEA and support for colleagues reported, not proof of sustained influence.",
-          "limitation": "Fellowship portfolio and reflective evidence not assessed; no automatic equivalence.",
-          "corroborated": false,
-          "scope": "Influence on colleagues",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
         "PSF-V5": {
           "score": 2,
           "rationale": "Professional profile describes supporting colleagues.",
@@ -2195,36 +2009,6 @@ window.PORTFOLIO_CONFIG = {
       "source": "Educational technology #arts-story and advising: narrative prototype.",
       "date": "2026-12-14",
       "items": {
-        "D1": {
-          "score": 2,
-          "rationale": "Designed interactive campus narrative to explore educational choices.",
-          "limitation": "Prototype not yet evaluated with learners.",
-          "corroborated": false,
-          "scope": "Direct educational practice",
-          "impact": "Intended outcome",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "D4": {
-          "score": 2,
-          "rationale": "Playable digital narrative prototype demonstrates applied development.",
-          "limitation": "Prototype not yet evaluated with learners.",
-          "corroborated": false,
-          "scope": "Direct educational practice",
-          "impact": "Intended outcome",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "B1": {
-          "score": 1,
-          "rationale": "Design intention supports learner choice and familiarisation.",
-          "limitation": "Prototype not yet evaluated with learners.",
-          "corroborated": false,
-          "scope": "Direct educational practice",
-          "impact": "Intended outcome",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
         "PSF-V2": {
           "score": 1,
           "rationale": "Design intention supports access to programme information.",
@@ -2302,36 +2086,6 @@ window.PORTFOLIO_CONFIG = {
       "source": "Institutional transformation #educational-leadership: industry-informed programmes and NorthStar.",
       "date": "2026-12-14",
       "items": {
-        "B4": {
-          "score": 3,
-          "rationale": "Led NorthStar tool design and contributed to collaborative programme development.",
-          "limitation": "Independent confirmation of individual contribution, sustained influence and outcomes needed.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "B3": {
-          "score": 3,
-          "rationale": "CoCREATE, IMPACT and industry/public-service curriculum work show collaboration.",
-          "limitation": "Independent confirmation of individual contribution, sustained influence and outcomes needed.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "K4": {
-          "score": 3,
-          "rationale": "Developed curriculum tools and programmes in multiple applied contexts.",
-          "limitation": "Independent confirmation of individual contribution, sustained influence and outcomes needed.",
-          "corroborated": false,
-          "scope": "Programme leadership",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
         "PSF-V4": {
           "score": 3,
           "rationale": "Industry-informed programmes respond to sector and institutional context.",
@@ -2439,26 +2193,6 @@ window.PORTFOLIO_CONFIG = {
       "source": "Publications page: bibliography of education scholarship and resources (2007–26).",
       "date": "2026-12-14",
       "items": {
-        "K2": {
-          "score": 2,
-          "rationale": "Bibliography documents publications, reports and conference contributions.",
-          "limitation": "Index overlaps other evidence; full texts not assessed; counts are not attainment.",
-          "corroborated": false,
-          "scope": "Not established",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
-        "K1": {
-          "score": 2,
-          "rationale": "Bibliography includes active learning, UDL and ungrading scholarship.",
-          "limitation": "Index overlaps other evidence; full texts not assessed; counts are not attainment.",
-          "corroborated": false,
-          "scope": "Not established",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": ""
-        },
         "PSF-V3": {
           "score": 2,
           "rationale": "Sustained educational publications and resources documented.",
@@ -2496,56 +2230,6 @@ window.PORTFOLIO_CONFIG = {
       "source": "TU Dublin SDG Literacy website, two interactive lesson pages and 2022 Polytechnic Summit roundtable (DOI 10.21427/RJN2-E451); personal role described in portfolio.",
       "date": "2026-12-17",
       "items": {
-        "B3": {
-          "score": 2,
-          "rationale": "Collaborative establishment of a cross-disciplinary community and resource development with colleagues.",
-          "limitation": "Public sources confirm the initiative, resources and co-authorship; the specific development role is self-reported and educational outcomes are not independently evaluated.",
-          "corroborated": false,
-          "scope": "Influence on colleagues",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": "Two public interactive resources and an established community; individual influence remains to be corroborated."
-        },
-        "B4": {
-          "score": 2,
-          "rationale": "Early contribution to community identity and enabling infrastructure; individual strategic influence not established.",
-          "limitation": "Public sources confirm the initiative, resources and co-authorship; the specific development role is self-reported and educational outcomes are not independently evaluated.",
-          "corroborated": false,
-          "scope": "Influence on colleagues",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": "Two public interactive resources and an established community; individual influence remains to be corroborated."
-        },
-        "D1": {
-          "score": 2,
-          "rationale": "Developed two interactive educational resources from colleagues’ preliminary material.",
-          "limitation": "Public sources confirm the initiative, resources and co-authorship; the specific development role is self-reported and educational outcomes are not independently evaluated.",
-          "corroborated": false,
-          "scope": "Direct educational practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": "Two public interactive resources and an established community; individual influence remains to be corroborated."
-        },
-        "D4": {
-          "score": 2,
-          "rationale": "Developed original WordPress platform and interactive open educational resources.",
-          "limitation": "Public sources confirm the initiative, resources and co-authorship; the specific development role is self-reported and educational outcomes are not independently evaluated.",
-          "corroborated": false,
-          "scope": "Direct educational practice",
-          "impact": "Documented activity or output",
-          "confidence": "Public portfolio description",
-          "outcome": "Two public interactive resources and an established community; individual influence remains to be corroborated."
-        },
-        "K2": {
-          "score": 3,
-          "rationale": "Co-authored a 2022 reflective roundtable podcast reporting experiences of the CoP.",
-          "limitation": "Public sources confirm the initiative, resources and co-authorship; the specific development role is self-reported and educational outcomes are not independently evaluated.",
-          "corroborated": true,
-          "scope": "Influence on colleagues",
-          "impact": "Documented activity or output",
-          "confidence": "Documented source",
-          "outcome": "Co-authored 2022 Polytechnic Summit roundtable podcast."
-        },
         "PSF-V4": {
           "score": 2,
           "rationale": "Sustainability education responds to a wider societal and higher education context.",
@@ -2677,18 +2361,6 @@ window.PORTFOLIO_CONFIG = {
     ]
   },
   "reviewerGaps": {
-    "K1": "Select full-text scholarship and show how theory shaped decisions and evaluation.",
-    "K2": "Verify dated download metrics, external uptake, authorship and sustained influence; consider restricted corroboration.",
-    "K3": "Provide evaluation methods, findings, data and evidence of resulting change.",
-    "K4": "Provide concrete implementation examples, outcomes and attribution beyond policy/design.",
-    "B1": "Show accessibility, ethical enactment and diverse learner experiences.",
-    "B2": "Provide dated critical reflections, CPD and evidence of changed practice.",
-    "B3": "Document individual contribution, sustained partnerships and partner outcomes; seek authorised corroboration.",
-    "B4": "Trace leadership to externally corroborated changes in educators’ practice; seek authorised corroboration.",
-    "D1": "Provide artefacts, evidence of enactment and learner outcomes.",
-    "D2": "Add ungrading scholarship, assessment artefacts, feedback and distinct corroborating evidence.",
-    "D3": "Provide aggregate pathway and advising outcomes, equity and implementation evidence.",
-    "D4": "Document digital uptake, evaluation and changes in educators’ or learners’ practice.",
     "PSF-V1": "Document diverse learner experiences and response to individual needs.",
     "PSF-V2": "Evidence equitable access, engagement and outcomes, not intention alone.",
     "PSF-V3": "Link named scholarship and evidence to specific decisions and evaluation.",
@@ -4301,29 +3973,6 @@ window.PORTFOLIO_CONFIG = {
     ]
   },
   "trajectoryLenses": {
-    "nprf-prototype": {
-      "review": "Consider continuity, duration, widening scope, personal contribution, corroborated influence and limitations across the journey. The radar provides provisional criterion-level evidence; it does not determine holistic recognition or confer Leading status.",
-      "cards": [
-        [
-          "Knowing",
-          "Practice-informed scholarship develops into educational design knowledge and critical inquiry into institutional enactment.",
-          "scholarship",
-          "Trace scholarship and research"
-        ],
-        [
-          "Being",
-          "Professional values, learner partnership and collaboration recur across teaching, professional networks and educational leadership.",
-          "leadership",
-          "Trace leadership and influence"
-        ],
-        [
-          "Doing",
-          "Direct teaching connects with curriculum design, decision support, institutional arrangements and programme-level advising.",
-          "learner",
-          "Trace learner-centred practice"
-        ]
-      ]
-    },
     "psf-2023": {
       "review": "Consider the integration of the PSF dimensions in professional practice, and distinguish sustained influence on other educators from strategic leadership with extensive, lasting educational impact. The radar is an evidence-strength profile, not a Fellowship category or a Principal Fellowship decision.",
       "cards": [
@@ -4373,6 +4022,29 @@ window.PORTFOLIO_CONFIG = {
           "Advising development, scholarship and the proposed SPADE evaluation connect reflective professional practice with quality enhancement. Examine completed improvements and sustained advising influence.",
           "scholarship",
           "Trace inquiry and enhancement"
+        ]
+      ]
+    },
+    "nprf-2026": {
+      "review": "Consider continuity, duration, widening scope, personal contribution, corroborated influence and limitations across the journey. The radar provides provisional criterion-level evidence; it does not determine holistic recognition or confer Leading status.",
+      "cards": [
+        [
+          "Knowing",
+          "Practice-informed scholarship develops into educational design knowledge and critical inquiry into institutional enactment.",
+          "scholarship",
+          "Trace scholarship and research"
+        ],
+        [
+          "Being",
+          "Professional values, learner partnership and collaboration recur across teaching, professional networks and educational leadership.",
+          "leadership",
+          "Trace leadership and influence"
+        ],
+        [
+          "Doing",
+          "Direct teaching connects with curriculum design, decision support, institutional arrangements and programme-level advising.",
+          "learner",
+          "Trace learner-centred practice"
         ]
       ]
     }
