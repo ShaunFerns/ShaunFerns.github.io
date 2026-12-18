@@ -1,5 +1,5 @@
 window.PORTFOLIO_CONFIG = {
-  "version": "0.8.1",
+  "version": "0.8.2",
   "frameworks": [
     {
       "id": "nprf-2026",
@@ -892,6 +892,102 @@ window.PORTFOLIO_CONFIG = {
         "T4.2"
       ],
       "Retain WordPress archive/design files, original lesson source files and correspondence or colleague corroboration; distinguish collective reach from personal contribution."
+    ],
+    [
+      "E016",
+      "National NDLR Apprenticeship Community of Practice (2007–2009)",
+      "",
+      [
+        "P4.1",
+        "S4.2",
+        "S4.3",
+        "T4.3"
+      ],
+      "National coordination across trades and reusable learning resource development. National coordination and resource development reported; recover event programmes, resources and evidence of adoption."
+    ],
+    [
+      "E017",
+      "European vocational education projects and QualiBuild",
+      "",
+      [
+        "P4.1",
+        "T4.1",
+        "T3.6",
+        "P2.3"
+      ],
+      "MoFIT2, BUILD UP Skills Ireland and QualiBuild; development of a train-the-trainer pedagogical module for construction educators. Recover project deliverables, funding records and trainer feedback; distinguish contribution from project-wide outcomes."
+    ],
+    [
+      "E018",
+      "Mentoring and reflective professional practice",
+      "",
+      [
+        "P4.4",
+        "P4.5",
+        "P3.4",
+        "T4.3",
+        "S3.2"
+      ],
+      "One-to-one support for programme validation, assessment redesign and Advance HE Fellowship preparation, including reflective practice and accessible resources. Recover anonymised activity records and outcomes; no individual colleague statements published."
+    ],
+    [
+      "E019",
+      "International scholarly collaboration and practitioner publishing",
+      "",
+      [
+        "S4.2",
+        "S4.3",
+        "S3.2",
+        "P4.1"
+      ],
+      "Associate researcher role with Ontario Tech Educational Informatics Lab; support for practitioner writing through international handbook collaboration. Recover role confirmation, editorial credits and evidence of sustained practitioner development."
+    ],
+    [
+      "E020",
+      "UEM staff development and strategic curriculum change",
+      "",
+      [
+        "P3.1",
+        "P4.3",
+        "T4.2",
+        "T4.3",
+        "S3.4"
+      ],
+      "SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case. Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes."
+    ],
+    [
+      "E021",
+      "Scholarly dissemination and international uptake",
+      "",
+      [
+        "S3.1",
+        "S4.1",
+        "S4.2"
+      ],
+      "SL1 application reports over 64,000 publication downloads and use at Ontario Tech, Purdue, Glasgow and Durham College. Historical aggregate downloads are reach, not impact; recover dated analytics, peer-reviewed outputs and specific adoption evidence."
+    ],
+    [
+      "E022",
+      "National Teaching Hero Award and professional learning",
+      "",
+      [
+        "P1.2",
+        "P2.1",
+        "P3.3",
+        "S2.1"
+      ],
+      "Student-nominated National Teaching Hero Award (2021), Senior Fellowship (2025), postgraduate educational study and ongoing professional learning. Recover award and qualification records; verify equivalence of postgraduate study to specific NPRF qualification examples."
+    ],
+    [
+      "E023",
+      "National apprenticeship curriculum consultation",
+      "",
+      [
+        "T4.1",
+        "P4.2",
+        "P4.3"
+      ],
+      "Invited contribution to SOLAS strategic discussion on apprenticeship curriculum and assessment, staff capability and sectoral implementation. CV-reported consultation; recover invitation, contribution and evidence of resulting policy influence."
     ]
   ],
   "evidenceEvaluations": {
@@ -2702,6 +2798,382 @@ window.PORTFOLIO_CONFIG = {
           "score": 3,
           "rationale": "Interactive sustainability resources developed in multiple digital formats.",
           "limitation": "Original teaching materials and use evidence.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E016": {
+      "family": "ndlr",
+      "source": "SL1 application and/or December 2026 RPL portfolio; self-reported summary, original held privately.",
+      "date": "2026-12-18",
+      "items": {
+        "P4.1": {
+          "score": 3,
+          "rationale": "National coordination across trades and reusable learning resource development.",
+          "limitation": "National coordination and resource development reported; recover event programmes, resources and evidence of adoption.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S4.2": {
+          "score": 3,
+          "rationale": "National coordination across trades and reusable learning resource development.",
+          "limitation": "National coordination and resource development reported; recover event programmes, resources and evidence of adoption.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S4.3": {
+          "score": 2,
+          "rationale": "National coordination across trades and reusable learning resource development.",
+          "limitation": "National coordination and resource development reported; recover event programmes, resources and evidence of adoption.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T4.3": {
+          "score": 3,
+          "rationale": "National coordination across trades and reusable learning resource development.",
+          "limitation": "National coordination and resource development reported; recover event programmes, resources and evidence of adoption.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E017": {
+      "family": "eu-projects",
+      "source": "SL1 application and/or December 2026 RPL portfolio; self-reported summary, original held privately.",
+      "date": "2026-12-18",
+      "items": {
+        "P4.1": {
+          "score": 3,
+          "rationale": "MoFIT2, BUILD UP Skills Ireland and QualiBuild; development of a train-the-trainer pedagogical module for construction educators.",
+          "limitation": "Recover project deliverables, funding records and trainer feedback; distinguish contribution from project-wide outcomes.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T4.1": {
+          "score": 2,
+          "rationale": "MoFIT2, BUILD UP Skills Ireland and QualiBuild; development of a train-the-trainer pedagogical module for construction educators.",
+          "limitation": "Recover project deliverables, funding records and trainer feedback; distinguish contribution from project-wide outcomes.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T3.6": {
+          "score": 3,
+          "rationale": "MoFIT2, BUILD UP Skills Ireland and QualiBuild; development of a train-the-trainer pedagogical module for construction educators.",
+          "limitation": "Recover project deliverables, funding records and trainer feedback; distinguish contribution from project-wide outcomes.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "P2.3": {
+          "score": 3,
+          "rationale": "MoFIT2, BUILD UP Skills Ireland and QualiBuild; development of a train-the-trainer pedagogical module for construction educators.",
+          "limitation": "Recover project deliverables, funding records and trainer feedback; distinguish contribution from project-wide outcomes.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E018": {
+      "family": "mentoring",
+      "source": "SL1 application and/or December 2026 RPL portfolio; self-reported summary, original held privately.",
+      "date": "2026-12-18",
+      "items": {
+        "P4.4": {
+          "score": 3,
+          "rationale": "One-to-one support for programme validation, assessment redesign and Advance HE Fellowship preparation, including reflective practice and accessible resources.",
+          "limitation": "Recover anonymised activity records and outcomes; no individual colleague statements published.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "P4.5": {
+          "score": 2,
+          "rationale": "One-to-one support for programme validation, assessment redesign and Advance HE Fellowship preparation, including reflective practice and accessible resources.",
+          "limitation": "Recover anonymised activity records and outcomes; no individual colleague statements published.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "P3.4": {
+          "score": 3,
+          "rationale": "One-to-one support for programme validation, assessment redesign and Advance HE Fellowship preparation, including reflective practice and accessible resources.",
+          "limitation": "Recover anonymised activity records and outcomes; no individual colleague statements published.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T4.3": {
+          "score": 3,
+          "rationale": "One-to-one support for programme validation, assessment redesign and Advance HE Fellowship preparation, including reflective practice and accessible resources.",
+          "limitation": "Recover anonymised activity records and outcomes; no individual colleague statements published.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S3.2": {
+          "score": 3,
+          "rationale": "One-to-one support for programme validation, assessment redesign and Advance HE Fellowship preparation, including reflective practice and accessible resources.",
+          "limitation": "Recover anonymised activity records and outcomes; no individual colleague statements published.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E019": {
+      "family": "handbook",
+      "source": "SL1 application and/or December 2026 RPL portfolio; self-reported summary, original held privately.",
+      "date": "2026-12-18",
+      "items": {
+        "S4.2": {
+          "score": 3,
+          "rationale": "Associate researcher role with Ontario Tech Educational Informatics Lab; support for practitioner writing through international handbook collaboration.",
+          "limitation": "Recover role confirmation, editorial credits and evidence of sustained practitioner development.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S4.3": {
+          "score": 2,
+          "rationale": "Associate researcher role with Ontario Tech Educational Informatics Lab; support for practitioner writing through international handbook collaboration.",
+          "limitation": "Recover role confirmation, editorial credits and evidence of sustained practitioner development.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S3.2": {
+          "score": 3,
+          "rationale": "Associate researcher role with Ontario Tech Educational Informatics Lab; support for practitioner writing through international handbook collaboration.",
+          "limitation": "Recover role confirmation, editorial credits and evidence of sustained practitioner development.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "P4.1": {
+          "score": 3,
+          "rationale": "Associate researcher role with Ontario Tech Educational Informatics Lab; support for practitioner writing through international handbook collaboration.",
+          "limitation": "Recover role confirmation, editorial credits and evidence of sustained practitioner development.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E020": {
+      "family": "uem",
+      "source": "SL1 application and/or December 2026 RPL portfolio; self-reported summary, original held privately.",
+      "date": "2026-12-18",
+      "items": {
+        "P3.1": {
+          "score": 3,
+          "rationale": "SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case.",
+          "limitation": "Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "P4.3": {
+          "score": 3,
+          "rationale": "SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case.",
+          "limitation": "Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T4.2": {
+          "score": 3,
+          "rationale": "SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case.",
+          "limitation": "Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T4.3": {
+          "score": 3,
+          "rationale": "SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case.",
+          "limitation": "Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S3.4": {
+          "score": 3,
+          "rationale": "SL1 application reports 25+ workshops and over 2,200 staff; development of RAPs, free electives and contribution to Banner 9 business case.",
+          "limitation": "Historical self-reported figures; verify whether staff counts represent unique participants or attendances; recover workshop records and implementation outcomes.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E021": {
+      "family": "publications",
+      "source": "SL1 application and/or December 2026 RPL portfolio; self-reported summary, original held privately.",
+      "date": "2026-12-18",
+      "items": {
+        "S3.1": {
+          "score": 3,
+          "rationale": "SL1 application reports over 64,000 publication downloads and use at Ontario Tech, Purdue, Glasgow and Durham College.",
+          "limitation": "Historical aggregate downloads are reach, not impact; recover dated analytics, peer-reviewed outputs and specific adoption evidence.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S4.1": {
+          "score": 2,
+          "rationale": "SL1 application reports over 64,000 publication downloads and use at Ontario Tech, Purdue, Glasgow and Durham College.",
+          "limitation": "Historical aggregate downloads are reach, not impact; recover dated analytics, peer-reviewed outputs and specific adoption evidence.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S4.2": {
+          "score": 3,
+          "rationale": "SL1 application reports over 64,000 publication downloads and use at Ontario Tech, Purdue, Glasgow and Durham College.",
+          "limitation": "Historical aggregate downloads are reach, not impact; recover dated analytics, peer-reviewed outputs and specific adoption evidence.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E022": {
+      "family": "professional-development",
+      "source": "SL1 application and/or December 2026 RPL portfolio; self-reported summary, original held privately.",
+      "date": "2026-12-18",
+      "items": {
+        "P1.2": {
+          "score": 3,
+          "rationale": "Student-nominated National Teaching Hero Award (2021), Senior Fellowship (2025), postgraduate educational study and ongoing professional learning.",
+          "limitation": "Recover award and qualification records; verify equivalence of postgraduate study to specific NPRF qualification examples.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "P2.1": {
+          "score": 3,
+          "rationale": "Student-nominated National Teaching Hero Award (2021), Senior Fellowship (2025), postgraduate educational study and ongoing professional learning.",
+          "limitation": "Recover award and qualification records; verify equivalence of postgraduate study to specific NPRF qualification examples.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "P3.3": {
+          "score": 2,
+          "rationale": "Student-nominated National Teaching Hero Award (2021), Senior Fellowship (2025), postgraduate educational study and ongoing professional learning.",
+          "limitation": "Recover award and qualification records; verify equivalence of postgraduate study to specific NPRF qualification examples.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S2.1": {
+          "score": 3,
+          "rationale": "Student-nominated National Teaching Hero Award (2021), Senior Fellowship (2025), postgraduate educational study and ongoing professional learning.",
+          "limitation": "Recover award and qualification records; verify equivalence of postgraduate study to specific NPRF qualification examples.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        }
+      }
+    },
+    "E023": {
+      "family": "apprenticeship",
+      "source": "September 2026 professional CV; self-reported summary.",
+      "date": "2026-12-18",
+      "items": {
+        "T4.1": {
+          "score": 2,
+          "rationale": "Invited contribution to SOLAS strategic discussion on apprenticeship curriculum and assessment, staff capability and sectoral implementation.",
+          "limitation": "CV-reported consultation; recover invitation, contribution and evidence of resulting policy influence.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "P4.2": {
+          "score": 2,
+          "rationale": "Invited contribution to SOLAS strategic discussion on apprenticeship curriculum and assessment, staff capability and sectoral implementation.",
+          "limitation": "CV-reported consultation; recover invitation, contribution and evidence of resulting policy influence.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "P4.3": {
+          "score": 3,
+          "rationale": "Invited contribution to SOLAS strategic discussion on apprenticeship curriculum and assessment, staff capability and sectoral implementation.",
+          "limitation": "CV-reported consultation; recover invitation, contribution and evidence of resulting policy influence.",
           "corroborated": false,
           "scope": "Not established",
           "impact": "Documented activity or output",
