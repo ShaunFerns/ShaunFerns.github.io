@@ -1,5 +1,5 @@
 window.PORTFOLIO_CONFIG = {
-  "version": "0.8.8",
+  "version": "0.8.9",
   "frameworks": [
     {
       "id": "nprf-2026",
@@ -1097,6 +1097,50 @@ window.PORTFOLIO_CONFIG = {
         "PSF-V4"
       ],
       "Contributed a personal reflection to ministerial correspondence on flexible pathways and learner choice, informed by institutional implementation experience. Retain correspondence privately; policy influence or endorsement not established."
+    ],
+    [
+      "E032",
+      "National Forum professional development and facilitation",
+      "https://shaunferns.github.io/teaching-scholarship.html#national-forum",
+      [
+        "S1.1",
+        "S2.1",
+        "P1.2",
+        "P1.4",
+        "P2.3",
+        "P3.1",
+        "P4.1",
+        "PSF-A5",
+        "PSF-V5"
+      ],
+      "Completed six National Forum digital badges and facilitated professional development in UDL, online teaching and reflective practice. The 2025 SL1 application reports reach of over 240 staff nationally. Learning informed UEM socialisation design."
+    ],
+    [
+      "E033",
+      "Ungrading scholarship and cross-disciplinary influence",
+      "https://www.researchgate.net/profile/Shaun-Ferns",
+      [
+        "S3.1",
+        "S4.1",
+        "T4.2",
+        "PSF-V3",
+        "PSF-K3",
+        "PSF-A3"
+      ],
+      "The 2021 pedagogy of care paper received 26 ResearchGate citation records across 2022–2026 (1, 8, 7, 6, 4 respectively). Citing literature spans engineering, geoscience, biology, medicine, dentistry, political economy and language education. The 2025 SL1 application reports nearly 10% improvement in progression and adoption by three additional academics."
+    ],
+    [
+      "E034",
+      "Scholarly reach of active learning, UDL and sustainability resources",
+      "https://www.researchgate.net/profile/Shaun-Ferns",
+      [
+        "S3.1",
+        "S4.1",
+        "S4.2",
+        "PSF-V3",
+        "PSF-V5"
+      ],
+      "ResearchGate annual reports document citations of international active learning collaboration, UDL peer learning, SDG community of practice, OPV and the Active Learning Handbook. These connect scholarship to sustained educational resource development."
     ]
   ],
   "evidenceEvaluations": {
@@ -3796,6 +3840,227 @@ window.PORTFOLIO_CONFIG = {
           "outcome": ""
         }
       }
+    },
+    "E032": {
+      "family": "professional-development",
+      "source": "2025 SFHEA and SL1 applications; ResearchGate annual citation exports dated 18 December 2026 where applicable.",
+      "date": "2026-12-18",
+      "items": {
+        "S1.1": {
+          "score": 3,
+          "rationale": "Completed six National Forum digital badges and facilitated professional development in UDL, online teaching and reflective practice. The 2025 SL1 application reports reach of over 240 staff nationally. Learning informed UEM socialisation design.",
+          "limitation": "Recover badge certificates, facilitator records and evidence of application by participants.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        },
+        "S2.1": {
+          "score": 3,
+          "rationale": "Completed six National Forum digital badges and facilitated professional development in UDL, online teaching and reflective practice. The 2025 SL1 application reports reach of over 240 staff nationally. Learning informed UEM socialisation design.",
+          "limitation": "Recover badge certificates, facilitator records and evidence of application by participants.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        },
+        "P1.2": {
+          "score": 3,
+          "rationale": "Completed six National Forum digital badges and facilitated professional development in UDL, online teaching and reflective practice. The 2025 SL1 application reports reach of over 240 staff nationally. Learning informed UEM socialisation design.",
+          "limitation": "Recover badge certificates, facilitator records and evidence of application by participants.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        },
+        "P1.4": {
+          "score": 3,
+          "rationale": "Completed six National Forum digital badges and facilitated professional development in UDL, online teaching and reflective practice. The 2025 SL1 application reports reach of over 240 staff nationally. Learning informed UEM socialisation design.",
+          "limitation": "Recover badge certificates, facilitator records and evidence of application by participants.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        },
+        "P2.3": {
+          "score": 3,
+          "rationale": "Completed six National Forum digital badges and facilitated professional development in UDL, online teaching and reflective practice. The 2025 SL1 application reports reach of over 240 staff nationally. Learning informed UEM socialisation design.",
+          "limitation": "Recover badge certificates, facilitator records and evidence of application by participants.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        },
+        "P3.1": {
+          "score": 3,
+          "rationale": "Completed six National Forum digital badges and facilitated professional development in UDL, online teaching and reflective practice. The 2025 SL1 application reports reach of over 240 staff nationally. Learning informed UEM socialisation design.",
+          "limitation": "Recover badge certificates, facilitator records and evidence of application by participants.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        },
+        "P4.1": {
+          "score": 3,
+          "rationale": "Completed six National Forum digital badges and facilitated professional development in UDL, online teaching and reflective practice. The 2025 SL1 application reports reach of over 240 staff nationally. Learning informed UEM socialisation design.",
+          "limitation": "Recover badge certificates, facilitator records and evidence of application by participants.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        },
+        "PSF-A5": {
+          "score": 3,
+          "rationale": "Completed six National Forum digital badges and facilitated professional development in UDL, online teaching and reflective practice. The 2025 SL1 application reports reach of over 240 staff nationally. Learning informed UEM socialisation design.",
+          "limitation": "Recover badge certificates, facilitator records and evidence of application by participants.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        },
+        "PSF-V5": {
+          "score": 3,
+          "rationale": "Completed six National Forum digital badges and facilitated professional development in UDL, online teaching and reflective practice. The 2025 SL1 application reports reach of over 240 staff nationally. Learning informed UEM socialisation design.",
+          "limitation": "Recover badge certificates, facilitator records and evidence of application by participants.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        }
+      }
+    },
+    "E033": {
+      "family": "inclusive-practice",
+      "source": "2025 SFHEA and SL1 applications; ResearchGate annual citation exports dated 18 December 2026 where applicable.",
+      "date": "2026-12-18",
+      "items": {
+        "S3.1": {
+          "score": 3,
+          "rationale": "The 2021 pedagogy of care paper received 26 ResearchGate citation records across 2022–2026 (1, 8, 7, 6, 4 respectively). Citing literature spans engineering, geoscience, biology, medicine, dentistry, political economy and language education. The 2025 SL1 application reports nearly 10% improvement in progression and adoption by three additional academics.",
+          "limitation": "Check original evaluation and deduplicate citing versions; citations demonstrate scholarly engagement, not necessarily adoption.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        },
+        "S4.1": {
+          "score": 3,
+          "rationale": "The 2021 pedagogy of care paper received 26 ResearchGate citation records across 2022–2026 (1, 8, 7, 6, 4 respectively). Citing literature spans engineering, geoscience, biology, medicine, dentistry, political economy and language education. The 2025 SL1 application reports nearly 10% improvement in progression and adoption by three additional academics.",
+          "limitation": "Check original evaluation and deduplicate citing versions; citations demonstrate scholarly engagement, not necessarily adoption.",
+          "corroborated": true,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        },
+        "T4.2": {
+          "score": 3,
+          "rationale": "The 2021 pedagogy of care paper received 26 ResearchGate citation records across 2022–2026 (1, 8, 7, 6, 4 respectively). Citing literature spans engineering, geoscience, biology, medicine, dentistry, political economy and language education. The 2025 SL1 application reports nearly 10% improvement in progression and adoption by three additional academics.",
+          "limitation": "Check original evaluation and deduplicate citing versions; citations demonstrate scholarly engagement, not necessarily adoption.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        },
+        "PSF-V3": {
+          "score": 3,
+          "rationale": "The 2021 pedagogy of care paper received 26 ResearchGate citation records across 2022–2026 (1, 8, 7, 6, 4 respectively). Citing literature spans engineering, geoscience, biology, medicine, dentistry, political economy and language education. The 2025 SL1 application reports nearly 10% improvement in progression and adoption by three additional academics.",
+          "limitation": "Check original evaluation and deduplicate citing versions; citations demonstrate scholarly engagement, not necessarily adoption.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        },
+        "PSF-K3": {
+          "score": 3,
+          "rationale": "The 2021 pedagogy of care paper received 26 ResearchGate citation records across 2022–2026 (1, 8, 7, 6, 4 respectively). Citing literature spans engineering, geoscience, biology, medicine, dentistry, political economy and language education. The 2025 SL1 application reports nearly 10% improvement in progression and adoption by three additional academics.",
+          "limitation": "Check original evaluation and deduplicate citing versions; citations demonstrate scholarly engagement, not necessarily adoption.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        },
+        "PSF-A3": {
+          "score": 3,
+          "rationale": "The 2021 pedagogy of care paper received 26 ResearchGate citation records across 2022–2026 (1, 8, 7, 6, 4 respectively). Citing literature spans engineering, geoscience, biology, medicine, dentistry, political economy and language education. The 2025 SL1 application reports nearly 10% improvement in progression and adoption by three additional academics.",
+          "limitation": "Check original evaluation and deduplicate citing versions; citations demonstrate scholarly engagement, not necessarily adoption.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        }
+      }
+    },
+    "E034": {
+      "family": "handbook",
+      "source": "2025 SFHEA and SL1 applications; ResearchGate annual citation exports dated 18 December 2026 where applicable.",
+      "date": "2026-12-18",
+      "items": {
+        "S3.1": {
+          "score": 3,
+          "rationale": "ResearchGate annual reports document citations of international active learning collaboration, UDL peer learning, SDG community of practice, OPV and the Active Learning Handbook. These connect scholarship to sustained educational resource development.",
+          "limitation": "Verify citing contexts and distinguish external adoption from citation.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        },
+        "S4.1": {
+          "score": 3,
+          "rationale": "ResearchGate annual reports document citations of international active learning collaboration, UDL peer learning, SDG community of practice, OPV and the Active Learning Handbook. These connect scholarship to sustained educational resource development.",
+          "limitation": "Verify citing contexts and distinguish external adoption from citation.",
+          "corroborated": true,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        },
+        "S4.2": {
+          "score": 3,
+          "rationale": "ResearchGate annual reports document citations of international active learning collaboration, UDL peer learning, SDG community of practice, OPV and the Active Learning Handbook. These connect scholarship to sustained educational resource development.",
+          "limitation": "Verify citing contexts and distinguish external adoption from citation.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        },
+        "PSF-V3": {
+          "score": 3,
+          "rationale": "ResearchGate annual reports document citations of international active learning collaboration, UDL peer learning, SDG community of practice, OPV and the Active Learning Handbook. These connect scholarship to sustained educational resource development.",
+          "limitation": "Verify citing contexts and distinguish external adoption from citation.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        },
+        "PSF-V5": {
+          "score": 3,
+          "rationale": "ResearchGate annual reports document citations of international active learning collaboration, UDL peer learning, SDG community of practice, OPV and the Active Learning Handbook. These connect scholarship to sustained educational resource development.",
+          "limitation": "Verify citing contexts and distinguish external adoption from citation.",
+          "corroborated": false,
+          "scope": "Sector / international influence",
+          "impact": "Documented activity or output",
+          "confidence": "Documented source",
+          "outcome": ""
+        }
+      }
     }
   },
   "scoring": {
@@ -3918,6 +4183,24 @@ window.PORTFOLIO_CONFIG = {
       [
         "Lionsa curriculum intelligence and educational design suite",
         "https://shaunferns.github.io/lionsa/"
+      ]
+    ],
+    "E032": [
+      [
+        "National Forum professional development and facilitation",
+        "https://shaunferns.github.io/teaching-scholarship.html#national-forum"
+      ]
+    ],
+    "E033": [
+      [
+        "Ungrading scholarship and cross-disciplinary influence",
+        "https://www.researchgate.net/profile/Shaun-Ferns"
+      ]
+    ],
+    "E034": [
+      [
+        "Scholarly reach of active learning, UDL and sustainability resources",
+        "https://www.researchgate.net/profile/Shaun-Ferns"
       ]
     ]
   },
