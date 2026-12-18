@@ -1,5 +1,5 @@
 window.PORTFOLIO_CONFIG = {
-  "version": "0.8.0",
+  "version": "0.8.1",
   "frameworks": [
     {
       "id": "nprf-2026",
@@ -715,7 +715,8 @@ window.PORTFOLIO_CONFIG = {
         "S3.1",
         "S4.2",
         "P3.1",
-        "T4.2"
+        "T4.2",
+        "P4.1"
       ],
       "Verify dated download statistics, additional documented adoption, individual leadership contribution, sustained influence and outcomes. Seek permission for restricted corroboration separately."
     ],
@@ -746,7 +747,10 @@ window.PORTFOLIO_CONFIG = {
         "T1.4",
         "T1.6",
         "T2.1",
-        "T2.3"
+        "T2.3",
+        "S1.3",
+        "S2.3",
+        "T2.2"
       ],
       "Select concrete teaching and assessment examples and evidence of learner outcomes."
     ],
@@ -767,7 +771,10 @@ window.PORTFOLIO_CONFIG = {
         "UKAT-P3",
         "T1.5",
         "T3.2",
-        "T2.1"
+        "T2.1",
+        "T3.3",
+        "P2.3",
+        "P3.4"
       ],
       "Identify examples of learner influence on decisions and resulting changes."
     ],
@@ -809,7 +816,8 @@ window.PORTFOLIO_CONFIG = {
         "P1.1",
         "P1.2",
         "P2.2",
-        "P3.3"
+        "P3.3",
+        "S2.1"
       ],
       "Add appropriate evidence of professional learning and recognition; no automatic equivalence between frameworks."
     ],
@@ -1081,6 +1089,96 @@ window.PORTFOLIO_CONFIG = {
           "impact": "Documented activity or output",
           "confidence": "Public portfolio description",
           "outcome": ""
+        },
+        "S3.3": {
+          "score": 3,
+          "rationale": "Five-year UEM implementation review and final report systematically examine programme implementation.",
+          "limitation": "Review report, data and individual analytical contribution.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S3.4": {
+          "score": 3,
+          "rationale": "Sustained UEM curriculum innovation and institutional policy implementation.",
+          "limitation": "Approved policy, implementation record and individual attribution.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "P4.3": {
+          "score": 3,
+          "rationale": "Co-development of university education model and implementation guidance evidences institutional strategy influence.",
+          "limitation": "Academic Council records, attribution and sustained implementation outcomes.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T3.1": {
+          "score": 3,
+          "rationale": "Programme design and validation support informed by institutional model and curriculum standards.",
+          "limitation": "Programme review and validation records.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T3.2": {
+          "score": 3,
+          "rationale": "Learner Assembly and collaborative curriculum development provide evidence of student partnership.",
+          "limitation": "Student contributions and resulting design changes.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T3.5": {
+          "score": 3,
+          "rationale": "Programme implementation review addresses learner choice, inclusion and standards.",
+          "limitation": "Quality records and outcomes.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T3.6": {
+          "score": 3,
+          "rationale": "Nationally funded UEM implementation project provides relevant enhancement evidence.",
+          "limitation": "Funding award and documented contribution and outcomes.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T4.2": {
+          "score": 3,
+          "rationale": "University-wide education model provides a credible institutional advancement case.",
+          "limitation": "Sustained adoption and attributable impact beyond policy approval.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T4.3": {
+          "score": 3,
+          "rationale": "Programme-team support and curriculum change guidance indicate leadership of colleagues.",
+          "limitation": "Mentoring records and colleague corroboration.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         }
       }
     },
@@ -1155,6 +1253,26 @@ window.PORTFOLIO_CONFIG = {
           "limitation": "Flexible pathways paper is related scholarship, not proof of direct advising effectiveness.",
           "corroborated": false,
           "scope": "Institutional strategic practice",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S3.1": {
+          "score": 3,
+          "rationale": "Published flexible pathways scholarship disseminates curriculum design thinking.",
+          "limitation": "Publication full text and dissemination record.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S4.1": {
+          "score": 1,
+          "rationale": "Publication is relevant to teaching and learning knowledge.",
+          "limitation": "Verify peer review, recognised outlet and contribution to knowledge.",
+          "corroborated": false,
+          "scope": "Not established",
           "impact": "Documented activity or output",
           "confidence": "Public portfolio description",
           "outcome": ""
@@ -1355,6 +1473,36 @@ window.PORTFOLIO_CONFIG = {
           "impact": "Documented activity or output",
           "confidence": "Public portfolio description",
           "outcome": ""
+        },
+        "T2.1": {
+          "score": 3,
+          "rationale": "Personalised academic advising and viable pathway design enact learner-centred support.",
+          "limitation": "Advising materials and student feedback.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T3.2": {
+          "score": 2,
+          "rationale": "Advising connects student preferences with programme design decisions.",
+          "limitation": "Evidence of students as curriculum design partners rather than only recipients.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T3.5": {
+          "score": 3,
+          "rationale": "Pathway protection and programme rules support equitable choice and curriculum standards.",
+          "limitation": "Programme rules, quality records and student outcomes.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         }
       }
     },
@@ -1472,6 +1620,16 @@ window.PORTFOLIO_CONFIG = {
           "impact": "Intended outcome",
           "confidence": "Public portfolio description",
           "outcome": ""
+        },
+        "S2.2": {
+          "score": 2,
+          "rationale": "SPADE designs a research-informed developmental evaluation.",
+          "limitation": "Evaluation findings are not yet established.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         }
       }
     },
@@ -1546,6 +1704,26 @@ window.PORTFOLIO_CONFIG = {
           "limitation": "Curriculum intelligence is adjacent decision support, not evidence that tools are used in advising interactions.",
           "corroborated": false,
           "scope": "Programme leadership",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T2.5": {
+          "score": 2,
+          "rationale": "Curriculum intelligence reports support programme review and enhancement.",
+          "limitation": "Programme-team adoption and resulting changes.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S3.3": {
+          "score": 2,
+          "rationale": "Structured curriculum analysis enables systematic review across contexts.",
+          "limitation": "Evidence of implemented improvements across contexts.",
+          "corroborated": false,
+          "scope": "Not established",
           "impact": "Documented activity or output",
           "confidence": "Public portfolio description",
           "outcome": ""
@@ -1624,6 +1802,46 @@ window.PORTFOLIO_CONFIG = {
           "corroborated": false,
           "scope": "Sector / international influence",
           "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S2.4": {
+          "score": 3,
+          "rationale": "Practical handbook series disseminates teaching innovation across professional communities.",
+          "limitation": "Publication and showcase records.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S3.1": {
+          "score": 3,
+          "rationale": "Published scholarly informed active-learning and technology resources.",
+          "limitation": "Original chapters and editorial contribution.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S4.2": {
+          "score": 3,
+          "rationale": "Cross-institutional handbook collaboration and external uptake support scholarly leadership case.",
+          "limitation": "Verify leadership attribution and sustained influence.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "P4.1": {
+          "score": 2,
+          "rationale": "External staff-development guide cites the handbook, indicating relevance to staff development.",
+          "limitation": "Evidence of personally leading and facilitating national/international offerings.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
           "confidence": "Public portfolio description",
           "outcome": ""
         }
@@ -1783,6 +2001,96 @@ window.PORTFOLIO_CONFIG = {
           "impact": "Intended outcome",
           "confidence": "Public portfolio description",
           "outcome": ""
+        },
+        "S1.2": {
+          "score": 3,
+          "rationale": "Authentic assessment and reflective teaching draw on educational evidence.",
+          "limitation": "Teaching materials with explicit scholarly rationale.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S1.3": {
+          "score": 3,
+          "rationale": "Mid-module feedback and learner reflections inform teaching practice.",
+          "limitation": "Feedback records and resulting changes.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S2.3": {
+          "score": 2,
+          "rationale": "Mid-module feedback provides a mechanism for ongoing enhancement.",
+          "limitation": "Year-on-year feedback and documented changes.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T1.2": {
+          "score": 3,
+          "rationale": "Authentic assessment and co-design documented in teaching practice.",
+          "limitation": "Assessment briefs and student work.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T1.3": {
+          "score": 3,
+          "rationale": "Creative Digital Media missions and varied activities support engagement.",
+          "limitation": "Aligned learning outcomes and materials.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T1.4": {
+          "score": 3,
+          "rationale": "Audio and formative feedback documented.",
+          "limitation": "Feedback samples and timing.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T1.6": {
+          "score": 3,
+          "rationale": "Digital tutorials and collaborative resources used in teaching.",
+          "limitation": "Resource samples and access arrangements.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T2.1": {
+          "score": 3,
+          "rationale": "Choice, authentic assessment and reflective learning support inclusion.",
+          "limitation": "Accessibility evidence and learner outcomes.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T2.2": {
+          "score": 3,
+          "rationale": "Assessment co-design and formative feedback indicate collaborative assessment practice.",
+          "limitation": "Assessment briefs, criteria and feedback samples.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         }
       }
     },
@@ -1888,6 +2196,46 @@ window.PORTFOLIO_CONFIG = {
           "corroborated": false,
           "scope": "Influence on colleagues",
           "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T3.3": {
+          "score": 3,
+          "rationale": "Co-developed project criteria and formative feedback provide innovative collaborative assessment evidence.",
+          "limitation": "Rubrics and evidence of consistent standards.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T1.5": {
+          "score": 3,
+          "rationale": "Learner partnership and assessment co-design inform teaching.",
+          "limitation": "Student partnership records and changes.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "P2.3": {
+          "score": 2,
+          "rationale": "UDL peer learning and professional development facilitation described.",
+          "limitation": "Workshop materials, attendance and feedback.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "P3.4": {
+          "score": 2,
+          "rationale": "Mentoring and peer learning described.",
+          "limitation": "Mentoring goals, duration and colleague development outcomes.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
           "confidence": "Public portfolio description",
           "outcome": ""
         }
@@ -1998,6 +2346,26 @@ window.PORTFOLIO_CONFIG = {
           "limitation": "SFHEA is existing recognition, not proof of new D4 criteria; original reflective record needed.",
           "corroborated": false,
           "scope": "Influence on colleagues",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "P1.2": {
+          "score": 3,
+          "rationale": "Professional learning and existing recognition indicate sustained pedagogical development.",
+          "limitation": "CPD log and qualification records.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S2.1": {
+          "score": 3,
+          "rationale": "Professional learning and teaching across disciplines support sustained CPD.",
+          "limitation": "Dated CPD record and application to practice.",
+          "corroborated": false,
+          "scope": "Not established",
           "impact": "Documented activity or output",
           "confidence": "Public portfolio description",
           "outcome": ""
@@ -2185,6 +2553,26 @@ window.PORTFOLIO_CONFIG = {
           "impact": "Intended outcome",
           "confidence": "Public portfolio description",
           "outcome": ""
+        },
+        "T3.1": {
+          "score": 3,
+          "rationale": "Industry-informed programme development and NorthStar curriculum support evidence collaborative design.",
+          "limitation": "Validation documents and stakeholder records.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T4.3": {
+          "score": 3,
+          "rationale": "Curriculum tools and collaborative programme development support change leadership.",
+          "limitation": "Colleague testimony and sustained implementation.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         }
       }
     },
@@ -2220,6 +2608,16 @@ window.PORTFOLIO_CONFIG = {
           "corroborated": false,
           "scope": "Not established",
           "impact": "Intended outcome",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S3.1": {
+          "score": 3,
+          "rationale": "Bibliography documents sustained dissemination of educational scholarship.",
+          "limitation": "Select full texts and avoid duplicate counting.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
           "confidence": "Public portfolio description",
           "outcome": ""
         }
@@ -2279,6 +2677,36 @@ window.PORTFOLIO_CONFIG = {
           "impact": "Documented activity or output",
           "confidence": "Public portfolio description",
           "outcome": "Two public interactive resources and an established community; individual influence remains to be corroborated."
+        },
+        "S2.4": {
+          "score": 3,
+          "rationale": "SDG Literacy resources and Polytechnic Summit roundtable evidence dissemination.",
+          "limitation": "Resource pages and conference record.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "S3.1": {
+          "score": 3,
+          "rationale": "Interactive sustainability teaching materials and scholarly dissemination documented.",
+          "limitation": "Original resources and individual contribution.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
+        },
+        "T1.6": {
+          "score": 3,
+          "rationale": "Interactive sustainability resources developed in multiple digital formats.",
+          "limitation": "Original teaching materials and use evidence.",
+          "corroborated": false,
+          "scope": "Not established",
+          "impact": "Documented activity or output",
+          "confidence": "Public portfolio description",
+          "outcome": ""
         }
       }
     }
