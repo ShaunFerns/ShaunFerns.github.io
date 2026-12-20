@@ -1,0 +1,10 @@
+/* Shared visual evidence for the Donegal Fiddle Music case and TAISCE. */
+.dfm-evidence{margin:28px 0}.dfm-evidence h4{margin:0 0 14px;font-size:1.15rem}.dfm-evidence-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;align-items:start}
+.dfm-evidence-shot{margin:0;min-width:0;border:1px solid var(--line,#dce5e4);border-radius:10px;background:#fff;overflow:hidden}
+.dfm-image-link{display:block;background:#f7f9f8}.dfm-image-link img{display:block;width:100%;height:auto}.dfm-image-link:focus-visible{outline-offset:-3px}
+.dfm-evidence-shot figcaption{padding:12px 14px;color:var(--ink,#172d32);font-size:.875rem;line-height:1.45}
+.dfm-evidence-shot figcaption strong{display:block;font-size:.98rem}.dfm-evidence-shot figcaption p{margin:5px 0 8px;color:var(--muted,#52636a)}.dfm-evidence-shot figcaption a{font-size:.82rem;font-weight:650}
+.dfm-evidence-credit{font-size:.83rem;color:var(--muted,#52636a);margin:14px 0}
+.taisce .dfm-plugin-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.taisce .dfm-plugin-figures{display:grid;gap:12px;margin:16px 0 12px}.taisce .dfm-plugin-figures.two{grid-template-columns:repeat(2,minmax(0,1fr))}.taisce .dfm-plugin-grid .panel{min-width:0;padding:20px}.taisce .dfm-plugin-grid .panel>p{margin-top:8px}.taisce .dfm-plugin-grid .panel .status{display:block;margin-top:12px}
+.taisce .dfm-extra-plugins{margin-top:24px}.taisce .dfm-extra-plugins h3{margin-bottom:14px}.taisce .dfm-extra-plugins .panel h3{margin-bottom:8px}
+@media(max-width:720px){.taisce .dfm-plugin-grid{grid-template-columns:1fr}}@media(max-width:460px){.taisce .dfm-plugin-figures.two{grid-template-columns:1fr}}
